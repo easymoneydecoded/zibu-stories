@@ -1,4 +1,4 @@
-"""Informe de solo lectura de los dos canales de Zibu -> out/report.json (lo lanza report.yml).
+"""Informe de solo lectura de los tres canales de Zibu -> out/report.json (lo lanza report.yml).
 
 Con el permiso que tienen los tokens (YouTube Data API) saca: totales del canal y, por cada video subido,
 fecha, duracion, vistas, likes y comentarios. No cambia nada en YouTube.
@@ -57,7 +57,7 @@ def analytics(lang: str) -> dict:
 
 
 out = {}
-for lang in ("es", "en"):
+for lang in ("es", "en", "pt"):
     yt = youtube(lang)
     ch = yt.channels().list(part="snippet,statistics,contentDetails", mine=True).execute()["items"][0]
     uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
