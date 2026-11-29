@@ -64,7 +64,7 @@ def prompt(story: dict) -> str:
         "COMPLETE, with a safety margin of at least 15% from every edge of the image.\n"
         "Composition: the upper-left area (about 45% wide, 40% tall) is ONLY plain sky: a title is added there "
         "later, so nothing important goes there (no object, no face, no balloon). The characters are LARGE, close-up, "
-        "in the lower part and the right side, with very expressive faces (surprised or laughing). They INTERACT with "
+        "in the lower part and the right side, caught IN THE MIDDLE OF AN ACTION (jumping, running, reaching, falling over, pulling, catching), never standing still in a row, with very expressive faces (big surprise, shouting with excitement or laughing). Something is HAPPENING to the main object (it flies away, falls, bounces, is about to be caught, pops out of somewhere). They INTERACT with "
         "the main story object, which is big and clearly visible on the RIGHT half of the image: someone holds it, "
         "reaches for it or points at it, so the action of the story is clear at a glance (for example a balloon "
         "escaping upwards on the right while Zibu stretches to catch it and the guest holds the string). Bright, "
