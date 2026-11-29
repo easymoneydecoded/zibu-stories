@@ -1,0 +1,1398 @@
+{
+ "slug": "zibu-and-the-star-game",
+ "title": {
+  "en": "Zibu and the Shiny Star Game",
+  "es": "Zibu y el juego de la estrella"
+ },
+ "lesson": {
+  "en": "Playing fair means being happy for friends when they win and having fun whether you win or lose.",
+  "es": "Jugar bien significa alegrarse por los amigos cuando ganan y divertirse sin importar quién gane o pierda."
+ },
+ "guest": {
+  "species": "frog",
+  "name": {
+   "en": "Croqui",
+   "es": "Croqui"
+  }
+ },
+ "thumb": {
+  "en": [
+   "SHINY STAR!",
+   "WIN AND LOSE!"
+  ],
+  "es": [
+   "¡ESTRELLA!",
+   "¡A JUGAR JUNTOS!"
+  ],
+  "scene": 4
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu Learns to Be a Good Sport! 🌟 Kids Learn Big vs Small & Good Sportsmanship",
+   "description": "Zibu, Lila, and Croqui the Frog find a shiny star and play a fun game! 🌟\nWhen Croqui wins, Zibu learns how to be a happy loser instead of getting upset. 😊\nWhen Zibu wins, he learns how to be a kind winner and celebrate nicely with friends!\nPlus, kids learn the concept of BIG and SMALL with shiny stars! 📏✨\nPerfect for toddlers and preschoolers aged 2 to 6 to learn emotional skills and playing together.\n\n#ZibuAndFriends #GoodSportsmanship #LearnOpposites #PreschoolLearning #KidsCartoons",
+   "tags": [
+    "zibu and friends",
+    "cartoons for toddlers",
+    "good sportsmanship for kids",
+    "learning big and small",
+    "opposites for toddlers",
+    "being a good loser",
+    "kindness for kids",
+    "preschool learning video",
+    "educational cartoons",
+    "social emotional learning",
+    "frog cartoon",
+    "star game"
+   ]
+  },
+  "es": {
+   "title": "¡Zibu aprende a jugar juntos! 🌟 Aprende grande y pequeño y a saber ganar y perder",
+   "description": "¡Zibu, Lila y la rana Croqui encuentran una estrella brillante y juegan juntos! 🌟\nCuando Croqui gana, Zibu aprende a no enojarse y ser un buen perdedor. 😊\nCuando Zibu gana, aprende a ser un buen ganador y a celebrar con amabilidad.\n¡Además, los niños aprenderán los opuestos GRANDE y PEQUEÑO! 📏✨\nIdeal para niños de 2 a 6 años para aprender valores y emociones jugando.\n\n#ZibuYSusAmigos #SaberGanarYPerder #AprenderOpuestos #CaricaturasInfantiles #EducacionPreescolar",
+   "tags": [
+    "zibu y sus amigos",
+    "caricaturas para ninos",
+    "saber ganar y perder",
+    "aprender grande y pequeno",
+    "opuestos para niños",
+    "buen deportivismo",
+    "valores para niños",
+    "videos educativos preescolar",
+    "emociones infantiles",
+    "rana animada",
+    "juego de estrella"
+   ]
+  }
+ },
+ "object": "star",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Look! The shiny star is bouncing away!",
+     "es": "¡Mira! ¡La estrella brillante se está escapando!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help us play our game?",
+     "es": "¿Nos ayudas a jugar nuestro juego?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's catch it together!",
+     "es": "¡Vamos a atraparla juntos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.5,
+     "y": 0.25,
+     "anim": "float",
+     "color": "#FFD700"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Shiny Star Game!",
+     "es": "¡Zibu y el juego de la estrella!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "star-discovery",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.5,
+     "y": 0.25,
+     "at": 5,
+     "anim": "float",
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a beautiful sunny day on the hill.",
+     "es": "Era un hermoso día soleado en la colina."
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Hello, friends!",
+     "es": "¡Ribbit! ¡Hola, amigos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! It's Croqui the frog!",
+     "es": "¡Miren! ¡Es Croqui la rana!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Hi, Croqui! What are you doing up here?",
+     "es": "¡Hola, Croqui! ¿Qué haces aquí arriba?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Look up there on the hill!",
+     "es": "¡Ribbit! ¡Miren allá arriba en la colina!",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Croqui pointed to something shiny resting at the very top.",
+     "es": "Croqui señaló algo brillante que descansaba en lo más alto."
+    },
+    {
+     "who": "zibu",
+     "en": "Ooh! It's a shiny star!",
+     "es": "¡Ooh! ¡Es una estrella brillante!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "It's so bright and pretty!",
+     "es": "¡Es tan brillante y bonita!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Let's play a game! Who can catch the shiny star first?",
+     "es": "¡Juguemos a un juego! ¿Quién puede atrapar la estrella brillante primero?",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! A star game! I love games!",
+     "es": "¡Bien! ¡Un juego de estrellas! ¡Me encantan los juegos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Me too! Are you ready, everyone?",
+     "es": "¡A mí también! ¿Están listos, todos?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ready... set... go! Ribbit!",
+     "es": "Preparados... listos... ¡ya! ¡Ribbit!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "And so, the shiny star game began!",
+     "es": "Y así... ¡comenzó el juego de la estrella brillante!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "first-round-croqui-wins",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.75,
+     "y": 0.4,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The friends ran into the garden, chasing the shiny star!",
+     "es": "¡Los amigos corrieron al jardín, persiguiendo la estrella brillante!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.48
+      },
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "I'm going to get it! I'm fast!",
+     "es": "¡Yo la voy a atrapar! ¡Soy rápido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Hop, hop, hop!",
+     "es": "¡Ribbit! ¡Salto, salto, salto!",
+     "mood": "happy",
+     "action": "bigjump",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "With one big leap... Croqui caught the shiny star first!",
+     "es": "Con un gran salto... ¡Croqui atrapó la estrella brillante primero!"
+    },
+    {
+     "who": "guest",
+     "en": "Yay! I got the star! Ribbit!",
+     "es": "¡Bien! ¡Tengo la estrella! ¡Ribbit!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Good job, Croqui!",
+     "es": "¡Buen trabajo, Croqui!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Croqui won the first round. But Zibu did not look happy.",
+     "es": "Croqui ganó la primera ronda. Pero Zibu no se veía feliz."
+    },
+    {
+     "who": "zibu",
+     "en": "Hmph... But I wanted to win...",
+     "es": "Mmm... Pero yo quería ganar...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu dropped his shoulders and felt very grumpy.",
+     "es": "Zibu bajó los hombros y se sintió muy molesto."
+    },
+    {
+     "who": "zibu",
+     "en": "It's not fair! I wanted the shiny star!",
+     "es": "¡No es justo! ¡Yo quería la estrella brillante!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "Oh... Zibu, it was just the first round.",
+     "es": "Oh... Zibu, solo fue la primera ronda.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit... Do you still want to play?",
+     "es": "Ribbit... ¿Todavía quieres jugar?",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "No... winning is the only fun part...",
+     "es": "No... ganar es la única parte divertida...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh dear. Zibu felt grumpy, and now nobody was having fun.",
+     "es": "Vaya, vaya. Zibu se sintió molesto, y ahora nadie se estaba divirtiendo.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-big-and-small",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.35,
+     "y": 0.3,
+     "at": 2,
+     "until": 8,
+     "anim": "float",
+     "color": "#FFD700"
+    },
+    {
+     "what": "star",
+     "x": 0.8,
+     "y": 0.5,
+     "at": 4,
+     "until": 13,
+     "anim": "bounce",
+     "color": "#FFF8DC"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Croqui walked into the green forest.",
+     "es": "Zibu, Lila y Croqui caminaron hacia el bosque verde."
+    },
+    {
+     "who": "lila",
+     "en": "Look! There are shiny stars hiding in the trees!",
+     "es": "¡Miren! ¡Hay estrellas brillantes escondidas en los árboles!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "A big star shined brightly above Zibu!",
+     "es": "¡Una estrella grande brillaba mucho sobre Zibu!",
+     "show": {
+      "en": "BIG",
+      "es": "GRANDE",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Wow! This star is so BIG!",
+     "es": "¡Vaya! ¡Esta estrella es tan GRANDE!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "And right near Croqui... a small star glowed!",
+     "es": "Y muy cerca de Croqui... ¡brillaba una estrella pequeña!",
+     "show": {
+      "en": "SMALL",
+      "es": "PEQUEÑO",
+      "color": "#FFF8DC"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! This one is SMALL!",
+     "es": "¡Ribbit! ¡Esta es PEQUEÑA!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Ready... set... GO! I am going to win!",
+     "es": "Listos... preparados... ¡YA! ¡Voy a ganar!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu jumped very high and grabbed the big shiny star!",
+     "es": "¡Zibu saltó muy alto y atrapó la estrella grande y brillante!",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "YES! I won! I got the BIG star! Hahaha!",
+     "es": "¡SÍ! ¡Gané! ¡Tengo la estrella GRANDE! ¡Jajaja!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu cheered loudly, right in Croqui's face...",
+     "es": "Zibu festejó muy fuerte, justo frente a Croqui...",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Look at me, Croqui! I won and you lost!",
+     "es": "¡Mírame, Croqui! ¡Yo gané y tú perdiste!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Oh... ribbit...",
+     "es": "Oh... ribbit...",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Zibu... that was not very nice.",
+     "es": "Zibu... eso no estuvo bien.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Poor Croqui felt sad. Cheering like that was not fun for anyone.",
+     "es": "El pobre Croqui se sintió triste. Festejar así no era divertido para nadie.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "realizing-the-problem",
+   "bg": "river",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They walked down to the peaceful riverbank.",
+     "es": "Caminaron hasta la orilla del río tranquilo."
+    },
+    {
+     "who": "lila",
+     "en": "Zibu... Croqui... why is everyone so quiet?",
+     "es": "Zibu... Croqui... ¿por qué están todos tan callados?",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit... playing games makes me feel sad now.",
+     "es": "Ribbit... ahora jugar a esto me pone triste.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "But... I won! Winning is supposed to feel good...",
+     "es": "Pero... ¡yo gané! Se supone que ganar se siente bien...",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "But look at Croqui. He is not having fun at all.",
+     "es": "Pero mira a Croqui. Él no se está divirtiendo para nada.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "And... I guess I'm not having fun anymore either.",
+     "es": "Y... creo que yo tampoco me estoy divirtiendo.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Nobody was smiling. The game had lost all its magic.",
+     "es": "Nadie sonreía. El juego había perdido toda su magia.",
+     "pause": 0.5
+    },
+    {
+     "who": "lila",
+     "en": "Games are meant to make friends happy, right?",
+     "es": "Los juegos son para hacer felices a los amigos, ¿verdad?",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "That's right, Lila. Playing games is about having fun TOGETHER.",
+     "es": "Así es, Lila. Jugar se trata de divertirse JUNTOS."
+    },
+    {
+     "who": "zibu",
+     "en": "Together? Even if I don't win?",
+     "es": "¿Juntos? ¿Aunque yo no gane?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Yes! Whether you win or lose, being a good friend is what matters.",
+     "es": "¡Sí! Ganes o pierdas, lo más importante es ser un buen amigo."
+    },
+    {
+     "who": "guest",
+     "en": "Really? We can just play and be happy for each other?",
+     "es": "¿De verdad? ¿Podemos jugar y alegrarnos el uno por el otro?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Playing together is the best part!",
+     "es": "¡Sí! ¡Jugar juntos es la mejor parte!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh... I see now. I'm sorry for being loud, Croqui.",
+     "es": "Oh... ya entiendo. Perdón por gritar, Croqui.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! It's okay, Zibu. Let me jump again!",
+     "es": "¡Ribbit! Está bien, Zibu. ¡Déjame saltar otra vez!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu was ready to learn how to play fair!",
+     "es": "¡Zibu estaba listo para aprender a jugar bien!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "practicing-good-sportsmanship",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.5,
+     "y": 0.4,
+     "at": 3,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lila had a wonderful idea to help her friends.",
+     "es": "Lila tenía una idea maravillosa para ayudar a sus amigos."
+    },
+    {
+     "who": "lila",
+     "en": "Let's practice playing together!",
+     "es": "¡Vamos a practicar jugar juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "How do we practice, Lila?",
+     "es": "¿Cómo practicamos, Lila?",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "When someone catches the star... we smile and say, Good job!",
+     "es": "Cuando alguien atrapa la estrella... sonreímos y decimos: ¡Buen trabajo!"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Good job!",
+     "es": "¡Ribbit! ¡Buen trabajo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Good job! Like this?",
+     "es": "¡Buen trabajo! ¿Así?",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! And we clap softly for our friend.",
+     "es": "¡Sí! Y aplaudimos suavemente para nuestro amigo.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu practiced giving a big, friendly smile.",
+     "es": "Zibu practicó dar una gran sonrisa amigable."
+    },
+    {
+     "who": "zibu",
+     "en": "Great job, Croqui! You are so fast!",
+     "es": "¡Gran trabajo, Croqui! ¡Eres muy rápido!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Zibu! Great job to you too!",
+     "es": "¡Gracias, Zibu! ¡Gran trabajo para ti también!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "And if you win, you can say... thank you!",
+     "es": "Y si ganas, puedes decir... ¡gracias!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Thank you, everyone! That feels so nice!",
+     "es": "¡Gracias a todos! ¡Eso se siente muy bien!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Learning to play fair made everyone feel happy inside.",
+     "es": "Aprender a jugar bien hizo que todos se sintieran felices por dentro."
+    },
+    {
+     "who": "lila",
+     "en": "Ready to try the game one more time?",
+     "es": "¿Listos para intentar el juego una vez más?",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "sunset-game-success",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.75,
+     "y": 0.5,
+     "at": 1,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun was setting over the garden, glowing soft and warm.",
+     "es": "El sol se ponía sobre el jardín, brillando suave y cálido."
+    },
+    {
+     "who": "lila",
+     "en": "Look! The shiny star is resting by the flowers!",
+     "es": "¡Miren! ¡La estrella brillante está descansando junto a las flores!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Ready... set... go!",
+     "es": "¡Listos... preparados... ya!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      },
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Off they went! Croqui leaped up... jump, jump, jump!",
+     "es": "¡Allá fueron! Croqui dio un brinco... ¡salto, salto, salto!"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! I got the shiny star!",
+     "es": "¡Ribbit! ¡Atrapé la estrella brillante!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu remembered what Lila taught him.",
+     "es": "Zibu recordó lo que Lila le enseñó."
+    },
+    {
+     "who": "zibu",
+     "en": "Great job, Croqui! You caught it!",
+     "es": "¡Gran trabajo, Croqui! ¡La atrapaste!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Zibu! That was so much fun!",
+     "es": "¡Gracias, Zibu! ¡Eso fue muy divertido!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! You played so nicely together!",
+     "es": "¡Yay! ¡Jugaron tan bonito juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu didn't win the star, but he was smiling brightly.",
+     "es": "Zibu no ganó la estrella, pero estaba sonriendo alegremente."
+    },
+    {
+     "who": "zibu",
+     "en": "Playing fair is the best feeling ever!",
+     "es": "¡Jugar bien es la mejor sensación del mundo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Let's all hold the shiny star together!",
+     "es": "¡Ribbit! ¡Sostengamos la estrella brillante todos juntos!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      },
+      {
+       "who": "lila",
+       "to": 0.5
+      },
+      {
+       "who": "guest",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Winning or losing didn't matter... being good friends was best!",
+     "es": "Ganar o perder no importaba... ¡ser buenos amigos era lo mejor!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "starry-happy-ending",
+   "bg": "garden",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.5,
+     "y": 0.25,
+     "at": 0,
+     "anim": "float",
+     "color": "#FFF59D"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Night fell softly over the garden, and the shiny star glowed bright.",
+     "es": "La noche cayó suavemente sobre el jardín y la estrella brillante resplandeció."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! The shiny star is lighting up the whole sky!",
+     "es": "¡Miren! ¡La estrella brillante está iluminando todo el cielo!",
+     "mood": "surprised",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "It sparkles so gently... just for us!",
+     "es": "¡Brilla tan suavemente... solo para nosotros!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Playing fair made today so extra fun!",
+     "es": "¡Ribbit! ¡Jugar bien hizo que hoy fuera aún más divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Winning is nice, but playing together is the best!",
+     "es": "¡Sí! Ganar es lindo, ¡pero jugar juntos es lo mejor!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Being happy for your friends is the real prize!",
+     "es": "¡Alegrarse por los amigos es el verdadero premio!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "You are such great friends! Ribbit!",
+     "es": "¡Ustedes son unos grandes amigos! ¡Ribbit!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "They all remembered the magic of playing fair.",
+     "es": "Todos recordaron la magia de jugar bien.",
+     "show": {
+      "en": "FAIR PLAY",
+      "es": "JUEGO LIMPIO",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Fair play makes every game happy!",
+     "es": "¡Jugar bien hace feliz cualquier juego!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "When we play fair, everybody wins!",
+     "es": "¡Cuando jugamos bien, todos ganamos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Group hug, everyone!",
+     "es": "¡Ribbit! ¡Abrazo de grupo, todos!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      },
+      {
+       "who": "guest",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Yay for shiny stars and good friends!",
+     "es": "¡Que vivan las estrellas brillantes y los buenos amigos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "And so, under the starry sky, they shared the best prize of all... friendship! Goodnight, friends!",
+     "es": "Y así, bajo el cielo estrellado, compartieron el mejor premio de todos... ¡la amistad! ¡Buenas noches, amigos!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "guest",
+     "x": 0.5,
+     "y": 0.8
+    },
+    {
+     "who": "lila",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.5,
+     "y": 0.3,
+     "at": 0,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Win or lose, we play all day!",
+     "es": "Ganar o perder, ¡a jugar otra vez!"
+    },
+    {
+     "who": "narrator",
+     "en": "Having fun is the best way!",
+     "es": "Con los amigos la pasamos bien."
+    },
+    {
+     "who": "narrator",
+     "en": "Clap your hands and smile so bright!",
+     "es": "¡Aplaude feliz y sonríe hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing fair makes everything right!",
+     "es": "¡Jugar sin pelear es lo mejor que hay!"
+    },
+    {
+     "who": "zibu",
+     "en": "When you win, I clap for you!",
+     "es": "Si tú ganas, aplaudo por ti.",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "When you win, I smile too!",
+     "es": "¡Si tú ganas, yo soy feliz!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Stars are shiny, big and bright!",
+     "es": "Las estrellas van a brillar.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Playing together feels so right!",
+     "es": "¡Juntos siempre vamos a jugar!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Win or lose, we play all day!",
+     "es": "Ganar o perder, ¡a jugar otra vez!"
+    },
+    {
+     "who": "narrator",
+     "en": "Having fun is the best way!",
+     "es": "Con los amigos la pasamos bien."
+    },
+    {
+     "who": "narrator",
+     "en": "Clap your hands and smile so bright!",
+     "es": "¡Aplaude feliz y sonríe hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing fair makes everything right!",
+     "es": "¡Jugar sin pelear es lo mejor que hay!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Win or lose, we play all day!",
+     "es": "Ganar o perder, ¡a jugar otra vez!"
+    },
+    {
+     "who": "narrator",
+     "en": "Having fun is the best way!",
+     "es": "Con los amigos la pasamos bien."
+    },
+    {
+     "who": "narrator",
+     "en": "Clap your hands and smile so bright!",
+     "es": "¡Aplaude feliz y sonríe hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing fair makes everything right!",
+     "es": "¡Jugar sin pelear es lo mejor que hay!"
+    },
+    {
+     "who": "zibu",
+     "en": "When you win, I clap for you!",
+     "es": "Si tú ganas, aplaudo por ti.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "When you win, I smile too!",
+     "es": "¡Si tú ganas, yo soy feliz!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Stars are shiny, big and bright!",
+     "es": "Las estrellas van a brillar.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Playing together feels so right!",
+     "es": "¡Juntos siempre vamos a jugar!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Win or lose, we play all day!",
+     "es": "Ganar o perder, ¡a jugar otra vez!"
+    },
+    {
+     "who": "narrator",
+     "en": "Having fun is the best way!",
+     "es": "Con los amigos la pasamos bien."
+    },
+    {
+     "who": "narrator",
+     "en": "Clap your hands and smile so bright!",
+     "es": "¡Aplaude feliz y sonríe hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing fair makes everything right!",
+     "es": "¡Jugar sin pelear es lo mejor que hay!"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! That was so much fun!",
+     "es": "¡Croac! ¡Fue muy divertido!",
+     "mood": "happy",
+     "action": "bigjump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Te gustó la historia? ¡Recordémosla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "What game did the friends play on the hill?",
+     "es": "¿A qué jugaban los amigos en la colina?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "The shiny star game!",
+     "es": "¡Al juego de la estrella brillante!",
+     "mood": "happy",
+     "show": {
+      "en": "Star Game",
+      "es": "Juego de Estrella"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Who caught the star first?",
+     "es": "¿Quién atrapó la estrella primero?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Croqui the frog!",
+     "es": "¡Croqui la rana!",
+     "mood": "happy",
+     "show": {
+      "en": "Croqui",
+      "es": "Croqui"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How did Zibu feel when he didn't win?",
+     "es": "¿Cómo se sintió Zibu cuando no ganó?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "I felt grumpy... but then I learned to play fair!",
+     "es": "¡Me sentí enojado... pero luego aprendí a jugar bien!",
+     "mood": "sad",
+     "show": {
+      "en": "Play Fair",
+      "es": "Jugar Bien"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What do we say when a friend wins?",
+     "es": "¿Qué decimos cuando un amigo gana?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Good job!",
+     "es": "¡Buen trabajo!",
+     "mood": "happy",
+     "show": {
+      "en": "Good Job!",
+      "es": "¡Buen Trabajo!"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Is playing together the best part of any game?",
+     "es": "¿Jugar juntos es la mejor parte de cualquier juego?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Playing together is the best!",
+     "es": "¡Sí! ¡Jugar juntos es lo mejor!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "Yes!",
+      "es": "¡Sí!"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's clap for our friends right now!",
+     "es": "¡Aplaudamos a nuestros amigos ahora mismo!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Clap, clap, clap!",
+     "es": "¡Aplaudan, aplaudan, aplaudan!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "One, two, three... yay!",
+     "es": "Uno, dos, tres... ¡sí!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "You are amazing friends!",
+     "es": "¡Son unos amigos increíbles!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing fair means being happy for friends when they win and having fun whether you win or lose.",
+     "es": "Jugar bien significa alegrarse por los amigos cuando ganan y divertirse sin importar quién gane o pierda."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.5,
+     "y": 0.8
+    },
+    {
+     "who": "lila",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Keep hopping and dancing!",
+     "es": "¡Croac! ¡Sigan saltando y bailando!",
+     "mood": "happy",
+     "action": "bigjump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep029-zibu-and-the-star-game"
+}
