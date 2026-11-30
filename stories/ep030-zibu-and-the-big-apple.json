@@ -1,0 +1,1475 @@
+{
+ "slug": "zibu-and-the-big-apple",
+ "title": {
+  "en": "Zibu and the Big Red Apple",
+  "es": "Zibu y la gran manzana roja"
+ },
+ "lesson": {
+  "en": "Being kind and welcoming to friends who move or speak differently.",
+  "es": "Ser amables y acogedores con amigos que se mueven o hablan diferente."
+ },
+ "guest": {
+  "species": "duckling",
+  "name": {
+   "en": "Pipo",
+   "es": "Pipo"
+  }
+ },
+ "thumb": {
+  "en": [
+   "OH NO! THE APPLE",
+   "IS ROLLING AWAY!"
+  ],
+  "es": [
+   "¡OH NO! ¡LA MANZANA",
+   "SE ESTÁ CAYENDO!"
+  ],
+  "scene": 3
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu & The Big Red Apple 🍎 Learn Colors Red, Blue, Yellow, Green!",
+   "description": "Join Zibu, Lila, and Pipo the Duckling in a fun adventure! 🍎\nWhen a big red apple rolls away, Zibu and Lila learn how wonderful it is to be kind to someone new and different! 🐥\nChildren will learn colors: RED, BLUE, YELLOW, and GREEN with big colorful words on screen! 🎨\nPerfect for toddlers and preschoolers aged 2 to 6.\n#ZibuAndFriends #LearnColors #KindnessForKids #PreschoolLearning #ToddlerCartoons",
+   "tags": [
+    "zibu and friends",
+    "learn colors for toddlers",
+    "red blue yellow green",
+    "duckling cartoon",
+    "kindness for kids",
+    "apple story for toddlers",
+    "preschool colors",
+    "educational video for ages 2-6",
+    "zibu cartoon",
+    "kids cartoon colors",
+    "sharing and kindness",
+    "toddler learning video"
+   ]
+  },
+  "es": {
+   "title": "Zibu y la Gran Manzana Roja 🍎 ¡Aprende los Colores Rojo, Azul, Amarillo, Verde!",
+   "description": "¡Acompaña a Zibu, Lila y el patito Pipo en una divertida aventura! 🍎\nCuando una gran manzana roja rueda, Zibu y Lila aprenden a ser amables con alguien diferente. 🐥\nLos niños aprenderán los colores: ROJO, AZUL, AMARILLO y VERDE con grandes palabras en pantalla. 🎨\nIdeal para niños de 2 a 6 años.\n#ZibuYSusAmigos #AprenderColores #AmabilidadNiños #DibujosAnimados #VideosEducativos",
+   "tags": [
+    "zibu y sus amigos",
+    "aprender colores niños",
+    "rojo azul amarillo verde",
+    "patito dibujo animado",
+    "amabilidad para niños",
+    "cuento de la manzana",
+    "colores preescolar",
+    "videos educativos 2 a 6 años",
+    "zibu en español",
+    "dibujos para ninos",
+    "valores para ninos",
+    "videos infantiles educacion"
+   ]
+  }
+ },
+ "object": "apple",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Oh no! The big red apple is rolling!",
+     "es": "¡Oh no! ¡La gran manzana roja rueda!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us catch it?",
+     "es": "Amigo, ¿nos ayudas a atraparla?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's run together!",
+     "es": "¡Vamos juntos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "apple",
+     "x": 0.65,
+     "y": 0.7,
+     "anim": "bounce",
+     "color": "#ff0000"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Big Red Apple!",
+     "es": "¡Zibu y la gran manzana roja!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "meet-pipo-and-apple",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.38
+    },
+    {
+     "who": "guest",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "apple",
+     "x": 0.65,
+     "y": 0.7,
+     "at": 7,
+     "anim": "bounce",
+     "color": "#ff0000"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a bright, sunny day in the garden.",
+     "es": "Era un día brillante y soleado en el jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! The sun is shining!",
+     "es": "¡Mira, Lila! ¡El sol está brillando!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "It's a beautiful day to play outside!",
+     "es": "¡Es un día hermoso para jugar afuera!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, a tiny duckling waddled into the garden.",
+     "es": "De repente, un patito se acercó al jardín.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Quack... quack! Hello, friends!",
+     "es": "¡Cua... cua! ¡Hola, amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh! Hello there! What is your name?",
+     "es": "¡Oh! ¡Hola! ¿Cómo te llamas?",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "I am Pipo! Look what I brought!",
+     "es": "¡Soy Pipo! ¡Miren lo que traje!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Pipo was pushing a big, shiny red apple!",
+     "es": "¡Pipo venía empujando una gran manzana roja y brillante!"
+    },
+    {
+     "who": "lila",
+     "en": "Wow! That apple is so huge!",
+     "es": "¡Guao! ¡Esa manzana es enorme!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yummy! It looks so delicious!",
+     "es": "¡Ñam! ¡Se ve tan deliciosa!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! I want to share it with you!",
+     "es": "¡Cua! ¡Quiero compartirla con ustedes!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh no! The apple slipped from Pipo's flippers!",
+     "es": "¡Oh, no! ¡La manzana se le resbaló a Pipo!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.8
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Oh! Look! It's rolling away!",
+     "es": "¡Uy! ¡Miren! ¡Se está rodando!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Wait, big apple! Stop!",
+     "es": "¡Espera, gran manzana! ¡Detente!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "The big red apple rolled right down the path...",
+     "es": "La gran manzana roja rodó por el camino...",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "chasing-down-the-hill",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.1
+    },
+    {
+     "who": "lila",
+     "x": 0.25
+    },
+    {
+     "who": "guest",
+     "x": 0.4
+    }
+   ],
+   "props": [
+    {
+     "what": "apple",
+     "x": 0.85,
+     "y": 0.65,
+     "at": 0,
+     "until": 8,
+     "color": "#ff0000"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The big red apple rolled all the way to the hill!",
+     "es": "¡La gran manzana roja rodó hasta la colina!"
+    },
+    {
+     "who": "zibu",
+     "en": "Run, Lila, run! We can catch it!",
+     "es": "¡Corre, Lila, corre! ¡Podemos atraparla!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "I'm running as fast as I can!",
+     "es": "¡Estoy corriendo lo más rápido que puedo!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.68
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila ran fast up the hill.",
+     "es": "Zibu y Lila corrieron rápido subiendo la colina."
+    },
+    {
+     "who": "guest",
+     "en": "Quack... quack... wait for me!",
+     "es": "¡Cua... cua... espérenme!",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.25
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Pipo waddled slowly behind. He could not run fast.",
+     "es": "Pipo caminaba despacito atrás. No podía correr rápido."
+    },
+    {
+     "who": "lila",
+     "en": "Whoosh! The apple is rolling faster!",
+     "es": "¡Fiuuu! ¡La manzana está rodando más rápido!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh no! It rolled right past us!",
+     "es": "¡Oh, no! ¡Pasó zumbando al lado nuestro!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "The apple bounced over the grass and rolled away.",
+     "es": "La manzana rebotó en el pasto y siguió rodando."
+    },
+    {
+     "who": "guest",
+     "en": "Quack... I walk a little slow...",
+     "es": "¡Cua... yo camino un poco despacio...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Pipo? Are you okay, friend?",
+     "es": "¿Pipo? ¿Estás bien, amigo?",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "I sound and move a bit differently...",
+     "es": "Hablo y me muevo un poco diferente...",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "That's okay, Pipo! We love having you here!",
+     "es": "¡No importa, Pipo! ¡Nos encanta tenerte aquí!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! We can all go together!",
+     "es": "¡Sí! ¡Podemos ir todos juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! Thank you, sweet friends!",
+     "es": "¡Cua! ¡Gracias, amigos lindos!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "pipo-saves-the-apple",
+   "bg": "river",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.55
+    }
+   ],
+   "props": [
+    {
+     "what": "apple",
+     "x": 0.8,
+     "y": 0.75,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Look! The big red apple stopped right near the water!",
+     "es": "¡Miren! ¡La gran manzana roja se detuvo cerca del agua!"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh no! It's right next to the river!",
+     "es": "¡Oh, no! ¡Está justo al lado del río!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Oh dear... we must be careful! We shouldn't go near the water!",
+     "es": "¡Ay! ¡Debemos tener cuidado! ¡No debemos acercarnos al agua!",
+     "mood": "scared"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila is right. Zibu and Lila stayed safely on the path.",
+     "es": "Lila tiene razón. Zibu y Lila se quedaron seguros en el camino."
+    },
+    {
+     "who": "guest",
+     "en": "Quack quack! I can swim! Ducks love the water!",
+     "es": "¡Cua, cua! ¡Yo puedo nadar! ¡A los patitos nos encanta el agua!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Pipo slowly waddled into the shallow water and swam so softly!",
+     "es": "¡Pipo se deslizó despacito al agua poco profunda y nadó muy suave!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Wow! Look at Pipo go!",
+     "es": "¡Vaya! ¡Miren a Pipo!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "He is such a fantastic swimmer!",
+     "es": "¡Es un nadador fantástico!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! Gently... push!",
+     "es": "¡Cua! Empujo... ¡con cuidado!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "With a soft nudge of his beak, Pipo pushed the apple safely back!",
+     "es": "¡Con un empujoncito de su pico, Pipo regresó la manzana a un lugar seguro!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! You saved the apple, Pipo!",
+     "es": "¡Bien! ¡Salvaste la manzana, Pipo!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Thank you, Pipo! You were amazing!",
+     "es": "¡Gracias, Pipo! ¡Estuviste increíble!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! Swimming is my special skill!",
+     "es": "¡Cua! ¡Nadar es mi habilidad especial!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone smiled. Pipo was a wonderful helper!",
+     "es": "¡Todos sonrieron. ¡Pipo era un ayudante maravilloso!"
+    }
+   ]
+  },
+  {
+   "id": "learning-the-colors",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "apple",
+     "x": 0.45,
+     "y": 0.75,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "As the sun began to set, Zibu, Lila, and Pipo sat happily in the garden.",
+     "es": "Cuando el sol empezó a ponerse, Zibu, Lila y Pipo se sentaron felices en el jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at our big apple! It is so bright RED!",
+     "es": "¡Miren nuestra gran manzana! ¡Es de un ROJO muy brillante!",
+     "mood": "happy",
+     "show": {
+      "en": "RED",
+      "es": "ROJO",
+      "color": "#FF0000"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Yes! RED like a yummy strawberry!",
+     "es": "¡Sí! ¡ROJO como una rica fresa!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! Look up! The sky is shiny BLUE!",
+     "es": "¡Cua! ¡Miren arriba! ¡El cielo es de un AZUL brillante!",
+     "mood": "happy",
+     "show": {
+      "en": "BLUE",
+      "es": "AZUL",
+      "color": "#0000FF"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Ooh! Beautiful BLUE!",
+     "es": "¡Oh! ¡Hermoso AZUL!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, Lila pointed at the warm setting sun.",
+     "es": "Entonces, Lila señaló el cálido sol del atardecer."
+    },
+    {
+     "who": "lila",
+     "en": "Look at the sun! It is bright YELLOW!",
+     "es": "¡Miren el sol! ¡Es de color AMARILLO brillante!",
+     "mood": "happy",
+     "show": {
+      "en": "YELLOW",
+      "es": "AMARILLO",
+      "color": "#FFFF00"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Quack! Warm YELLOW light!",
+     "es": "¡Cua! ¡Cálida luz AMARILLA!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "And look under our feet! The soft grass is GREEN!",
+     "es": "¡Y miren debajo de nuestros pies! ¡El pasto suave es VERDE!",
+     "mood": "happy",
+     "show": {
+      "en": "GREEN",
+      "es": "VERDE",
+      "color": "#00FF00"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Lovely GREEN grass!",
+     "es": "¡Sí! ¡Lindo pasto VERDE!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Red, blue, yellow, and green! The garden was filled with beautiful colors!",
+     "es": "¡Rojo, azul, amarillo y verde! ¡El jardín estaba lleno de hermosos colores!"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! Colors make the world so happy!",
+     "es": "¡Cua! ¡Los colores hacen el mundo muy feliz!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "And sharing colors with friends is the best!",
+     "es": "¡Y compartir los colores con amigos es lo mejor!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "What a wonderful sunset in the garden!",
+     "es": "¡Qué maravilloso atardecer en el jardín!"
+    }
+   ]
+  },
+  {
+   "id": "sharing-the-apple",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.7,
+     "y": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "apple",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 1,
+     "anim": "bounce",
+     "color": "#FF2222"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Pipo went inside the cozy room with the apple.",
+     "es": "Zibu, Lila y Pipo entraron a la cómoda habitación con la manzana."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at our big red apple! It looks delicious!",
+     "es": "¡Miren nuestra gran manzana roja! ¡Se ve deliciosa!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "It is time to share with our new friend!",
+     "es": "¡Es hora de compartir con nuestro nuevo amigo!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu carefully helped cut the big apple into yummy pieces.",
+     "es": "Zibu ayudó con cuidado a cortar la gran manzana en ricos trozos."
+    },
+    {
+     "who": "zibu",
+     "en": "Pipo, the very first slice is for you!",
+     "es": "¡Pipo, el primer trozo es para ti!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "We are so happy you are here, Pipo!",
+     "es": "¡Estamos muy felices de que estés aquí, Pipo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! Thank you so much, Zibu and Lila!",
+     "es": "¡Cua! ¡Muchas gracias, Zibu y Lila!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Pipo took a big crunch of the apple slice.",
+     "es": "Pipo le dio un gran mordisco al trozo de manzana."
+    },
+    {
+     "who": "guest",
+     "en": "Quack quack! Yum! This apple is so sweet!",
+     "es": "¡Cua, cua! ¡Mmm! ¡Esta manzana está muy dulce!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Pipo likes it!",
+     "es": "¡Bien! ¡A Pipo le gusta!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Having a duckling friend is the best!",
+     "es": "¡Tener un amigo patito es lo mejor!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! I love making new friends with you!",
+     "es": "¡Cua! ¡Me encanta hacer nuevos amigos con ustedes!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone enjoyed the sweet apple together in the room.",
+     "es": "Todos disfrutaron juntos de la dulce manzana en la habitación.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "the-kindness-lesson",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75,
+     "y": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "apple",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 1,
+     "color": "#FF2222"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, they went back outside to the sunny garden.",
+     "es": "Más tarde, volvieron afuera al soleado jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Pipo waddles slowly, but he swims super fast!",
+     "es": "Pipo camina despacio, ¡pero nada súper rápido!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "And his quacks are so cheerful and sweet!",
+     "es": "¡Y sus cuac son muy alegres y dulces!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! Everyone is special in their own way!",
+     "es": "¡Cua! ¡Todos somos especiales a nuestra manera!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "That's right! Some friends move fast, and some move slow.",
+     "es": "¡Así es! Algunos amigos se mueven rápido y otros despacio.",
+     "show": {
+      "en": "KIND",
+      "es": "AMABLE",
+      "color": "#FFCC00"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "And being kind to everyone makes us all happy!",
+     "es": "¡Y ser amables con todos nos hace felices a todos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Welcoming new friends is so wonderful!",
+     "es": "¡Dar la bienvenida a nuevos amigos es maravilloso!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Quack quack! I feel so happy and safe here!",
+     "es": "¡Cua, cua! ¡Me siento muy feliz y seguro aquí!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "When we welcome others with kindness, everyone smiles!",
+     "es": "Cuando recibimos a otros con amabilidad, ¡todos sonríen!"
+    },
+    {
+     "who": "zibu",
+     "en": "You are our wonderful friend, Pipo!",
+     "es": "¡Eres nuestro maravilloso amigo, Pipo!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "We love having you in our garden!",
+     "es": "¡Nos encanta tenerte en nuestro jardín!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! Thank you for being such great friends!",
+     "es": "¡Cua! ¡Gracias por ser tan buenos amigos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "What a sweet lesson about kindness and friendship!",
+     "es": "¡Qué lección tan dulce sobre la amabilidad y la amistad!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "happy-quacks-together",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "apple",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Out in the sunny garden, it was time for a happy celebration!",
+     "es": "¡En el soleado jardín, era hora de una feliz celebración!"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's do the waddle dance like Pipo!",
+     "es": "¡Hagamos el baile del contoneo como Pipo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Waddle, waddle, quack, quack!",
+     "es": "¡Sí! ¡Contoneo, contoneo, cua, cua!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Quack, quack! Look at us dance!",
+     "es": "¡Cua, cua! ¡Miren cómo bailamos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Pipo waddled happily together around their big red apple.",
+     "es": "Zibu, Lila y Pipo se contoneaban felices alrededor de su gran manzana roja.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.5
+      },
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Waddling is so much fun!",
+     "es": "¡Contonearse es súper divertido!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And sharing with friends is the best!",
+     "es": "¡Y compartir con amigos es lo mejor!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! I love my new friends!",
+     "es": "¡Cua! ¡Amo a mis nuevos amigos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone is special in their own way!",
+     "es": "¡Todos somos especiales a nuestra manera!",
+     "show": {
+      "en": "FRIENDS",
+      "es": "AMIGOS",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Can you waddle with us too?",
+     "es": "¿Ustedes también pueden contonearse con nosotros?",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Come on! Quack, quack, waddle!",
+     "es": "¡Vamos! ¡Cua, cua, contoneo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Quack, quack! Bye-bye, everyone!",
+     "es": "¡Cua, cua! ¡Adiós a todos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Nos vemos la próxima vez, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Goodbye, friends! See you soon for another fun day!",
+     "es": "¡Adiós, amigos! ¡Nos vemos pronto para otro día divertido!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "apple",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The Apple of Kindness Song!",
+     "es": "¡La canción de la manzana y la amabilidad!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Share a smile and share a friend!",
+     "es": "¡Comparte una sonrisa y un amigo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Kindness makes our hearts expand!",
+     "es": "¡La bondad hace crecer nuestro corazón!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Waddle, walk, or run along!",
+     "es": "¡Waddle, camina o corre junto a mí!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Sing our happy garden song!",
+     "es": "¡Canta nuestra alegre canción del jardín!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Pipo waddles in the sun,",
+     "es": "Pipo camina bajo el sol,",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Sharing apples is so much fun!",
+     "es": "¡Compartir manzanas es muy divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Different ways to move and play,",
+     "es": "Diferentes formas de moverse y jugar,",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Making friends is bright today!",
+     "es": "¡Hacer amigos alegra el día!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Share a smile and share a friend!",
+     "es": "¡Comparte una sonrisa y un amigo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Kindness makes our hearts expand!",
+     "es": "¡La bondad hace crecer nuestro corazón!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Waddle, walk, or run along!",
+     "es": "¡Waddle, camina o corre junto a mí!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Sing our happy garden song!",
+     "es": "¡Canta nuestra alegre canción del jardín!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Share a smile and share a friend!",
+     "es": "¡Comparte una sonrisa y un amigo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Kindness makes our hearts expand!",
+     "es": "¡La bondad hace crecer nuestro corazón!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Waddle, walk, or run along!",
+     "es": "¡Waddle, camina o corre junto a mí!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Sing our happy garden song!",
+     "es": "¡Canta nuestra alegre canción del jardín!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Pipo waddles in the sun,",
+     "es": "Pipo camina bajo el sol,",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Sharing apples is so much fun!",
+     "es": "¡Compartir manzanas es muy divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Different ways to move and play,",
+     "es": "Diferentes formas de moverse y jugar,",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Making friends is bright today!",
+     "es": "¡Hacer amigos alegra el día!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Share a smile and share a friend!",
+     "es": "¡Comparte una sonrisa y un amigo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Kindness makes our hearts expand!",
+     "es": "¡La bondad hace crecer nuestro corazón!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Waddle, walk, or run along!",
+     "es": "¡Waddle, camina o corre junto a mí!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Sing our happy garden song!",
+     "es": "¡Canta nuestra alegre canción del jardín!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Quack quack! Singing is so sweet!",
+     "es": "¡Cuac, cuac! ¡Cantar es muy dulce!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "apple",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Te gustó la historia? ¡Recordémosla juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "What animal is Zibu and Lila's new friend?",
+     "es": "¿Qué animal es el nuevo amigo de Zibu y Lila?",
+     "mood": "happy",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "A duckling!",
+     "es": "¡Un patito!",
+     "mood": "happy",
+     "show": {
+      "en": "Duckling",
+      "es": "Patito",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What fruit rolled down the hill?",
+     "es": "¿Qué fruta rodó por la colina?",
+     "mood": "happy",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "A big red apple!",
+     "es": "¡Una gran manzana roja!",
+     "mood": "happy",
+     "show": {
+      "en": "Apple",
+      "es": "Manzana",
+      "color": "#FF0000"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did the apple stop?",
+     "es": "¿Dónde se detuvo la manzana?",
+     "mood": "happy",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Near the river!",
+     "es": "¡Cerca del río!",
+     "mood": "happy",
+     "show": {
+      "en": "River",
+      "es": "Río",
+      "color": "#00BFFF"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Who swam in the water to save it?",
+     "es": "¿Quién nadó en el agua para salvarla?",
+     "mood": "happy",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Pipo the duckling!",
+     "es": "¡Pipo el patito!",
+     "mood": "happy",
+     "show": {
+      "en": "Pipo",
+      "es": "Pipo",
+      "color": "#FFA500"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What color was the sky?",
+     "es": "¿De qué color era el cielo?",
+     "mood": "happy",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Shiny blue!",
+     "es": "¡Azul brillante!",
+     "mood": "happy",
+     "show": {
+      "en": "Blue",
+      "es": "Azul",
+      "color": "#0000FF"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Can you waddle like Pipo with us?",
+     "es": "¿Puedes caminar como patito con nosotros?",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Waddle, waddle, quack, quack!",
+     "es": "¡Waddle, waddle, cuac, cuac!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Great job, friends!",
+     "es": "¡Buen trabajo, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Ser amables y acogedores con amigos que se mueven o hablan diferente.",
+     "es": "Ser amables y acogedores con amigos que se mueven o hablan diferente.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "apple",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Quack quack! Waddle and dance!",
+     "es": "¡Cuac, cuac! ¡A caminar y bailar!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep030-zibu-and-the-big-apple"
+}
