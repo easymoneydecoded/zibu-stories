@@ -78,7 +78,7 @@ def lineas_pt(story: dict) -> list[str] | None:
     body = {"contents": [{"parts": [{"text":
         "Translate these 2 short lines of a kids' cartoon thumbnail from Spanish to Brazilian Portuguese. Same style "
         "(uppercase if uppercase, keep the closing ! marks but NEVER use ¡ or ¿, they do not exist in Portuguese), "
-        "max 16 characters per line. Answer ONLY a JSON array of 2 strings.\n"
+        "max 20 characters per line, complete words and grammatical. Answer ONLY a JSON array of 2 strings.\n"
         + json.dumps(es, ensure_ascii=False)}]}]}
     for model in ("gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"):
         try:
@@ -87,7 +87,7 @@ def lineas_pt(story: dict) -> list[str] | None:
             txt = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
             lines = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
             if isinstance(lines, list) and len(lines) == 2:
-                return [str(x)[:18] for x in lines]
+                return [str(x).strip() for x in lines]   # nunca cortar: salia "ONDE ESTA O GIZ DE"
         except Exception:  # noqa: BLE001
             continue
     return None
@@ -178,5 +178,34 @@ def main(langs: list[str]) -> None:
     telegram(msg)
 
 
+def arreglar(cual: str) -> None:
+    """Sube una miniatura ya hecha y revisada (public/ep/<ep>/thumb-ai-<lang>.png, en el repo) al video de ese
+    episodio en ese canal. Uso: python scripts/rethumb.py fix ep031-zibu-crayons-promise:pt
+    Con texto ("ep031-zibu-crayons-promise:pt:AH, NAO!|CADE O GIZ DE CERA?") la hace antes con IA."""
+    ep, lang, *texto = cual.split(":", 2)
+    ledger = json.loads((BASE / "stories" / "ledger.json").read_text(encoding="utf-8"))
+    e = next(x for x in ledger if x["id"] == ep)
+    e = {"id": ep, "date": e["date"], "story": json.loads((BASE / "stories" / f"{ep}.json").read_text(encoding="utf-8"))}
+    yt = youtube(lang)
+    vid = emparejar(lang, [e], videos(yt)).get(ep)
+    f = BASE / "public" / "ep" / ep / f"thumb-ai-{lang}.png"
+    if texto:   # "ep:pt:LINEA 1|LINEA 2": imagen nueva (estilo del episodio) + titulo comprobado por Gemini
+        st = e["story"]
+        st.setdefault("thumb", {})[lang] = [x.strip() for x in texto[0].split("|")]
+        ref = A.ref_v2(st) if st.get("style") == "v2" else BASE / "public" / "ref" / f"cast-{st['guest']['species']}.png"
+        base = A.openai(st, ref)
+        if base:
+            A.texted(st, base, langs=(lang,), tries=3)
+    if not vid or not f.exists():
+        raise SystemExit(f"no encuentro el video ({vid}) o la miniatura ({f.exists()})")
+    yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(f), mimetype="image/png")).execute()
+    msg = f"🖼️ Zibu: miniatura de {ep} [{lang}] corregida -> https://youtu.be/{vid}"
+    print(msg)
+    telegram(msg)
+
+
 if __name__ == "__main__":
-    main(sys.argv[1].split(","))
+    if sys.argv[1] == "fix":
+        arreglar(sys.argv[2])
+    else:
+        main(sys.argv[1].split(","))

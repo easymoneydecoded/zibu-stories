@@ -11,6 +11,9 @@ on:
       langs:
         description: 'Idiomas separados por comas'
         default: 'es,pt,en'
+      fix:
+        description: 'Solo subir una miniatura ya hecha del repo: episodio:idioma (p. ej. ep031-zibu-crayons-promise:pt)'
+        default: ''
 
 concurrency:
   group: zibu-rethumb
@@ -41,6 +44,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID:   ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
+          if [ -n "${{ inputs.fix }}" ]; then python scripts/rethumb.py fix "${{ inputs.fix }}"; exit 0; fi
           python scripts/rethumb.py "${{ inputs.langs || 'es,pt,en' }}"
           python scripts/compilation.py rethumb      # recopilatorios que aun tengan la miniatura antigua
       - name: Guardar lo hecho

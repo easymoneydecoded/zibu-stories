@@ -260,7 +260,7 @@ slides, swings, other toys, books, other food...), because the children would no
 Return ONLY JSON:
 {{"slug": "kebab-case, 2-4 words", "title": {{"en", "es"}}, "lesson": {{"en", "es"}},
  "guest": {{"species": "{species}", "name": {{"en", "es"}}}},
- "thumb": {{"en": [2 very short lines for the thumbnail, max 16 characters each], "es": [2 very short lines, max 16 characters each], "scene": index of the most exciting story scene, where something HAPPENS to the object (1-based position in the full episode, the title scene is 0)}},
+ "thumb": {{"en": [2 very short lines for the thumbnail, max 20 characters each, complete and grammatical], "es": [2 very short lines, max 20 characters each], "scene": index of the most exciting story scene, where something HAPPENS to the object (1-based position in the full episode, the title scene is 0)}},
    The thumbnail text tells the ACTION or the problem with emotion, like a cry of surprise, NEVER just the name of
    the object or of the lesson: good "OH NO!" + "THE KITE FLEW!", "WHERE IS" + "THE GIFT?", "CATCH THE" + "BALL!";
    bad "THE WATERING CAN!", "SHAPES GIFT".

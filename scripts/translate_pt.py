@@ -66,7 +66,7 @@ def traducir(story: dict) -> dict:
     nodos(story, todos)
     for a in range(0, len(todos), LOTE):
         lote = todos[a:a + LOTE]
-        items = [{"en": n["en"], "es": n["es"]} | ({"max": 16} if n is story.get("thumb") else {}) for n in lote]
+        items = [{"en": n["en"], "es": n["es"]} | ({"max": 20} if n is story.get("thumb") else {}) for n in lote]
         for intento in range(3):
             pt = gemini(prompt(items), max_tokens=16000, temperature=0.3).get("pt", [])
             ok = len(pt) == len(lote) and all(
@@ -79,8 +79,10 @@ def traducir(story: dict) -> dict:
             raise RuntimeError("Gemini no devolvio una traduccion completa")
         for n, p in zip(lote, pt):
             n["pt"] = p
+    # Antes se cortaba cada linea a 18 letras y salian miniaturas con la frase a medias ("ONDE ESTA O GIZ DE");
+    # ahora se deja entera: el titulo de la miniatura se dibuja en varias lineas y aguanta frases algo mas largas
     if isinstance(story.get("thumb", {}).get("pt"), list):
-        story["thumb"]["pt"] = [s[:18] for s in story["thumb"]["pt"]]
+        story["thumb"]["pt"] = [s.strip() for s in story["thumb"]["pt"]]
     story["youtube"]["pt"] = youtube_pt(story)
     return story
 
