@@ -1,0 +1,1330 @@
+{
+ "slug": "zibu-crayons-promise",
+ "title": {
+  "en": "Zibu Keeps His Promise",
+  "es": "Zibu Cumple su Promesa"
+ },
+ "lesson": {
+  "en": "Keeping your promises helps your friends trust you.",
+  "es": "Cumplir tus promesas ayuda a que tus amigos confíen en ti."
+ },
+ "guest": {
+  "species": "mouse",
+  "name": {
+   "en": "Milo",
+   "es": "Milo"
+  }
+ },
+ "thumb": {
+  "en": [
+   "OH NO!",
+   "WHERE IS CRAYON?"
+  ],
+  "es": [
+   "¡OH NO!",
+   "¿DÓNDE ESTÁ?"
+  ],
+  "scene": 4
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu Keeps His Promise 🖍️ | Learn Emotions & Keeping Promises | Zibu and Friends",
+   "description": "Zibu promises Milo the mouse to protect his special crayon! But when the crayon rolls away in the forest, Zibu works hard to find it and keep his word. Along the way, children learn about emotions: happy, sad, and surprised! Watch Zibu learn why keeping a promise is so important. Perfect for toddlers and preschoolers aged 2 to 6.\n\n#ZibuAndFriends #PreschoolLearning #EmotionsForKids #LearnPromises",
+   "tags": [
+    "Zibu",
+    "Zibu and Friends",
+    "preschool",
+    "emotions for kids",
+    "keeping promises",
+    "happy sad surprised",
+    "toddler learning",
+    "educational videos",
+    "cartoons for kids",
+    "mouse",
+    "crayons",
+    "social skills"
+   ]
+  },
+  "es": {
+   "title": "Zibu Cumple su Promesa 🖍️ | Aprende Emociones y Promesas | Zibu y sus Amigos",
+   "description": "¡Zibu le promete a Milo el ratón cuidar su crayón especial! Pero cuando el crayón se rueda en el bosque, Zibu se esfuerza por encontrarlo y cumplir su palabra. ¡En el camino, los niños aprenden sobre las emociones: feliz, triste y sorprendido! Descubre por qué es tan importante cumplir las promesas. Ideal para niños de 2 a 6 años.\n\n#ZibuYSusAmigos #AprendeJugando #EmocionesParaNiños #VideosEducativos",
+   "tags": [
+    "Zibu",
+    "Zibu y sus amigos",
+    "preescolar",
+    "videos infantiles",
+    "emociones para niños",
+    "cumplir promesas",
+    "feliz triste sorprendido",
+    "aprendizaje temprano",
+    "dibujos animados",
+    "raton",
+    "crayones"
+   ]
+  }
+ },
+ "object": "crayons",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Oh no! Milo's crayon dropped!",
+     "es": "¡Oh no! ¡El crayón de Milo cayó!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us find it?",
+     "es": "¡Amigo, ¿nos ayudas a encontrarlo?!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's keep our promise together!",
+     "es": "¡Cumplamos la promesa juntos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "crayons",
+     "x": 0.45,
+     "y": 0.65,
+     "color": "#ff4500"
+    },
+    {
+     "what": "crayons",
+     "x": 0.25,
+     "y": 0.8,
+     "color": "#ff4500"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu Keeps His Promise!",
+     "es": "¡Zibu Cumple su Promesa!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "a-special-promise",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": -0.2,
+     "y": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "crayons",
+     "x": 0.35,
+     "y": 0.6,
+     "at": 5,
+     "color": "orange"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In Zibu's cozy room, a special little visitor came to say hello.",
+     "es": "En la acogedora habitación de Zibu, un pequeño y especial visitante vino a saludar."
+    },
+    {
+     "who": "narrator",
+     "en": "Milo the mouse walked in with a big smile!",
+     "es": "¡Milo el ratón entró con una gran sonrisa!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.3,
+       "toY": 0.6
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, Milo! Welcome to my room!",
+     "es": "¡Hola, Milo! ¡Bienvenido a mi habitación!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.15
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Hi, Milo! It is so nice to see you!",
+     "es": "¡Hola, Milo! ¡Qué bueno verte!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Hello, friends! Look what I brought today!",
+     "es": "¡Hola, amigos! ¡Miren lo que traje hoy!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Milo held up a bright, shiny orange crayon.",
+     "es": "Milo levantó un crayón de color naranja brillante."
+    },
+    {
+     "who": "guest",
+     "en": "It is my favorite crayon. But I have to go visit my nest now.",
+     "es": "Es mi crayón favorito. Pero ahora tengo que ir a visitar mi nido."
+    },
+    {
+     "who": "guest",
+     "en": "Zibu, can you please hold it safely for me?",
+     "es": "Zibu, ¿puedes guardarlo de forma segura por mí?"
+    },
+    {
+     "who": "zibu",
+     "en": "Ooh! A shiny crayon! Yes, I can!",
+     "es": "¡Uy! ¡Un crayón brillante! ¡Sí, puedo!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Do you promise to take good care of it?",
+     "es": "¿Prometes cuidarlo muy bien?"
+    },
+    {
+     "who": "zibu",
+     "en": "I promise, Milo! I will guard it with all my heart!",
+     "es": "¡Te lo prometo, Milo! ¡Lo cuidaré con todo mi corazón!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Milo smiled happily and left the crayon with Zibu.",
+     "es": "Milo sonrió feliz y le dejó el crayón a Zibu.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 1.2,
+       "toY": 0.6
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "That is a big promise, Zibu. You are a wonderful friend.",
+     "es": "Esa es una gran promesa, Zibu. Eres un amigo maravilloso.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "protecting-the-crayon",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.4
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "crayons",
+     "x": 0.4,
+     "y": 0.55,
+     "at": 0,
+     "color": "orange"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila went out to play in the sunny garden.",
+     "es": "Zibu y Lila salieron a jugar al jardín soleado."
+    },
+    {
+     "who": "zibu",
+     "en": "Whee! The garden is so much fun today!",
+     "es": "¡Wii! ¡El jardín es muy divertido hoy!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's run and jump, Lila! Come on!",
+     "es": "¡Vamos a correr y brincar, Lila! ¡Ven!",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu started to run, but then he remembered something very important.",
+     "es": "Zibu empezó a correr, pero entonces recordó algo muy importante."
+    },
+    {
+     "who": "lila",
+     "en": "Zibu, wait! Are you holding Milo's crayon safely?",
+     "es": "¡Zibu, espera! ¿Estás cuidando bien el crayón de Milo?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh! My promise!",
+     "es": "¡Ay! ¡Mi promesa!",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu stopped running right away. He held the orange crayon carefully with both hands.",
+     "es": "Zibu dejó de correr de inmediato. Sostuvo el crayón naranja con mucho cuidado con ambas manos."
+    },
+    {
+     "who": "zibu",
+     "en": "I almost forgot! I must keep my promise to Milo.",
+     "es": "¡Casi lo olvido! Debo cumplir mi promesa a Milo.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "You are doing great, Zibu! Holding it with two hands is very safe.",
+     "es": "¡Lo estás haciendo muy bien, Zibu! Sostenerlo con las dos manos es muy seguro.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! I want Milo to trust me. I will not let it fall!",
+     "es": "¡Sí! Quiero que Milo confíe en mí. ¡No dejaré que se caiga!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu walked slowly and steadily, keeping the crayon safe in his hands.",
+     "es": "Zibu caminó lenta y firmemente, manteniendo el crayón seguro en sus manos.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      },
+      {
+       "who": "lila",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Keeping your promise means taking good care of what your friends give you.",
+     "es": "Cumplir tu promesa significa cuidar bien lo que tus amigos te dan.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "the-crayon-rolls-away",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.45
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "crayons",
+     "x": 0.45,
+     "y": 0.65,
+     "at": 0,
+     "until": 2,
+     "color": "#ff4500"
+    },
+    {
+     "what": "crayons",
+     "x": 0.25,
+     "y": 0.8,
+     "at": 3,
+     "color": "#ff4500"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "While walking through the forest, the crayon suddenly slipped!",
+     "es": "Mientras caminaban por el bosque, ¡el crayón se resbaló de repente!"
+    },
+    {
+     "who": "zibu",
+     "en": "Whoa! Oh no! Hold on...",
+     "es": "¡Uy! ¡Ay, no! Espera...",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "The bright crayon rolled, roll, roll, right into the tall green grass.",
+     "es": "El crayón brillante rodó y rodó, directo hacia el pasto alto y verde.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Oh, it went into the grass! Where is it?",
+     "es": "¡Ay, se metió en el pasto! ¿Dónde está?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't worry! We will find it together!",
+     "es": "¡No te preocupes! ¡Lo encontraremos juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila looked under the leaves and behind the soft green bushes.",
+     "es": "Zibu y Lila buscaron bajo las hojas y detrás de los arbustos verdes y suaves.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      },
+      {
+       "who": "lila",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Is it over here, Zibu?",
+     "es": "¿Está por aquí, Zibu?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Let me check... Hmm... not here!",
+     "es": "Déjame ver... Mmm... ¡aquí no!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, Zibu saw a bright flash of color near a little flower.",
+     "es": "Entonces, Zibu vio un destello brillante de color cerca de una flor pequeña."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! There it is! I see it!",
+     "es": "¡Mira! ¡Ahí está! ¡Lo veo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu reached out and picked up the crayon very carefully.",
+     "es": "Zibu estiró la mano y levantó el crayón con mucho cuidado."
+    },
+    {
+     "who": "lila",
+     "en": "Yay! You found it, Zibu!",
+     "es": "¡Yupi! ¡Lo encontraste, Zibu!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! It is safe and sound. My promise is safe too!",
+     "es": "¡Sí! Está sano y salvo. ¡Mi promesa también está a salvo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu held the crayon tightly in his hands, feeling very proud.",
+     "es": "Zibu sostuvo el crayón con fuerza en sus manos, sintiéndose muy orgulloso.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-emotions",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.4
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On top of the hill, Zibu stopped to think about their little adventure.",
+     "es": "En la cima de la colina, Zibu se detuvo a pensar en su pequeña aventura."
+    },
+    {
+     "who": "lila",
+     "en": "That was a big scare when the crayon rolled away, Zibu!",
+     "es": "¡Qué gran susto nos dimos cuando el crayón rodó lejos, Zibu!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! I felt so many different things!",
+     "es": "¡Sí! ¡Sentí tantas cosas diferentes!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "When the crayon started to slip, Zibu felt...",
+     "es": "Cuando el crayón empezó a resbalarse, Zibu se sintió...",
+     "show": {
+      "en": "SURPRISED",
+      "es": "SORPRENDIDO",
+      "color": "#ffaa00"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Whoa! I was surprised!",
+     "es": "¡Uy! ¡Estaba sorprendido!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "When it rolled into the grass and was lost, Zibu felt...",
+     "es": "Cuando rodó al pasto y se perdió, Zibu se sintió...",
+     "show": {
+      "en": "SAD",
+      "es": "TRISTE",
+      "color": "#4488ff"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Oh... I was sad because I lost Milo's crayon.",
+     "es": "Oh... Estaba triste porque perdí el crayón de Milo.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "But when they found it again, Zibu felt...",
+     "es": "Pero cuando lo encontraron de nuevo, Zibu se sintió...",
+     "show": {
+      "en": "HAPPY",
+      "es": "FELIZ",
+      "color": "#22cc55"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! I was so happy! We did it!",
+     "es": "¡Yupi! ¡Estaba muy feliz! ¡Lo logramos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "You kept trying, Zibu. You are a great friend!",
+     "es": "Seguiste intentándolo, Zibu. ¡Eres un gran amigo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Thank you, Lila. Let's go give it back to Milo now!",
+     "es": "Gracias, Lila. ¡Vamos a devolvérselo a Milo ahora!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila ran happily down the hill toward the river.",
+     "es": "Zibu and Lila corrieron felices colina abajo hacia el río.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      },
+      {
+       "who": "lila",
+       "to": 0.35
+      }
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "returning-the-crayon",
+   "bg": "river",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.35
+    },
+    {
+     "who": "guest",
+     "x": 1.2
+    }
+   ],
+   "props": [
+    {
+     "what": "crayons",
+     "x": 0.22,
+     "y": 0.65,
+     "at": 0,
+     "until": 5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila arrived by the peaceful river.",
+     "es": "Zibu y Lila llegaron al tranquilo río."
+    },
+    {
+     "who": "lila",
+     "en": "Look, Zibu! There is Milo!",
+     "es": "¡Mira, Zibu! ¡Ahí está Milo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Milo the mouse ran up to meet them with a big smile.",
+     "es": "Milo el ratón corrió a su encuentro con una gran sonrisa.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Hello, friends! Do you have my crayon?",
+     "es": "¡Hola, amigos! ¿Tienen mi crayón?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes, Milo! Here it is!",
+     "es": "¡Sí, Milo! ¡Aquí está!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu carefully gave the crayon back to Milo.",
+     "es": "Zibu le devolvió con cuidado el crayón a Milo.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Yay! My favorite crayon!",
+     "es": "¡Súper! ¡Mi crayón favorito!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Zibu kept it safe the whole time!",
+     "es": "¡Zibu lo cuidó muy bien todo el tiempo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I kept my promise to you!",
+     "es": "¡Cumplí mi promesa!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Zibu! You are a great friend!",
+     "es": "¡Gracias, Zibu! ¡Eres un gran amigo!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Milo held his colorful crayon happily.",
+     "es": "Milo sostuvo su crayón brillante muy feliz."
+    },
+    {
+     "who": "zibu",
+     "en": "Keeping a promise makes me feel good inside!",
+     "es": "¡Cumplir una promesa me hace sentir muy bien!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Let's walk back to the garden together!",
+     "es": "¡Regresemos juntos al jardín!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Together, the three happy friends walked back.",
+     "es": "Juntos, los tres felices amigos caminaron de regreso.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.1
+      },
+      {
+       "who": "lila",
+       "to": 0.25
+      },
+      {
+       "who": "guest",
+       "to": 0.4
+      }
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "a-promise-kept",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "crayons",
+     "x": 0.72,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun began to set over the pretty garden.",
+     "es": "El sol comenzó a ponerse sobre el lindo jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Now I can draw my picture! Thanks to Zibu!",
+     "es": "¡Ahora puedo hacer mi dibujo! ¡Gracias a Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I promised to guard it, and I did!",
+     "es": "¡Prometí cuidarlo y lo hice!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Keeping a promise helps your friends trust you.",
+     "es": "Cumplir una promesa ayuda a que tus amigos confíen en ti."
+    },
+    {
+     "who": "lila",
+     "en": "Trust means we can count on each other!",
+     "es": "¡La confianza significa que podemos contar el uno con el otro!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "TRUST!",
+     "es": "¡CONFIANZA!",
+     "mood": "happy",
+     "show": {
+      "en": "TRUST",
+      "es": "CONFIANZA",
+      "color": "#FF9900"
+     },
+     "action": "glow"
+    },
+    {
+     "who": "guest",
+     "en": "I really trust you, Zibu!",
+     "es": "¡De verdad confío en ti, Zibu!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Milo smiled warmly at his good friend.",
+     "es": "Milo le sonrió con cariño a su buen amigo."
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Keeping promises is important!",
+     "es": "¡Súper! ¡Cumplir las promesas es importante!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "It makes everyone feel happy!",
+     "es": "¡Hace que todos se sientan felices!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "You are the best, Zibu!",
+     "es": "¡Eres el mejor, Zibu!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "When you keep your word, you build a strong friendship.",
+     "es": "Cuando cumples tu palabra, construyes una amistad fuerte."
+    },
+    {
+     "who": "zibu",
+     "en": "Friends always keep their promises!",
+     "es": "¡Los amigos siempre cumplen sus promesas!",
+     "mood": "happy",
+     "action": "bigjump",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sweet-dreams",
+   "bg": "garden",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.4
+    },
+    {
+     "who": "lila",
+     "x": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Under the peaceful night sky, the garden grew very quiet.",
+     "es": "Bajo el tranquilo cielo nocturno, el jardín se quedó muy callado."
+    },
+    {
+     "who": "zibu",
+     "en": "Ahhh... What a wonderful day, Lila.",
+     "es": "Ahhh... Qué día tan maravilloso, Lila.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes, Zibu. We helped our friend Milo.",
+     "es": "Sí, Zibu. Ayudamos a nuestro amigo Milo.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The little stars twinkled brightly above them.",
+     "es": "Las estrellitas parpadeaban brillantes sobre ellos."
+    },
+    {
+     "who": "zibu",
+     "en": "Keeping our promise made Milo so happy.",
+     "es": "Cumplir nuestra promesa hizo muy feliz a Milo.",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And it feels so good to be a trustworthy friend.",
+     "es": "Y se siente tan bien ser una amiga confiable.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu gave a big, sleepy yawn. Yaaaawn...",
+     "es": "Zibu dio un gran bostezo de sueño. Bostezo..."
+    },
+    {
+     "who": "zibu",
+     "en": "I am getting sleepy now...",
+     "es": "Me está dando sueño ahora...",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Me too, Zibu. Time for sweet dreams.",
+     "es": "Yo también, Zibu. Es hora de dulces sueños.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "They closed their eyes and rested peacefully.",
+     "es": "Cerraron los ojitos y descansaron tranquilos."
+    },
+    {
+     "who": "zibu",
+     "en": "Good night, Lila...",
+     "es": "Buenas noches, Lila...",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Good night, Zibu...",
+     "es": "Buenas noches, Zibu...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Sleep well, little friends. See you next time!",
+     "es": "¡Que duerman bien, amiguitos! ¡Hasta la próxima!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Let's sing The Promise Song!",
+     "es": "¡Cantemos La Canción de la Promesa!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Keep your promise, hold it tight...",
+     "es": "Cumple tu promesa, sostenla bien...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Everything will turn out right!",
+     "es": "¡Todo saldrá muy bien!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "A true friend is always true...",
+     "es": "Un amigo fiel siempre es fiel...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Trust is shining bright for you!",
+     "es": "¡La confianza brilla por ti!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I took the crayon in my hand,",
+     "es": "Tomé el crayón en mi mano,",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And walked across the lovely land!",
+     "es": "¡Y caminé por el lindo prado!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "We found it safely in the grass,",
+     "es": "Lo hallamos a salvo en el pasto,",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "So happy moments come to pass!",
+     "es": "¡Así los momentos felices pasan!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Keep your promise, hold it tight...",
+     "es": "Cumple tu promesa, sostenla bien...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Everything will turn out right!",
+     "es": "¡Todo saldrá muy bien!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "A true friend is always true...",
+     "es": "Un amigo fiel siempre es fiel...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Trust is shining bright for you!",
+     "es": "¡La confianza brilla por ti!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Keep your promise, hold it tight...",
+     "es": "Cumple tu promesa, sostenla bien...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Everything will turn out right!",
+     "es": "¡Todo saldrá muy bien!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "A true friend is always true...",
+     "es": "Un amigo fiel siempre es fiel...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Trust is shining bright for you!",
+     "es": "¡La confianza brilla por ti!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I took the crayon in my hand,",
+     "es": "Tomé el crayón en mi mano,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "And walked across the lovely land!",
+     "es": "¡Y caminé por el lindo prado!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We found it safely in the grass,",
+     "es": "Lo hallamos a salvo en el pasto,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "So happy moments come to pass!",
+     "es": "¡Así los momentos felices pasan!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Keep your promise, hold it tight...",
+     "es": "Cumple tu promesa, sostenla bien...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Everything will turn out right!",
+     "es": "¡Todo saldrá muy bien!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "A true friend is always true...",
+     "es": "Un amigo fiel siempre es fiel...",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yay! I love singing this song!",
+     "es": "¡Yupi! ¡Me encanta cantar esta canción!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Te gustó el cuento? ¡Recordémoslo juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Question one: Who gave Zibu a crayon to hold?",
+     "es": "Pregunta uno: ¿Quién le dio un crayón a Zibu para cuidarlo?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Milo the mouse!",
+     "es": "¡Milo el ratón!",
+     "show": {
+      "en": "Milo",
+      "es": "Milo"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question two: What color was the shiny crayon?",
+     "es": "Pregunta dos: ¿De qué color era el crayón brillante?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Orange!",
+     "es": "¡Naranja!",
+     "show": {
+      "en": "Orange",
+      "es": "Naranja"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question three: Where did the crayon roll by accident?",
+     "es": "Pregunta tres: ¿A dónde rodó el crayón por accidente?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Into the tall grass!",
+     "es": "¡Al pasto alto!",
+     "show": {
+      "en": "Grass",
+      "es": "Pasto"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question four: How did Zibu feel when he lost it?",
+     "es": "Pregunta cuatro: ¿Cómo se sintió Zibu cuando lo perdió?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Sad!",
+     "es": "¡Triste!",
+     "show": {
+      "en": "Sad",
+      "es": "Triste"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question five: How did Zibu feel when he found it?",
+     "es": "Pregunta cinco: ¿Cómo se sintió Zibu cuando lo encontró?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Happy!",
+     "es": "¡Feliz!",
+     "show": {
+      "en": "Happy",
+      "es": "Feliz"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Friends, let's jump up and down three times with us!",
+     "es": "¡Amigos, brinquen arriba y abajo tres veces con nosotros!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "One! Two! Three! Yay!",
+     "es": "¡Uno! ¡Dos! ¡Tres! ¡Yupi!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Keeping your promises helps your friends trust you.",
+     "es": "Cumplir tus promesas ayuda a que tus amigos confíen en ti."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "lila",
+     "en": "Moving and grooving makes us smile!",
+     "es": "¡Movernos y bailar nos hace sonreír!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep031-zibu-crayons-promise"
+}
