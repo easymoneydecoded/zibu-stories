@@ -105,7 +105,7 @@ def openai_edit(image: Path, text: str) -> tuple[bytes, str] | None:
     if not k:
         return None
     # el mismo modelo dos veces: a veces OpenAI devuelve un 500 pasajero
-    for model in [m for m in (os.getenv("OPENAI_IMAGE_MODEL"), "gpt-image-1-mini", "gpt-image-1-mini") if m]:
+    for model in [m for m in (os.getenv("OPENAI_IMAGE_MODEL"), "gpt-image-2.6-flare", "gpt-image-2.5-flare") if m]:
         try:
             with open(image, "rb") as fh:
                 r = requests.post("https://api.openai.com/v1/images/edits", timeout=300,
@@ -160,7 +160,7 @@ def openai_title(lines: list[str]) -> bytes | None:
     k = env_key("OPENAI_IMAGE_KEY")
     if not k:
         return None
-    for model in [m for m in (os.getenv("OPENAI_IMAGE_MODEL"), "gpt-image-1-mini", "gpt-image-1-mini") if m]:
+    for model in [m for m in (os.getenv("OPENAI_IMAGE_MODEL"), "gpt-image-2.6-flare", "gpt-image-2.5-flare") if m]:
         try:
             r = requests.post("https://api.openai.com/v1/images/generations", timeout=300,
                               headers={"Authorization": f"Bearer {k}"},

@@ -282,7 +282,7 @@ def faces(quien: str) -> None:
                                   headers={"Authorization": f"Bearer {k}"},
                                   files=[("image[]", ("idle.png", im_f, "image/png")),
                                          ("mask", ("mask.png", mk_f, "image/png"))],
-                                  data={"model": "gpt-image-1-mini", "size": "1024x1024", "quality": "medium",
+                                  data={"model": "gpt-image-2.6-flare", "size": "1024x1024", "quality": "medium",
                                         "background": "transparent", "output_format": "png", "n": "1",
                                         "prompt": f"Same character, same drawing, same style and colors. Only redraw the "
                                                   f"face expression: {que}. Keep everything outside the face identical."})

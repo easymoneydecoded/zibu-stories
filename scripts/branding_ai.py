@@ -35,7 +35,7 @@ def edit_multi(refs: list[Path], prompt: str, size: str = "1536x1024", quality: 
     for intento in range(5):
         files = [("image[]", (p.name, open(p, "rb"), "image/png")) for p in refs]
         r = requests.post("https://api.openai.com/v1/images/edits", timeout=400, headers={"Authorization": f"Bearer {k}"},
-                          files=files, data={"model": os.getenv("OPENAI_IMAGE_MODEL", "gpt-image-1-mini"),
+                          files=files, data={"model": os.getenv("OPENAI_IMAGE_MODEL", "gpt-image-2.6-flare"),
                                              "prompt": prompt, "size": size, "quality": quality, "n": "1",
                                              **({"background": "transparent", "output_format": "png"}
                                                 if transparent else {})})
