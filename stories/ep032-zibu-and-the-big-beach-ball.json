@@ -1,0 +1,1271 @@
+{
+ "slug": "zibu-and-the-big-beach-ball",
+ "title": {
+  "en": "Zibu and the Big Beach Ball",
+  "es": "Zibu y la Gran Pelota de Playa"
+ },
+ "lesson": {
+  "en": "Being brave when something is new",
+  "es": "Ser valiente cuando algo es nuevo"
+ },
+ "guest": {
+  "species": "puppy",
+  "name": {
+   "en": "Max",
+   "es": "Max"
+  }
+ },
+ "thumb": {
+  "en": [
+   "OH NO!",
+   "NEW BALL!"
+  ],
+  "es": [
+   "¡AY NO!",
+   "¡PELOTA NUEVA!"
+  ],
+  "scene": 4
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Big Beach Ball 🌊 Be Brave with New Things!",
+   "description": "Max the puppy sees a big beach ball for the very first time! 🐶\nAt first, Max is scared of the big round object on the sand. 🏖️\nZibu and Lila show him how fun shapes can be! 🔵\nKids aged 2-6 learn to be brave when trying something new. ✨\nWatch Zibu and friends play safely by the shore!\n#ZibuAndFriends #KidsAnimation #BeBrave #ShapesForKids #ToddlerLearning",
+   "tags": [
+    "zibu and friends",
+    "kids animation",
+    "be brave",
+    "new things",
+    "beach ball",
+    "shapes for kids",
+    "circle square triangle",
+    "puppy cartoon",
+    "preschool learning",
+    "toddler videos",
+    "educational cartoon",
+    "spanish for kids",
+    "english for kids"
+   ]
+  },
+  "es": {
+   "title": "Zibu y la Gran Pelota de Playa 🌊 ¡Sé Valiente con Cosas Nuevas!",
+   "description": "¡Max el perrito ve una gran pelota de playa por primera vez! 🐶\nAl principio, Max tiene miedo del gran objeto redondo en la arena. 🏖️\n¡Zibu y Lila le muestran lo divertidas que son las formas! 🔵\nNiños de 2 a 6 años aprenden a ser valientes al intentar algo nuevo. ✨\n¡Mira a Zibu y sus amigos jugar seguros en la orilla!\n#ZibuYAmigos #AnimacionInfantil #SerValiente #FormasParaNiños #AprenderJugando",
+   "tags": [
+    "zibu y amigos",
+    "animacion infantil",
+    "ser valiente",
+    "cosas nuevas",
+    "pelota de playa",
+    "formas para ninos",
+    "circulo cuadrado triangulo",
+    "perrito animado",
+    "aprendizaje preescolar",
+    "videos para ninos",
+    "dibujos educativos",
+    "espanol para ninos",
+    "english for kids"
+   ]
+  }
+ },
+ "object": "ball",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Look! Max is hiding from the ball!",
+     "es": "¡Mira! ¡Max se esconde de la pelota!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help him be brave?",
+     "es": "¿Puedes ayudarle a ser valiente?",
+     "action": "wave",
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.7,
+     "y": 0.75,
+     "color": "#ff5722"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Big Beach Ball!",
+     "es": "¡Zibu y la Gran Pelota de Playa!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "beach-surprise",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.7,
+     "y": 0.75,
+     "at": 5,
+     "color": "#ff5722"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A warm, sunny day arrived at the beach. The golden sand felt soft and cozy.",
+     "es": "Un día cálido y soleado llegó a la playa. La arena dorada se sentía suave y acogedora."
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila arrived with a special guest. Meet Max the puppy!",
+     "es": "Zibu y Lila llegaron con un invitado muy especial. ¡Conozcan al perrito Max!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.45
+      },
+      {
+       "who": "guest",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, everyone! Welcome to the beach, Max!",
+     "es": "¡Hola a todos! ¡Bienvenido a la playa, Max!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "We are going to have so much fun today!",
+     "es": "¡Vamos a divertirnos mucho hoy!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Woof! The beach is so big and pretty...",
+     "es": "¡Guau! La playa es muy grande y bonita...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, Max saw something strange on the sand. It was big, round, and completely new to him!",
+     "es": "De repente, Max vio algo extraño en la arena. ¡Era grande, redondo y totalmente nuevo para él!"
+    },
+    {
+     "who": "guest",
+     "en": "Ohh... what is that big round thing?",
+     "es": "Ohh... ¿qué es esa cosa grande y redonda?",
+     "mood": "scared",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Max felt a little scared. He quickly hid behind Zibu and peeked out.",
+     "es": "Max sintió un poquito de miedo. Rápidamente se escondió detrás de Zibu y se asomó.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.28
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Don't be shy, Max. It's just a beach ball!",
+     "es": "No seas tímido, Max. ¡Es solo una pelota de playa!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "It is soft and it loves to roll around.",
+     "es": "Es suave y le encanta rodar por ahí.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "A beach ball? I have never seen one before...",
+     "es": "¿Una pelota de playa? Nunca había visto una antes...",
+     "mood": "scared"
+    },
+    {
+     "who": "narrator",
+     "en": "Max's tummy felt fluttery. When something is new, it is normal to feel a little shy.",
+     "es": "A Max le cosquilleaba la pancita. Cuando algo es nuevo, es normal sentirse un poco tímido.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "first-try",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.28
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.7,
+     "y": 0.75,
+     "at": 0,
+     "color": "#ff5722"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu wanted to help Max feel brave and happy.",
+     "es": "Zibu quería ayudar a Max a sentirse valiente y feliz."
+    },
+    {
+     "who": "zibu",
+     "en": "Max, would you like to take a tiny step closer with me?",
+     "es": "Max, ¿te gustaría dar un pasito más cerca conmigo?",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu walked one little step forward.",
+     "es": "Zibu dio un pasito hacia adelante.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "See? The ball doesn't move at all. It's just resting.",
+     "es": "¿Ves? La pelota no se mueve para nada. Solo está descansando.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Hmm... just resting?",
+     "es": "Mmm... ¿solo descansando?",
+     "mood": "scared",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Max tried to take one small step forward, but the big round object still looked very mysterious.",
+     "es": "Max intentó dar un pequeño paso al frente, pero el gran objeto redondo todavía se veía muy misterioso."
+    },
+    {
+     "who": "guest",
+     "en": "Yip! It is too big! I am not sure...",
+     "es": "¡Yip! ¡Es muy grande! No estoy seguro...",
+     "mood": "scared"
+    },
+    {
+     "who": "narrator",
+     "en": "Max shook his head and quickly stepped backward, hiding behind Zibu again.",
+     "es": "Max negó con la cabeza y rápidamente dio un paso atrás, escondiéndose detrás de Zibu otra vez.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.28
+      },
+      {
+       "who": "zibu",
+       "to": 0.3
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "That is okay, Max. Take all the time you need.",
+     "es": "Está bien, Max. Tómate todo el tiempo que necesites.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We can try something else to show you how friendly it is!",
+     "es": "¡Podemos intentar otra cosa para mostrarte lo amistosa que es!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Okay... let's try something else, please.",
+     "es": "Está bien... intentemos otra cosa, por favor.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila had a wonderful idea to help her new puppy friend.",
+     "es": "Lila tuvo una idea maravillosa para ayudar a su nuevo amigo perrito.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "hill",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "lila",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.35,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lila rolled the beach ball up the grassy hill.",
+     "es": "Lila rodó la pelota de playa colina arriba por el pasto.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.3
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Look, Max! It rolls so nicely!",
+     "es": "¡Mira, Max! ¡Rueda muy bonito!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Hmm... it rolls?",
+     "es": "Mmm... ¿rueda?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Max watched carefully and sniffed the air.",
+     "es": "Max miró con atención y olió el aire.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Sniff... sniff... it smells like sea wind!",
+     "es": "Snif... snif... ¡huele a viento de mar!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! And it is completely friendly!",
+     "es": "¡Sí! ¡Y es completamente amistosa!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila gently nudged the ball so it bounced a little.",
+     "es": "Lila empujó suavemente la pelota para que rebotara un poco."
+    },
+    {
+     "who": "lila",
+     "en": "See? Boing, boing!",
+     "es": "¿Ves? ¡Boing, boing!",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Ooh... boing!",
+     "es": "Uuuh... ¡boing!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Max took one tiny step closer to the big ball.",
+     "es": "Max dio un pasito muy pequeño más cerca de la gran pelota.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.48
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "It is not biting... but I am still shy.",
+     "es": "No muerde... pero todavía me da pena.",
+     "mood": "scared"
+    },
+    {
+     "who": "lila",
+     "en": "That is okay, Max. Take your time!",
+     "es": "Está bien, Max. ¡Tómate tu tiempo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Max wagged his tail just a tiny bit.",
+     "es": "Max movió su colita un poquito nada más.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "garden-shapes",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu had a wonderful idea to help Max understand.",
+     "es": "Zibu tuvo una idea maravillosa para ayudar a Max a entender."
+    },
+    {
+     "who": "zibu",
+     "en": "Let's draw shapes in the sand, Max!",
+     "es": "¡Vamos a dibujar figuras en la arena, Max!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu drew a big, round circle first.",
+     "es": "Zibu dibujó primero un círculo grande y redondo."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! A circle, just like our beach ball!",
+     "es": "¡Mira! ¡Un círculo, igual que nuestra pelota de playa!",
+     "show": {
+      "en": "CIRCLE",
+      "es": "CÍRCULO",
+      "color": "#0066ff"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Oh! A round circle!",
+     "es": "¡Oh! ¡Un círculo redondo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Zibu drew a square next to it.",
+     "es": "Luego Zibu dibujó un cuadrado al lado."
+    },
+    {
+     "who": "zibu",
+     "en": "And here is a square with four corners!",
+     "es": "¡Y aquí hay un cuadrado con cuatro esquinas!",
+     "show": {
+      "en": "SQUARE",
+      "es": "CUADRADO",
+      "color": "#00aa44"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "One, two, three, four sides!",
+     "es": "¡Uno, dos, tres, cuatro lados!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Finally, Zibu drew a triangle with three points.",
+     "es": "Finalmente, Zibu dibujó un triángulo con tres puntas."
+    },
+    {
+     "who": "zibu",
+     "en": "And a triangle!",
+     "es": "¡Y un triángulo!",
+     "show": {
+      "en": "TRIANGLE",
+      "es": "TRIÁNGULO",
+      "color": "#ffaa00"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Circle, square, triangle! I see them all!",
+     "es": "¡Círculo, cuadrado, triángulo! ¡Los veo todos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Max felt much smarter now that he knew about shapes.",
+     "es": "Max se sentía mucho más inteligente ahora que conocía las figuras."
+    },
+    {
+     "who": "zibu",
+     "en": "The beach ball is a circle. Circles love to roll!",
+     "es": "La pelota de playa es un círculo. ¡A los círculos les encanta rodar!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Now I am not so scared of the circle!",
+     "es": "¡Ahora ya no tengo tanto miedo del círculo!",
+     "mood": "happy",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "third-try",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.55
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.7,
+     "y": 0.6,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Max walked slowly toward the big beach ball.",
+     "es": "Max caminó despacito hacia la gran pelota de playa."
+    },
+    {
+     "who": "zibu",
+     "en": "You can do it, Max! Take your time.",
+     "es": "¡Tú puedes, Max! Tómate tu tiempo.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Max took one tiny step... and then another step.",
+     "es": "Max dio un pasito... y luego otro paso."
+    },
+    {
+     "who": "guest",
+     "en": "Boop! I am getting closer!",
+     "es": "¡Boop! ¡Me estoy acercando!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Yay, Max! You are being so brave!",
+     "es": "¡Bien, Max! ¡Estás siendo muy valiente!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Max reached out his little nose.",
+     "es": "Max estiró su pequeña nariz."
+    },
+    {
+     "who": "guest",
+     "en": "Sniff... sniff... hello, circle ball!",
+     "es": "Snif... snif... ¡hola, pelota circular!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "And then... boop! Max touched the ball with his nose!",
+     "es": "Y entonces... ¡boop! ¡Max tocó la pelota con la nariz!"
+    },
+    {
+     "who": "guest",
+     "en": "Whee! It rolled!",
+     "es": "¡Ji, ji! ¡Rodó!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "The big beach ball made a fun bouncy sound.",
+     "es": "La gran pelota de playa hizo un sonido divertido al rebotar."
+    },
+    {
+     "who": "zibu",
+     "en": "Did you see that? Max touched the ball!",
+     "es": "¿Vieron eso? ¡Max tocó la pelota!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "It is not scary at all!",
+     "es": "¡No da nada de miedo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I am a brave puppy now!",
+     "es": "¡Ahora soy un perrito valiente!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Max smiled big and wagged his tail.",
+     "es": "Max sonrió grande y movió la cola.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "happy-solution",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.75
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.5,
+     "y": 0.65,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun started to go down, painting the sky with orange and pink.",
+     "es": "El sol comenzó a bajar, pintando el cielo de naranja y rosa."
+    },
+    {
+     "who": "zibu",
+     "en": "Let's play together!",
+     "es": "¡Vamos a jugar juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Max pushed the beach ball to Zibu.",
+     "es": "Max empujó la pelota de playa hacia Zibu."
+    },
+    {
+     "who": "guest",
+     "en": "Catch it, Zibu!",
+     "es": "¡Atrápala, Zibu!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Got it! Now to Lila!",
+     "es": "¡La tengo! ¡Ahora para Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu tapped the ball softly to Lila.",
+     "es": "Zibu le dio un suave toque a la pelota hacia Lila."
+    },
+    {
+     "who": "lila",
+     "en": "Whee! Back to Max!",
+     "es": "¡Uju! ¡De regreso para Max!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Max ran happily after the rolling circle.",
+     "es": "Max corrió feliz detrás del círculo rodante."
+    },
+    {
+     "who": "guest",
+     "en": "Boop! I push it back!",
+     "es": "¡Boop! ¡La devuelvo!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Playing with new things is so much fun.",
+     "es": "Jugar con cosas nuevas es muy divertido.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Because Max was very brave!",
+     "es": "¡Porque Max fue muy valiente!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, friends!",
+     "es": "¡Gracias, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "They played and laughed as the day turned to evening.",
+     "es": "Jugaron y rieron mientras el día se convertía en atardecer.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "room",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back in the cozy room, Zibu and Lila sat with their new friend Max.",
+     "es": "De vuelta en la habitación acogedora, Zibu y Lila se sentaron con su nuevo amigo Max."
+    },
+    {
+     "who": "zibu",
+     "en": "Did you like playing with the big beach ball today, Max?",
+     "es": "¿Te gustó jugar con la gran pelota de playa hoy, Max?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Woof! Yes! At first I was very, very shy...",
+     "es": "¡Guau! ¡Sí! Al principio era muy, muy tímido...",
+     "mood": "happy",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "And that is okay, little puppy. New things can feel big and scary.",
+     "es": "Y eso está bien, perrito. Las cosas nuevas pueden sentirse grandes y aterradoras.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu looked directly at the young viewers and smiled warmly.",
+     "es": "Zibu miró directamente a los jóvenes espectadores y sonrió cálidamente."
+    },
+    {
+     "who": "zibu",
+     "en": "Remember, friends... it is okay to feel a little shy.",
+     "es": "Recuerden, amigos... está bien sentirse un poco tímidos.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "And being brave helps us discover wonderful new things!",
+     "es": "¡Y ser valientes nos ayuda a descubrir cosas nuevas y maravillosas!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Like making a brand new best friend!",
+     "es": "¡Como hacer un nuevo mejor amigo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We had so much fun today!",
+     "es": "¡Nos divertimos mucho hoy!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for being so nice to me!",
+     "es": "¡Gracias por ser tan buenos conmigo!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Max, Zibu, and Lila hugged each other happily.",
+     "es": "Max, Zibu y Lila se abrazaron felices."
+    },
+    {
+     "who": "lila",
+     "en": "Goodbye, friends! See you next time!",
+     "es": "¡Adiós, amigos! ¡Hasta la próxima!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "And they all waved goodbye with big, happy smiles.",
+     "es": "Y todos se despidieron con grandes y felices sonrisas.",
+     "pause": 1.5
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When something is new, it can feel so big!",
+     "es": "¡Cuando algo es nuevo, se ve muy grande!"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a little step, be brave and feel big!",
+     "es": "¡Da un pasito, sé valiente y sé feliz!"
+    },
+    {
+     "who": "narrator",
+     "en": "With a friend by your side, you are never alone!",
+     "es": "¡Con un buen amigo nunca estás solo!"
+    },
+    {
+     "who": "narrator",
+     "en": "Let's smile and play in the sun's warm glow!",
+     "es": "¡Sonríe y juega bajo el sol!"
+    },
+    {
+     "who": "zibu",
+     "en": "Max was so shy of the big beach ball.",
+     "es": "Max era tímido con la gran pelota.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "He took a small step and saw it was small.",
+     "es": "Dio un pasito y vio que no era nada.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We drew a sweet circle upon the warm sand.",
+     "es": "Dibujamos un círculo en la arena.",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And now we play games holding each other's hand!",
+     "es": "¡Y ahora jugamos tomados de la mano!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "When something is new, it can feel so big!",
+     "es": "¡Cuando algo es nuevo, se ve muy grande!"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a little step, be brave and feel big!",
+     "es": "¡Da un pasito, sé valiente y sé feliz!"
+    },
+    {
+     "who": "narrator",
+     "en": "With a friend by your side, you are never alone!",
+     "es": "¡Con un buen amigo nunca estás solo!"
+    },
+    {
+     "who": "narrator",
+     "en": "Let's smile and play in the sun's warm glow!",
+     "es": "¡Sonríe y juega bajo el sol!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Otra vez! ¡Canten con nosotros!",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "When something is new, it can feel so big!",
+     "es": "¡Cuando algo es nuevo, se ve muy grande!"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a little step, be brave and feel big!",
+     "es": "¡Da un pasito, sé valiente y sé feliz!"
+    },
+    {
+     "who": "narrator",
+     "en": "With a friend by your side, you are never alone!",
+     "es": "¡Con un buen amigo nunca estás solo!"
+    },
+    {
+     "who": "narrator",
+     "en": "Let's smile and play in the sun's warm glow!",
+     "es": "¡Sonríe y juega bajo el sol!"
+    },
+    {
+     "who": "zibu",
+     "en": "Max was so shy of the big beach ball.",
+     "es": "Max era tímido con la gran pelota.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "He took a small step and saw it was small.",
+     "es": "Dio un pasito y vio que no era nada.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We drew a sweet circle upon the warm sand.",
+     "es": "Dibujamos un círculo en la arena.",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And now we play games holding each other's hand!",
+     "es": "¡Y ahora jugamos tomados de la mano!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "When something is new, it can feel so big!",
+     "es": "¡Cuando algo es nuevo, se ve muy grande!"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a little step, be brave and feel big!",
+     "es": "¡Da un pasito, sé valiente y sé feliz!"
+    },
+    {
+     "who": "narrator",
+     "en": "With a friend by your side, you are never alone!",
+     "es": "¡Con un buen amigo nunca estás solo!"
+    },
+    {
+     "who": "narrator",
+     "en": "Let's smile and play in the sun's warm glow!",
+     "es": "¡Sonríe y juega bajo el sol!"
+    },
+    {
+     "who": "guest",
+     "en": "Woof! Singing is so much fun!",
+     "es": "¡Guau! ¡Cantar es muy divertido!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Question one: Who came with Zibu and Lila to the beach?",
+     "es": "Pregunta uno: ¿Quién vino con Zibu y Lila a la playa?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Max the puppy!",
+     "es": "¡Max el perrito!",
+     "show": {
+      "en": "Max",
+      "es": "Max"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question two: What did Max see on the sand?",
+     "es": "Pregunta dos: ¿Qué vio Max en la arena?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "A big beach ball!",
+     "es": "¡Una gran pelota de playa!",
+     "show": {
+      "en": "Ball",
+      "es": "Pelota"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question three: How did Max feel at first?",
+     "es": "Pregunta tres: ¿Cómo se sintió Max al principio?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "A little shy!",
+     "es": "¡Un poco tímido!",
+     "show": {
+      "en": "Shy",
+      "es": "Tímido"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question four: What shapes did Zibu draw in the sand?",
+     "es": "Pregunta cuatro: ¿Qué figuras dibujó Zibu en la arena?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Circle, square, and triangle!",
+     "es": "¡Círculo, cuadrado y triángulo!",
+     "show": {
+      "en": "Shapes",
+      "es": "Figuras"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question five: Did Max touch the ball in the end?",
+     "es": "Pregunta cinco: ¿Tocó Max la pelota al final?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Yes, with his nose!",
+     "es": "¡Sí, con su nariz!",
+     "show": {
+      "en": "Yes!",
+      "es": "¡Sí!"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's take three tiny steps forward, just like Max!",
+     "es": "¡Demos tres pasitos al frente, como Max!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "One! Two! Three!",
+     "es": "¡Uno! ¡Dos! ¡Tres!",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "You are doing great!",
+     "es": "¡Lo están haciendo muy bien!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember the lesson: Being brave when something is new.",
+     "es": "Recuerden la lección: Ser valiente cuando algo es nuevo."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "pause": 14,
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Wiggle your ears and shake your tail!",
+     "es": "¡Muevan las orejas y la colita!",
+     "pause": 10,
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós!",
+     "pause": 3,
+     "action": "wave"
+    }
+   ]
+  }
+ ],
+ "id": "ep032-zibu-and-the-big-beach-ball"
+}
