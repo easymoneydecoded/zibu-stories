@@ -1,0 +1,1355 @@
+{
+ "slug": "zibu-and-the-butterfly",
+ "title": {
+  "en": "Zibu and the Butterfly",
+  "es": "Zibu y la Mariposa"
+ },
+ "lesson": {
+  "en": "Sharing makes playing with friends much more fun!",
+  "es": "¡Compartir hace que jugar con amigos sea mucho más divertido!"
+ },
+ "guest": {
+  "species": "piglet",
+  "name": {
+   "en": "Penny",
+   "es": "Pepa"
+  }
+ },
+ "thumb": {
+  "en": [
+   "LOOK!",
+   "A BUTTERFLY!"
+  ],
+  "es": [
+   "¡MIRA!",
+   "¡UNA MARIPOSA!"
+  ],
+  "scene": 5
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Butterfly 🦋 Learn to Share with Friends! Kids Cartoon",
+   "description": "Zibu, Lila, and Penny the piglet find a magical butterfly in the garden! 🦋\nPenny wants to keep it all to herself, but soon learns that sharing makes everything better.\nJoin the fun and learn about animal sounds too!\nPerfect for toddlers and preschoolers aged 2 to 6.\nWatch until the end for our special song!\n#ZibuAndFriends #KidsCartoon #SharingIsCaring #ToddlerLearning #Animation",
+   "tags": [
+    "zibu and friends",
+    "sharing for kids",
+    "piglet cartoon",
+    "butterfly video",
+    "toddler learning",
+    "preschool show",
+    "animal sounds",
+    "friendship cartoon",
+    "kids animation",
+    "learning to share",
+    "nursery cartoons",
+    "zibu"
+   ]
+  },
+  "es": {
+   "title": "Zibu y la Mariposa 🦋 ¡Aprende a Compartir con Amigos! Dibujos para Niños",
+   "description": "¡Zibu, Lila y la cerdita Pepa encuentran una mariposa en el jardín! 🦋\nPepa quiere tenerla solo para ella, pero aprende que compartir es mejor.\n¡Diviértete y aprende los sonidos de los animales!\nIdeal para niños de 2 a 6 años.\n¡Mira hasta el final para cantar nuestra canción!\n#ZibuYAmigos #DibujosAnimados #CompartirEsBueno #AprenderJugando #Infantil",
+   "tags": [
+    "zibu y amigos",
+    "compartir para niños",
+    "cerdita pepa",
+    "mariposa animada",
+    "aprender jugando",
+    "preescolar",
+    "sonidos de animales",
+    "amistad",
+    "dibujos para niños",
+    "valores",
+    "zibu"
+   ]
+  }
+ },
+ "object": "butterfly",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Oh no! The butterfly flew away!",
+     "es": "¡Ay no! ¡La mariposa se fue volando!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us find it?",
+     "es": "Amigo, ¿nos ayudas a buscarla?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go!",
+     "es": "¡Vamos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.5,
+     "anim": "float",
+     "color": "#FF69B4"
+    },
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.2,
+     "anim": "float",
+     "color": "#FF69B4"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Butterfly!",
+     "es": "¡Zibu y la Mariposa!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": -0.2,
+     "y": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.5,
+     "at": 3,
+     "anim": "float",
+     "color": "#FF69B4"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Penny the piglet are playing in the sunny garden.",
+     "es": "Zibu, Lila y Pepa la cerdita juegan en el jardín soleado."
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu runs into the garden first!",
+     "es": "¡Zibu corre al jardín primero!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, sunny day! Let's play!",
+     "es": "¡Hola, día soleado! ¡A jugar!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "And here comes Lila, hopping along!",
+     "es": "¡Y aquí viene Lila, saltando contenta!",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "The grass is so green and soft today!",
+     "es": "¡El pasto está muy verde y suave hoy!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Penny the piglet trots in happily too!",
+     "es": "¡Pepa la cerdita también llega tiritando de alegría!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65,
+       "toY": 0.5
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Oink, oink! Penny is here to play!",
+     "es": "¡Oink, oink! ¡Pepa está aquí para jugar!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly... look! A beautiful butterfly lands right in front of them.",
+     "es": "De repente... ¡miren! Una mariposa hermosa se postra justo frente a ellos."
+    },
+    {
+     "who": "zibu",
+     "en": "Ooh! Look at those pretty wings!",
+     "es": "¡Uy! ¡Miren qué alitas tan bonitas!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "It has pink and yellow colors...",
+     "es": "Tiene colores rosas y amarillos...",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Oink! A butterfly!",
+     "es": "¡Oink! ¡Una mariposa!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "The little butterfly flaps its wings gently.",
+     "es": "La mariposita mueve sus alitas con suavidad.",
+     "action": "glow"
+    },
+    {
+     "who": "zibu",
+     "en": "It's so magical!",
+     "es": "¡Es muy mágica!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "So, so pretty...",
+     "es": "Muy, muy bonita...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "They all smiled at their new tiny friend.",
+     "es": "Todos sonrieron a su nueva amiguita.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "discovery",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.65,
+     "y": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.5,
+     "at": 0,
+     "until": 6,
+     "anim": "float",
+     "color": "#FF69B4"
+    },
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.2,
+     "at": 7,
+     "anim": "float",
+     "color": "#FF69B4"
+    }
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "en": "Penny wants to hug the butterfly!",
+     "es": "¡Pepa quiere abrazar a la mariposa!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Penny the piglet squeals with excitement!",
+     "es": "¡Pepa la cerdita chilla de la emoción!"
+    },
+    {
+     "who": "guest",
+     "en": "Mine! Penny hugs it!",
+     "es": "¡Mía! ¡Pepa la abraza!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Penny tries to grab the butterfly all by herself!",
+     "es": "¡Pepa intenta atrapar a la mariposa ella solita!"
+    },
+    {
+     "who": "guest",
+     "en": "Wait for Penny! Oink!",
+     "es": "¡Espera a Pepa! ¡Oink!",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.5,
+       "toY": 0.5
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Penny, wait! Be gentle!",
+     "es": "¡Pepa, espera! ¡Sé suave!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Whoosh! The butterfly flutters up high into the air!",
+     "es": "¡Fiuuu! ¡La mariposa vuela alto en el aire!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65,
+       "toY": 0.5
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Oh no! It flew away!",
+     "es": "¡Oh, no! ¡Se fue volando!",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Hey! Come back, butterfly!",
+     "es": "¡Oigan! ¡Regresa, mariposa!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! It went towards the forest!",
+     "es": "¡Miren! ¡Se fue hacia el bosque!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Should we follow it together?",
+     "es": "¿Debemos seguirla juntos?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! Let's go!",
+     "es": "¡Sí! ¡Vamos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Off they go to the forest to find their winged friend.",
+     "es": "Se van al bosque a buscar a su amiga con alas.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "first-try",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.35
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.75,
+     "y": 0.3,
+     "at": 2,
+     "anim": "float",
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Here we are in the tall forest!",
+     "es": "¡Aquí estamos en el gran bosque!"
+    },
+    {
+     "who": "lila",
+     "en": "Wow, look at all the big trees!",
+     "es": "¡Guau, mira todos los árboles grandes!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "There is the butterfly! Oink, oink!",
+     "es": "¡Ahí está la mariposa! ¡Oink, oink!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "It's so pretty and yellow!",
+     "es": "¡Es muy bonita y amarilla!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I want to catch it first!",
+     "es": "¡Quiero atraparla yo primero!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Wait, Penny! Let's go together!",
+     "es": "¡Espera, Pepa! ¡Vamos juntas!"
+    },
+    {
+     "who": "narrator",
+     "en": "But Penny ran ahead all by herself!",
+     "es": "¡Pero Pepa corrió sola hacia adelante!"
+    },
+    {
+     "who": "guest",
+     "en": "Whoops! Oh no!",
+     "es": "¡Uy! ¡Oh, no!",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh! Are you okay, Penny?",
+     "es": "¡Oh! ¿Estás bien, Pepa?",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "I'm okay... but the butterfly flew away!",
+     "es": "Estoy bien... ¡pero la mariposa se fue volando!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "That's okay. We are right here with you!",
+     "es": "No pasa nada. ¡Estamos aquí contigo!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! It's flying to the grassy hill!",
+     "es": "¡Mira! ¡Está volando a la colina!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Yay! Let's follow it!",
+     "es": "¡Sí! ¡Vamos a seguirla!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "And off they went to the hill, together!",
+     "es": "Y así se fueron a la colina, ¡juntos!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "second-try",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.35
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.8,
+     "y": 0.2,
+     "at": 2,
+     "anim": "float",
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The green hill was sunny and warm.",
+     "es": "La colina verde estaba soleada y calientita."
+    },
+    {
+     "who": "zibu",
+     "en": "Up, up, up the hill we go!",
+     "es": "¡Arriba, arriba, arriba por la colina!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Look! The butterfly is right there!",
+     "es": "¡Mira! ¡La mariposa está ahí mismo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Butterfly! Come back down here!",
+     "es": "¡Mariposa! ¡Baja aquí!",
+     "mood": "surprised",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Penny shouted loudly at the butterfly.",
+     "es": "Pepa le gritó muy fuerte a la mariposa."
+    },
+    {
+     "who": "guest",
+     "en": "Hey! Look at me! Oink!",
+     "es": "¡Oye! ¡Mírame! ¡Oink!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh... I think shouting scared it a little bit.",
+     "es": "Oh... creo que los gritos la asustaron un poquito.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "It's flying even higher now...",
+     "es": "Ahora está volando aún más alto...",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Oh no... Why won't it land near me?",
+     "es": "Oh, no... ¿Por qué no baja conmigo?",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "The little butterfly stayed high up in the blue sky.",
+     "es": "La mariposa se quedó muy alto en el cielo azul."
+    },
+    {
+     "who": "zibu",
+     "en": "Maybe we need to be gentle and quiet...",
+     "es": "Tal vez debamos ser amables y suaves..."
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Let's try something fun together!",
+     "es": "¡Sí! ¡Hagamos algo divertido juntos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Together? Oink? What can we do?",
+     "es": "¿Juntos? ¿Oink? ¿Qué podemos hacer?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila had a wonderful idea to help their friend.",
+     "es": "Zibu y Lila tuvieron una idea maravillosa para ayudar a su amiga.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-moment",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0,
+     "until": 13,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila taught Pepa how to play together and be happy.",
+     "es": "Zibu y Lila le enseñaron a Pepa cómo jugar juntos y ser felices."
+    },
+    {
+     "who": "zibu",
+     "en": "Let's make animal sounds! Oink, oink!",
+     "es": "¡Hagamos sonidos de animales! ¡Oink, oink!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Oink, oink! Hee hee!",
+     "es": "¡Oink, oink! ¡Je, je!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Look! The butterfly likes our happy sounds!",
+     "es": "¡Miren! ¡A la mariposa le gustan nuestros sonidos alegres!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "The pretty butterfly fluttered down very close to them.",
+     "es": "La bonita mariposa aleteó bajando muy cerquita de ellos."
+    },
+    {
+     "who": "guest",
+     "en": "Oh... it is so gentle and kind!",
+     "es": "¡Ay... es tan suave y amable!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "If we share, everything is more fun!",
+     "es": "¡Si compartimos, todo es más divertido!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Sharing is caring!",
+     "es": "¡Sí! ¡Compartir es querer!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Can we invite my new friends to watch?",
+     "es": "¿Podemos invitar a mis nuevos amigos a mirar?",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Pepa understood that sharing made the game so much better.",
+     "es": "Pepa entendió que compartir hacía que el juego fuera mucho mejor."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at it dance in the air!",
+     "es": "¡Miren cómo baila en el aire!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Let's watch it together, Pepa.",
+     "es": "Vamos a mirarla juntos, Pepa.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! Together!",
+     "es": "¡Sí! ¡Juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "And they all smiled under the open sky.",
+     "es": "Y todos sonrieron bajo el cielo abierto.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "happy-solution",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.4,
+     "at": 0,
+     "until": 13,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back in the garden at sunset, the sky turned pink and gold.",
+     "es": "De vuelta en el jardín alatardecer, el cielo se puso rosa y dorado."
+    },
+    {
+     "who": "zibu",
+     "en": "Look, the sun is going down!",
+     "es": "¡Miren, el sol se está poniendo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "And the butterfly is still with us!",
+     "es": "¡Y la mariposa sigue con nosotros!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Pepa stepped forward and invited her friends close.",
+     "es": "Pepa dio un paso al frente e invitó a sus amigos cerca."
+    },
+    {
+     "who": "guest",
+     "en": "Come here, Zibu. Come here, Lila. Let's look together.",
+     "es": "Vengan aquí, Zibu. Vengan aquí, Lila. Mirémos juntos.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Sharing is the best!",
+     "es": "¡Yupi! ¡Compartir es lo mejor!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "The gentle butterfly fluttered down very softly.",
+     "es": "La amable mariposa aleteó bajando muy suavemente."
+    },
+    {
+     "who": "lila",
+     "en": "Oh! It landed right on us!",
+     "es": "¡Ay! ¡Se posó justo sobre nosotros!",
+     "mood": "surprised",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Oink! It's so magical!",
+     "es": "¡Oink! ¡Es muy mágico!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We are sharing the butterfly!",
+     "es": "¡Estamos compartiendo la mariposa!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "narrator",
+     "en": "The three friends held hands and watched the little wings glow.",
+     "es": "Los tres amigos se tomaron de las manos y miraron las alitas brillar."
+    },
+    {
+     "who": "lila",
+     "en": "Thank you for sharing, Pepa.",
+     "es": "Gracias por compartir, Pepa.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for teaching me, my friends!",
+     "es": "¡Gracias por enseñarme, mis amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "They spent the sunset sharing hugs and happy smiles.",
+     "es": "Pasaron el atardecer compartiendo abrazos y sonrisas felices.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "bg": "garden",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.65,
+     "y": 0.4
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.65,
+     "y": 0.35,
+     "at": 0,
+     "until": 11,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Under the night stars, the garden was quiet and peaceful.",
+     "es": "Bajo las estrellas de la noche, el jardín estaba tranquilo y en paz."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at the big, bright stars shining above us!",
+     "es": "¡Miren las estrellas grandes y brillantes que brillan arriba!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "The moon is smiling down at all of us tonight.",
+     "es": "La luna nos está sonriendo a todos esta noche.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "And our little butterfly friend is resting peacefully.",
+     "es": "Y nuestra pequeña amiga mariposa está descansando en paz.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The butterfly gave a gentle flutter of its colorful wings.",
+     "es": "La mariposa dio un suave aleteo con sus alitas coloridas."
+    },
+    {
+     "who": "zibu",
+     "en": "Time to sleep, little butterfly. Goodnight!",
+     "es": "Es hora de dormir, pequeña mariposa. ¡Buenas noches!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Bye-bye, butterfly! See you tomorrow!",
+     "es": "¡Adiós, mariposa! ¡Nos vemos mañana!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Sleep tight, sweet friends.",
+     "es": "Que descansen bien, dulces amigos.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The butterfly slowly flew up toward the starry sky.",
+     "es": "La mariposa voló lentamente hacia el cielo estrellado.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65,
+       "toY": -0.2
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Sharing is the best way to make wonderful memories.",
+     "es": "Compartir es la mejor manera de crear recuerdos maravillosos.",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Playing together is always more fun!",
+     "es": "¡Jugar juntos es siempre más divertido!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Pepa waved goodbye with big happy smiles.",
+     "es": "Zibu, Lila y Pepa se despidieron con grandes sonrisas felices.",
+     "pause": 1.5
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.3,
+     "at": 0,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Sharing the butterfly song! Let's sing together!",
+     "es": "¡La canción de la mariposa compartida! ¡Cantemos juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Butterflies fly high in the blue sky,",
+     "es": "Las mariposas vuelan alto en el cielo azul,"
+    },
+    {
+     "who": "narrator",
+     "en": "When we share our games, oh my!",
+     "es": "¡Cuando compartimos los juegos, qué virtud!"
+    },
+    {
+     "who": "narrator",
+     "en": "With Zibu and Lila and Pepa too,",
+     "es": "Con Zibu y Lila y Pepa también,"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing is fun for me and you!",
+     "es": "¡Compartir es divertido y nos sienta bien!"
+    },
+    {
+     "who": "zibu",
+     "en": "Soft little wings of yellow and pink,",
+     "es": "Alas suaves de amarillo y color rosa,"
+    },
+    {
+     "who": "lila",
+     "en": "Dancing together more than you think!",
+     "es": "¡Bailando juntos qué gran cosa!"
+    },
+    {
+     "who": "zibu",
+     "en": "Pepa is smiling and learning to play,",
+     "es": "Pepa sonríe y aprende a jugar,"
+    },
+    {
+     "who": "lila",
+     "en": "Happy adventures to brighten the day!",
+     "es": "¡Felices aventuras para alegrar el hogar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Butterflies fly high in the blue sky,",
+     "es": "Las mariposas vuelan alto en el cielo azul,"
+    },
+    {
+     "who": "narrator",
+     "en": "When we share our games, oh my!",
+     "es": "¡Cuando compartimos los juegos, qué virtud!"
+    },
+    {
+     "who": "narrator",
+     "en": "With Zibu and Lila and Pepa too,",
+     "es": "Con Zibu y Lila y Pepa también,"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing is fun for me and you!",
+     "es": "¡Compartir es divertido y nos sienta bien!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!"
+    },
+    {
+     "who": "narrator",
+     "en": "Butterflies fly high in the blue sky,",
+     "es": "Las mariposas vuelan alto en el cielo azul,"
+    },
+    {
+     "who": "narrator",
+     "en": "When we share our games, oh my!",
+     "es": "¡Cuando compartimos los juegos, qué virtud!"
+    },
+    {
+     "who": "narrator",
+     "en": "With Zibu and Lila and Pepa too,",
+     "es": "Con Zibu y Lila y Pepa también,"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing is fun for me and you!",
+     "es": "¡Compartir es divertido y nos sienta bien!"
+    },
+    {
+     "who": "zibu",
+     "en": "Soft little wings of yellow and pink,",
+     "es": "Alas suaves de amarillo y color rosa,"
+    },
+    {
+     "who": "lila",
+     "en": "Dancing together more than you think!",
+     "es": "¡Bailando juntos qué gran cosa!"
+    },
+    {
+     "who": "zibu",
+     "en": "Pepa is smiling and learning to play,",
+     "es": "Pepa sonríe y aprende a jugar,"
+    },
+    {
+     "who": "lila",
+     "en": "Happy adventures to brighten the day!",
+     "es": "¡Felices aventuras para alegrar el hogar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Butterflies fly high in the blue sky,",
+     "es": "Las mariposas vuelan alto en el cielo azul,"
+    },
+    {
+     "who": "narrator",
+     "en": "When we share our games, oh my!",
+     "es": "¡Cuando compartimos los juegos, qué virtud!"
+    },
+    {
+     "who": "narrator",
+     "en": "With Zibu and Lila and Pepa too,",
+     "es": "Con Zibu y Lila y Pepa también,"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing is fun for me and you!",
+     "es": "¡Compartir es divertido y nos sienta bien!"
+    },
+    {
+     "who": "guest",
+     "en": "Oink! Singing is so much fun together!",
+     "es": "¡Oink! ¡Cantar juntos es muy divertido!"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó el cuento? ¡Vamos a recordarlo juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Question one: What animal came to visit the garden?",
+     "es": "Pregunta uno: ¿Qué animal vino a visitar el jardín?"
+    },
+    {
+     "who": "narrator",
+     "en": "A butterfly!",
+     "es": "¡Una mariposa!",
+     "pause": 2.5,
+     "show": {
+      "en": "Butterfly",
+      "es": "Mariposa"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question two: What color were the butterfly's wings?",
+     "es": "Pregunta dos: ¿De qué color eran las alas de la mariposa?"
+    },
+    {
+     "who": "narrator",
+     "en": "Pink and yellow!",
+     "es": "¡Rosa y amarillo!",
+     "pause": 2.5,
+     "show": {
+      "en": "Pink & Yellow",
+      "es": "Rosa y Amarillo"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question three: Who is Zibu and Lila's new friend?",
+     "es": "Pregunta tres: ¿Quién es la nueva amiga de Zibu y Lila?"
+    },
+    {
+     "who": "narrator",
+     "en": "Pepa the piglet!",
+     "es": "¡Pepa la cerdita!",
+     "pause": 2.5,
+     "show": {
+      "en": "Pepa",
+      "es": "Pepa"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question four: Where did they find the butterfly?",
+     "es": "Pregunta cuatro: ¿Dónde encontraron a la mariposa?"
+    },
+    {
+     "who": "narrator",
+     "en": "In the forest and on the grassy hill!",
+     "es": "¡En el bosque y en la colina verde!",
+     "pause": 2.5,
+     "show": {
+      "en": "Hill",
+      "es": "Colina"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question five: What is the best way to play with friends?",
+     "es": "Pregunta cinco: ¿Cuál es la mejor forma de jugar con amigos?"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing!",
+     "es": "¡Compartiendo!",
+     "pause": 2.5,
+     "show": {
+      "en": "Sharing",
+      "es": "Compartir"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's flap our arms like little butterfly wings with us!",
+     "es": "¡Aleteemos con los brazos como pequeñas alas de mariposa!"
+    },
+    {
+     "who": "lila",
+     "en": "Up and down, gentle and slow...",
+     "es": "Arriba y abajo, suave y despacio..."
+    },
+    {
+     "who": "zibu",
+     "en": "Fly like a butterfly in the garden!",
+     "es": "¡Vuelen como una mariposa en el jardín!"
+    },
+    {
+     "who": "lila",
+     "en": "You are doing great, friends!",
+     "es": "¡Lo están haciendo muy bien, amigos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing makes playing with friends much more fun!",
+     "es": "¡Compartir hace que jugar con amigos sea mucho más divertido!"
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.4,
+     "at": 0,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "pause": 14,
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Oink, oink! Spin around and flap your wings!",
+     "es": "¡Oink, oink! ¡Den una vuelta y muevan sus alitas!",
+     "pause": 10,
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós!",
+     "pause": 3,
+     "action": "wave"
+    }
+   ]
+  }
+ ],
+ "id": "ep033-zibu-and-the-butterfly"
+}
