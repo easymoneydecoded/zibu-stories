@@ -44,13 +44,26 @@ def analytics(lang: str) -> dict:
         except Exception as e:  # sin permiso de Analytics: el resto del informe sigue
             return {"error": str(e)[:200]}
     # Impresiones y porcentaje de clics de la miniatura (aparte: si la API no los da, el resto del informe sigue)
-    try:
-        r = ya.reports().query(ids="channel==MINE", **rng, dimensions="video", sort="-views", maxResults=50,
-                               metrics="views,videoThumbnailImpressions,videoThumbnailImpressionsClickRate").execute()
-        cols = [h["name"] for h in r.get("columnHeaders", [])]
-        res["impressions"] = [dict(zip(cols, x)) for x in r.get("rows", [])]
-    except Exception as e:
-        res["impressions"] = str(e)[:300]
+    M = "videoThumbnailImpressions,videoThumbnailImpressionsClickRate"
+    variantes = {"video": dict(dimensions="video", sort="-videoThumbnailImpressions", maxResults=50),
+                 "day": dict(dimensions="day", sort="day"), "total": {}}
+    res["impressions"] = {}
+    for nombre, kw in variantes.items():
+        try:
+            r = ya.reports().query(ids="channel==MINE", **rng, metrics=M, **kw).execute()
+            cols = [h["name"] for h in r.get("columnHeaders", [])]
+            res["impressions"][nombre] = [dict(zip(cols, x)) for x in r.get("rows", [])]
+        except Exception as e:
+            res["impressions"][nombre] = str(e)[-200:]
+    por_video = {}
+    for v in res.get("videos", [])[:30]:
+        try:
+            r = ya.reports().query(ids="channel==MINE", **rng, metrics=M, filters=f"video=={v['video']}").execute()
+            por_video[v["video"]] = (r.get("rows") or [None])[0]
+        except Exception as e:
+            por_video = str(e)[-200:]
+            break
+    res["impressions"]["por_video"] = por_video
     # Curva de retencion de cada episodio: que fraccion sigue viendo en cada punto del video
     res["retention"] = {}
     for v in res.get("videos", [])[:6]:
