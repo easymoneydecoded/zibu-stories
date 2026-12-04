@@ -1,0 +1,1400 @@
+{
+ "slug": "zibu-helps-bear-cupcakes",
+ "title": {
+  "en": "Zibu Helps Bear with Cupcakes",
+  "es": "Zibu ayuda al oso con los cupcakes"
+ },
+ "lesson": {
+  "en": "Helping at home makes work easy and fun for everyone.",
+  "es": "Ayudar en casa hace el trabajo fácil y divertido para todos."
+ },
+ "guest": {
+  "species": "bear",
+  "name": {
+   "en": "Bruno the Bear",
+   "es": "El Oso Bruno"
+  }
+ },
+ "thumb": {
+  "en": [
+   "OH NO! TOO MANY",
+   "CUPCAKES!"
+  ],
+  "es": [
+   "¡OH NO! ¡MUCHOS",
+   "CUPCAKES!"
+  ],
+  "scene": 3
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu Helps at Home with Cupcakes! 🧁 Learn 5 to 1 Countdown for Kids",
+   "description": "Bruno the Bear needs help putting away five yummy cupcakes! 🧁\nZibu and Lila jump in to help at home! 🏠\nWatch as they count down from 5 to 1 like a rocket! 🚀\nLearning to help at home makes everyone happy!\nPerfect learning video for toddlers aged 2 to 6. ✨\n#ZibuAndFriends #HelpingAtHome #CountDown #ToddlerLearning #KidsCartoons",
+   "tags": [
+    "zibu and friends",
+    "helping at home",
+    "toddler learning",
+    "counting 5 to 1",
+    "rocket countdown",
+    "bear cartoon",
+    "cupcake story",
+    "educational video for kids",
+    "nursery learning",
+    "kids values",
+    "preschool cartoon"
+   ]
+  },
+  "es": {
+   "title": "¡Zibu ayuda en casa con cupcakes! 🧁 Conteo regresivo del 5 al 1 para niños",
+   "description": "¡El Oso Bruno necesita ayuda para guardar cinco deliciosos cupcakes! 🧁\n¡Zibu y Lila se unen para ayudar en casa! 🏠\n¡Miren cómo cuentan del 5 al 1 como un cohete! 🚀\n¡Aprender a ayudar en casa hace feliz a todos!\nVideo educativo perfecto para niños de 2 a 6 años. ✨\n#ZibuYSusAmigos #AyudarEnCasa #ConteoRegresivo #VideoEducativo #DibujosAnimados",
+   "tags": [
+    "zibu y sus amigos",
+    "ayudar en casa",
+    "aprendizaje infantil",
+    "contar del 5 al 1",
+    "conteo regresivo",
+    "oso dibujo animado",
+    "historia de cupcake",
+    "video educativo para niños",
+    "valores para niños",
+    "caricaturas infantiles"
+   ]
+  }
+ },
+ "object": "cupcake",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Oh no! Five cupcakes are falling!",
+     "es": "¡Oh no! ¡Cinco cupcakes se caen!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Zibu needs help to save them!",
+     "es": "¡Zibu necesita ayuda para salvarlos!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help us help Bruno?",
+     "es": "¡Ayúdenos a ayudar al Oso Bruno!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.5,
+     "y": 0.75
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu Helps Bear with Cupcakes!",
+     "es": "¡Zibu ayuda al oso con los cupcakes!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "busy-bear-room",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "guest",
+     "x": 0.5
+    },
+    {
+     "who": "zibu",
+     "x": -0.1
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.5,
+     "y": 0.75,
+     "at": 11
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a bright day in the cozy room. Bruno the Bear was very busy!",
+     "es": "Era un día brillante en la acogedora habitación. ¡El Oso Bruno estaba muy ocupado!"
+    },
+    {
+     "who": "guest",
+     "en": "Oh dear... so many things to clean up! Whew!",
+     "es": "¡Ay, ay... cuántas cosas por limpiar! ¡Uf!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno looked so, so tired.",
+     "es": "Bruno se veía muy, pero muy cansado."
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, Bruno! Are you okay?",
+     "es": "¡Hola, Bruno! ¿Estás bien?",
+     "mood": "surprised",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Hi Bruno! You look sleepy!",
+     "es": "¡Hola, Bruno! ¡Te ves con sueño!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Hello, friends! I need to organize these sweet cupcakes.",
+     "es": "¡Hola, amigos! Tengo que organizar estos dulces cupcakes.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "But I am so tired...",
+     "es": "Pero estoy tan cansado...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't worry, Bruno! We can help you!",
+     "es": "¡No te preocupes, Bruno! ¡Nosotros te ayudamos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Helping at home is fun!",
+     "es": "¡Sí! ¡Ayudar en casa es divertido!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Really? You will help me?",
+     "es": "¿De verdad? ¿Me van a ayudar?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Of course! Look at these delicious cupcakes!",
+     "es": "¡Claro que sí! ¡Mira esos deliciosos cupcakes!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Look! Five delicious cupcakes are sitting right there!",
+     "es": "¡Miren! ¡Cinco deliciosos cupcakes están justo allí!"
+    },
+    {
+     "who": "lila",
+     "en": "One, two, three, four, five cupcakes!",
+     "es": "¡Uno, dos, tres, cuatro, cinco cupcakes!",
+     "mood": "happy",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#FF69B4"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Zibu! Thank you, Lila!",
+     "es": "¡Gracias, Zibu! ¡Gracias, Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Teamwork makes everything easier! Let's get started!",
+     "es": "¡El trabajo en equipo hace todo más fácil! ¡A empezar!"
+    }
+   ]
+  },
+  {
+   "id": "too-many-cupcakes",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.25,
+     "y": 0.65,
+     "at": 4
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu wanted to be super fast!",
+     "es": "¡Zibu quería hacerlo súper rápido!"
+    },
+    {
+     "who": "zibu",
+     "en": "I can pick up all five cupcakes at once! Watch me!",
+     "es": "¡Puedo llevar los cinco cupcakes juntos! ¡Mírenme!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Wait, Zibu! Be careful!",
+     "es": "¡Espera, Zibu! ¡Ten cuidado!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu grabbed all five cupcakes...",
+     "es": "Zibu agarró los cinco cupcakes...",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.25
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Woah! They are wobbling! Wobble... wobble!",
+     "es": "¡Uy! ¡Se tambalean! ¡Tambaleo... tambaleo!",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "guest",
+     "en": "Oh no! Be careful with the cupcakes!",
+     "es": "¡Oh, no! ¡Cuidado con los cupcakes!",
+     "mood": "scared"
+    },
+    {
+     "who": "lila",
+     "en": "Oops! That's too many at the same time!",
+     "es": "¡Uy! ¡Son demasiados al mismo tiempo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh dear! The cupcakes were about to fall!",
+     "es": "¡Ay, ay, ay! ¡Los cupcakes casi se caen!"
+    },
+    {
+     "who": "zibu",
+     "en": "Uh-oh... help! They are slippery!",
+     "es": "¡Oh-oh... ayuda! ¡Están resbalosos!",
+     "mood": "scared",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "Put them down slowly, Zibu.",
+     "es": "Ponlos en la mesa despacito, Zibu.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Phew! That was close!",
+     "es": "¡Uf! ¡Eso estuvo cerca!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "It's better to carry them one by one!",
+     "es": "¡Es mejor llevarlos uno por uno!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Yes, one by one is safe and easy!",
+     "es": "¡Sí, uno por uno es seguro y fácil!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Good idea, Lila! One by one!",
+     "es": "¡Buena idea, Lila! ¡Uno por uno!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Taking your time keeps everything safe. Smart thinking, Lila!",
+     "es": "Tomarse el tiempo ayuda a mantener todo seguro. ¡Muy bien pensado, Lila!"
+    }
+   ]
+  },
+  {
+   "id": "moving-to-garden",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.1
+    },
+    {
+     "who": "lila",
+     "x": 0.3
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.5,
+     "y": 0.65,
+     "at": 3
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila carry the sweet cupcakes outside to the bright garden.",
+     "es": "Zibu y Lila llevan los dulces cupcakes afuera al brillante jardín.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      },
+      {
+       "who": "lila",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! The garden is so beautiful today!",
+     "es": "¡Mira, Lila! ¡El jardín está hermoso hoy!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Let's put the cupcakes on the table, nice and safe.",
+     "es": "¡Sí! Pongamos los cupcakes en la mesa, bien seguros.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "They place the first cupcake down very carefully.",
+     "es": "Ponen el primer cupcake con mucho cuidado."
+    },
+    {
+     "who": "zibu",
+     "en": "One cupcake is safe on the table!",
+     "es": "¡Un cupcake está seguro en la mesa!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "How many cupcakes do we have in total?",
+     "es": "¿Cuántos cupcakes tenemos en total?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's count them together!",
+     "es": "¡Vamos a contarlos juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Can you count to five with Zibu and Lila?",
+     "es": "¿Puedes contar hasta cinco con Zibu y Lila?"
+    },
+    {
+     "who": "zibu",
+     "en": "One... two... three...",
+     "es": "Uno... dos... tres...",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Four... and five!",
+     "es": "¡Cuatro... y cinco!",
+     "mood": "happy",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#FF9800"
+     },
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Five sweet cupcakes for Bruno!",
+     "es": "¡Cinco dulces cupcakes para Bruno!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Now let's place the rest of them carefully!",
+     "es": "¡Ahora pongamos el resto con cuidado!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Putting things away one by one keeps everything safe.",
+     "es": "Guardar las cosas una por una mantiene todo seguro.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "rocket-countdown",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.5,
+     "y": 0.65,
+     "at": 1,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu has a super fun idea for placing the cupcakes!",
+     "es": "¡Zibu tiene una idea súper divertida para poner los cupcakes!"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's do a rocket countdown, Lila!",
+     "es": "¡Hagamos un conteo regresivo de cohete, Lila!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Oh, yes! Count down like a rocket! Ready?",
+     "es": "¡Oh, sí! ¡Contemos hacia atrás como un cohete! ¿Lista?",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Here comes cupcake number five!",
+     "es": "¡Aquí viene el cupcake número cinco!"
+    },
+    {
+     "who": "zibu",
+     "en": "Five!",
+     "es": "¡Cinco!",
+     "mood": "happy",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#E91E63"
+     },
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Four!",
+     "es": "¡Cuatro!",
+     "mood": "happy",
+     "show": {
+      "en": "4",
+      "es": "4",
+      "color": "#9C27B0"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Three!",
+     "es": "¡Tres!",
+     "mood": "happy",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#2196F3"
+     },
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Two!",
+     "es": "¡Dos!",
+     "mood": "happy",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "One!",
+     "es": "¡Uno!",
+     "mood": "happy",
+     "show": {
+      "en": "1",
+      "es": "1",
+      "color": "#FFEB3B"
+     },
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Blast off!",
+     "es": "¡Despegue!",
+     "mood": "happy",
+     "show": {
+      "en": "BLAST OFF!",
+      "es": "¡DESPEGUE!",
+      "color": "#FF5722"
+     },
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Blast off! All five cupcakes are safely on the table!",
+     "es": "¡Despegue! ¡Los cinco cupcakes están seguros en la mesa!"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! We did it! Counting was so much fun!",
+     "es": "¡Súper! ¡Lo logramos! ¡Contar fue muy divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Let's go show Bruno the Bear how nice it looks!",
+     "es": "¡Vamos a mostrarle al Oso Bruno lo bien que quedó!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping out together makes every job a fun game!",
+     "es": "¡Ayudar juntos hace que cada trabajo sea un juego divertido!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "happy-bruno",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.5,
+     "y": 0.75,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila ran up the sunny hill to find Bruno.",
+     "es": "Zibu y Lila corrieron a la colina soleada para buscar a Bruno."
+    },
+    {
+     "who": "guest",
+     "en": "Hello, friends! Look at the sunny day!",
+     "es": "¡Hola, amigos! ¡Miren qué día tan soleado!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Bruno! Look! We brought all the cupcakes safely!",
+     "es": "¡Bruno! ¡Mira! ¡Trajimos todos los cupcakes a salvo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "We put them all together! One by one!",
+     "es": "¡Los pusimos todos juntos! ¡Uno por uno!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno the Bear looked at the beautiful cupcakes and smiled big.",
+     "es": "El Oso Bruno miró los hermosos cupcakes y sonrió mucho."
+    },
+    {
+     "who": "guest",
+     "en": "Oh wow! You helped me so much! Thank you!",
+     "es": "¡Oh, vaya! ¡Me ayudaron muchísimo! ¡Gracias!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "You were so tired earlier, Bruno!",
+     "es": "¡Estabas muy cansado hace rato, Bruno!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Carrying them together was so easy!",
+     "es": "¡Sí! ¡Llevarlos juntos fue muy fácil!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno took a deep breath and sat down happily.",
+     "es": "El Oso Bruno respiró hondo y se sentó feliz."
+    },
+    {
+     "who": "guest",
+     "en": "Helping made the work so fast! Now I am not tired!",
+     "es": "¡Ayudar hizo el trabajo tan rápido! ¡Ahora no estoy cansado!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Helping friends is my favorite game!",
+     "es": "¡Súper! ¡Ayudar a los amigos es mi juego favorito!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Mine too! We make a great team!",
+     "es": "¡El mío también! ¡Hacemos un gran equipo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "You are wonderful friends!",
+     "es": "¡Ustedes son amigos maravillosos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The sun shone bright as everyone cheered together on the hill.",
+     "es": "El sol brillaba fuerte mientras todos celebraban juntos en la colina.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-the-lesson",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.5,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Together, they walked back inside the cozy room.",
+     "es": "Juntos, caminaron de regreso al cuarto acogedor."
+    },
+    {
+     "who": "narrator",
+     "en": "Everything was clean, tidy, and smelling like sweet treats!",
+     "es": "¡Todo estaba limpio, ordenado y olía a dulces deliciosos!"
+    },
+    {
+     "who": "guest",
+     "en": "Look at our cozy room! It looks so neat now!",
+     "es": "¡Miren nuestro cuarto acogedor! ¡Se ve tan ordenado ahora!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Helping at home is wonderful!",
+     "es": "¡Ayudar en casa es maravilloso!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "When we work together, hard jobs become easy!",
+     "es": "¡Cuando trabajamos juntos, los trabajos difíciles se vuelven fáciles!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "And it is so much fun too!",
+     "es": "¡Y también es muy divertido!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu turned to Lila and Bruno with a big, bright smile.",
+     "es": "Zibu se giró hacia Lila y Bruno con una gran y brillante sonrisa."
+    },
+    {
+     "who": "zibu",
+     "en": "When everyone helps... everyone stays happy!",
+     "es": "¡Cuando todos ayudan... todos están felices!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Helping at home makes our hearts glad!",
+     "es": "¡Sí! ¡Ayudar en casa alegra el corazón!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I love working with my best friends!",
+     "es": "¡Me encanta trabajar con mis mejores amigos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno the Bear gave Zibu and Lila a warm, gentle pat.",
+     "es": "El Oso Bruno les dio a Zibu y a Lila una palmadita suave y cariñosa."
+    },
+    {
+     "who": "zibu",
+     "en": "Yay for helping at home!",
+     "es": "¡Viva ayudar en casa!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay for teamwork!",
+     "es": "¡Viva el trabajo en equipo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping each other made the whole day sweet and special.",
+     "es": "Ayudarse mutuamente hizo que todo el día fuera dulce y especial.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "cupcake-celebration",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.5,
+     "y": 0.65,
+     "at": 4,
+     "anim": "bounce",
+     "color": "#FF69B4"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now that the room was clean, it was time for a reward!",
+     "es": "¡Ahora que la habitación estaba limpia, era hora de una recompensa!"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Zibu and Lila! You helped so much!",
+     "es": "¡Gracias, Zibu y Lila! ¡Ustedes ayudaron muchísimo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Helping is fun! And now... cupcake time!",
+     "es": "¡Ayudar es divertido! Y ahora... ¡hora del cupcake!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! A sweet celebration for everyone!",
+     "es": "¡Sí! ¡Una dulce celebración para todos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno shared a delicious cupcake with his friends.",
+     "es": "Bruno compartió un delicioso cupcake con sus amigos."
+    },
+    {
+     "who": "guest",
+     "en": "Here is a sweet treat for my great helpers!",
+     "es": "¡Aquí tienen un dulce regalo para mis grandes ayudantes!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Mmm! It looks so tasty!",
+     "es": "¡Mmm! ¡Se ve tan sabroso!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Thank you, Bruno! Helping makes everyone happy!",
+     "es": "¡Gracias, Bruno! ¡Ayudar nos hace felices a todos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "They all enjoyed their sweet cupcake together.",
+     "es": "Todos disfrutaron su dulce cupcake juntos."
+    },
+    {
+     "who": "zibu",
+     "en": "Yum, yum, yum! Helping at home is the best!",
+     "es": "¡Ñam, ñam, ñam! ¡Ayudar en casa es lo mejor!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Goodbye, friends! Thank you again!",
+     "es": "¡Adiós, amigos! ¡Gracias de nuevo!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Goodbye, Bruno! Have a great day!",
+     "es": "¡Adiós, Bruno! ¡Que tengas un gran día!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Bye-bye! See you next time, everyone!",
+     "es": "¡Adiós! ¡Nos vemos la próxima vez!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": -0.2
+      },
+      {
+       "who": "lila",
+       "to": -0.2
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Goodbye, little friends! See you soon!",
+     "es": "¡Adiós, amiguitos! ¡Nos vemos pronto!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.5,
+     "y": 0.6,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "5, 4, 3, 2, 1!",
+     "es": "¡5, 4, 3, 2, 1!"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping out is so much fun!",
+     "es": "¡Ayudar es genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "One by one we clean and play,",
+     "es": "Uno a uno a guardar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Bright and happy every day!",
+     "es": "¡Es algo muy especial!"
+    },
+    {
+     "who": "zibu",
+     "en": "I take one cupcake, nice and slow!",
+     "es": "¡Llevo un cupcake muy despacio!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "See how fast the work can go!",
+     "es": "¡Para ordenar este espacio!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Working together as a team!",
+     "es": "¡Trabajamos en equipo hoy!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Making everything bright and clean!",
+     "es": "¡Y muy contento siempre estoy!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "5, 4, 3, 2, 1!",
+     "es": "¡5, 4, 3, 2, 1!"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping out is so much fun!",
+     "es": "¡Ayudar es genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "One by one we clean and play,",
+     "es": "Uno a uno a guardar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Bright and happy every day!",
+     "es": "¡Es algo muy especial!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "5, 4, 3, 2, 1!",
+     "es": "¡5, 4, 3, 2, 1!"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping out is so much fun!",
+     "es": "¡Ayudar es genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "One by one we clean and play,",
+     "es": "Uno a uno a guardar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Bright and happy every day!",
+     "es": "¡Es algo muy especial!"
+    },
+    {
+     "who": "zibu",
+     "en": "I take one cupcake, nice and slow!",
+     "es": "¡Llevo un cupcake muy despacio!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "See how fast the work can go!",
+     "es": "¡Para ordenar este espacio!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Working together as a team!",
+     "es": "¡Trabajamos en equipo hoy!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Making everything bright and clean!",
+     "es": "¡Y muy contento siempre estoy!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "5, 4, 3, 2, 1!",
+     "es": "¡5, 4, 3, 2, 1!"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping out is so much fun!",
+     "es": "¡Ayudar es genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "One by one we clean and play,",
+     "es": "Uno a uno a guardar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Bright and happy every day!",
+     "es": "¡Es algo muy especial!"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, friends, you helped me so much!",
+     "es": "¡Gracias, amigos, me ayudaron mucho!",
+     "mood": "happy",
+     "action": "wave"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who did Zibu and Lila help today?",
+     "es": "¿A quién ayudaron Zibu y Lila hoy?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno the Bear!",
+     "es": "¡Al Oso Bruno!",
+     "show": {
+      "en": "Bruno",
+      "es": "Bruno",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What sweet treat did they organize?",
+     "es": "¿Qué dulce delicioso acomodaron?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Cupcakes!",
+     "es": "¡Cupcakes!",
+     "show": {
+      "en": "Cupcakes",
+      "es": "Cupcakes",
+      "color": "#FF69B4"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many cupcakes were there in total?",
+     "es": "¿Cuántos cupcakes había en total?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Five!",
+     "es": "¡Cinco!",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Is it better to carry things all at once, or one by one?",
+     "es": "¿Es mejor llevar las cosas todas juntas o una por una?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "One by one!",
+     "es": "¡Una por una!",
+     "show": {
+      "en": "One by one",
+      "es": "Una por una",
+      "color": "#32CD32"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Does helping at home make work easy and fun?",
+     "es": "¿Ayudar en casa hace el trabajo fácil y divertido?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Yes!",
+     "es": "¡Sí!",
+     "show": {
+      "en": "Yes!",
+      "es": "¡Sí!",
+      "color": "#FF4500"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Can you count to five with us?",
+     "es": "¿Pueden contar hasta cinco con nosotros?",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Let's count on our fingers! One... two...",
+     "es": "¡Contemos con los dedos! Uno... dos...",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Three... four... five!",
+     "es": "¡Tres... cuatro... cinco!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Great job! You are amazing helpers!",
+     "es": "¡Buen trabajo! ¡Son unos ayudantes increíbles!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping at home makes work easy and fun for everyone.",
+     "es": "Ayudar en casa hace el trabajo fácil y divertido para todos."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "lila",
+     "en": "I love dancing with my best friends!",
+     "es": "¡Me encanta bailar con mis mejores amigos!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep034-zibu-helps-bear-cupcakes"
+}
