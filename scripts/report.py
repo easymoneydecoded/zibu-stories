@@ -43,6 +43,14 @@ def analytics(lang: str) -> dict:
             res[name] = [dict(zip(cols, x)) for x in r.get("rows", [])]
         except Exception as e:  # sin permiso de Analytics: el resto del informe sigue
             return {"error": str(e)[:200]}
+    # Impresiones y porcentaje de clics de la miniatura (aparte: si la API no los da, el resto del informe sigue)
+    try:
+        r = ya.reports().query(ids="channel==MINE", **rng, dimensions="video", sort="-views", maxResults=50,
+                               metrics="views,videoThumbnailImpressions,videoThumbnailImpressionsClickRate").execute()
+        cols = [h["name"] for h in r.get("columnHeaders", [])]
+        res["impressions"] = [dict(zip(cols, x)) for x in r.get("rows", [])]
+    except Exception as e:
+        res["impressions"] = str(e)[:300]
     # Curva de retencion de cada episodio: que fraccion sigue viendo en cada punto del video
     res["retention"] = {}
     for v in res.get("videos", [])[:6]:
