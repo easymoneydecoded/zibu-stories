@@ -1,0 +1,1343 @@
+{
+ "slug": "zibu-and-the-cookie-truth",
+ "title": {
+  "en": "Zibu and the Cookie Truth",
+  "es": "Zibu y la verdad de la galleta"
+ },
+ "lesson": {
+  "en": "Telling the truth is always the best choice and makes everyone feel better.",
+  "es": "Decir la verdad siempre es la mejor opción y hace que todos se sientan mejor."
+ },
+ "guest": {
+  "species": "elephant",
+  "name": {
+   "en": "Ellie",
+   "es": "Eli"
+  }
+ },
+ "thumb": {
+  "en": [
+   "WHO ATE THE",
+   "BIG COOKIE?"
+  ],
+  "es": [
+   "¿QUIÉN SE COMIÓ",
+   "LA GALLETA?"
+  ],
+  "scene": 3
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Cookie Truth 🍪 Learn to Tell the Truth!",
+   "description": "Zibu accidentally eats Ellie the elephant's yummy cookie! 🍪\nAt first, Zibu is afraid to say what happened, but he learns how important it is to tell the truth.\nWatch Zibu learn about emotions like happy, sad, and surprised! 😊😢😮\nChildren learn that being honest helps friends trust each other.\nPerfect for toddlers and preschoolers aged 2 to 6!\n#ZibuAndFriends #TellTheTruth #KidsLearning #PreschoolAnimation #ToddlerVideo",
+   "tags": [
+    "Zibu and Friends",
+    "telling the truth",
+    "honesty for kids",
+    "cookie episode",
+    "learn emotions",
+    "happy sad surprised",
+    "elephant friend",
+    "preschool cartoon",
+    "toddler learning",
+    "kids animation",
+    "social emotional learning",
+    "character education"
+   ]
+  },
+  "es": {
+   "title": "Zibu y la verdad de la galleta 🍪 Aprende a decir la verdad",
+   "description": "¡Zibu se come por accidente la rica galleta de la elefanta Eli! 🍪\nAl principio tiene miedo de contar la verdad, pero aprende lo importante que es ser sincero.\n¡Descubre junto a Zibu las emociones como feliz, triste y sorprendido! 😊😢😮\nUn episodio especial para enseñar la honestidad a los niños.\nIdeal para niños de 2 a 6 años.\n#ZibuYSusAmigos #DecirLaVerdad #AprendizajeInfantil #CaricaturasEducativas #VideosParaNiños",
+   "tags": [
+    "Zibu y sus amigos",
+    "decir la verdad",
+    "honestidad para niños",
+    "episodio galleta",
+    "aprender emociones",
+    "feliz triste sorprendido",
+    "elefante amigo",
+    "caricaturas infantiles",
+    "educacion preescolar",
+    "videos para niños",
+    "inteligencia emocional",
+    "valores infantiles"
+   ]
+  }
+ },
+ "object": "cookie",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Oh no! Ellie's cookie",
+     "es": "¡Oh no! ¡La galleta",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "is completely gone!",
+     "es": "de Eli desapareció!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help us find out?",
+     "es": "¡Ayúdanos a descubrirlo!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "cookie",
+     "x": 0.75,
+     "y": 0.5
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Cookie Truth!",
+     "es": "¡Zibu y la verdad de la galleta!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "cookie-disappears",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 1.2
+    }
+   ],
+   "props": [
+    {
+     "what": "cookie",
+     "x": 0.75,
+     "y": 0.5,
+     "at": 2,
+     "until": 11
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a bright, happy day inside the cozy bedroom.",
+     "es": "Era un día brillante y feliz dentro del acogedor dormitorio."
+    },
+    {
+     "who": "narrator",
+     "en": "Ellie the elephant came walking in with something special!",
+     "es": "¡Eli la elefanta entró caminando con algo especial!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Hello, friends! Look what I brought!",
+     "es": "¡Hola, amigos! ¡Miren lo que traje!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Ooh! Is that a big, delicious cookie?",
+     "es": "¡Ooh! ¿Eso es una galleta grande y deliciosa?",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! It is a crunch chocolate cookie!",
+     "es": "¡Sí! ¡Es una crujiente galleta de chocolate!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Mmm! It looks so yummy!",
+     "es": "¡Mmm! ¡Se ve tan rica!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "I will put it right here on the table to eat later.",
+     "es": "La pondré justo aquí en la mesa para comerla después."
+    },
+    {
+     "who": "narrator",
+     "en": "Ellie turned around to look out the window for a moment.",
+     "es": "Eli se dio la vuelta para mirar por la ventana un momento.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.85
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Oh... it smells so good... just one little taste...",
+     "es": "Oh... huele tan bien... solo una probadita...",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Zibu, wait! Ellie is saving it!",
+     "es": "¡Zibu, espera! ¡Eli la está guardando!",
+     "mood": "scared"
+    },
+    {
+     "who": "narrator",
+     "en": "But Zibu could not resist! Gulp!",
+     "es": "¡Pero Zibu no pudo resistirse! ¡Glup!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Nom, nom, nom! Oops... I ate it all!",
+     "es": "¡Nom, nom, nom! ¡Ups... me la comí toda!",
+     "mood": "scared",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh dear! The whole cookie was gone!",
+     "es": "¡Cielos! ¡Toda la galleta había desaparecido!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "zibu-hides-truth",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.65
+    },
+    {
+     "who": "lila",
+     "x": 0.3
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ellie turned back around to get her cookie.",
+     "es": "Eli se dio la vuelta para tomar su galleta.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Now... time for my yummy snack!",
+     "es": "Ahora... ¡hora de mi delicioso bocadillo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Huh? Where is my cookie?",
+     "es": "¡Ah! ¿Dónde está mi galleta?",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Ellie looked on the left. She looked on the right.",
+     "es": "Eli miró a la izquierda. Miró a la derecha.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "It was right here on the table!",
+     "es": "¡Estaba justo aquí en la mesa!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Oh no... Ellie is looking for her cookie...",
+     "es": "Oh, no... Eli está buscando su galleta...",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Zibu, did you see where my cookie went?",
+     "es": "Zibu, ¿viste a dónde fue mi galleta?",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu felt very nervous. His tummy felt strange.",
+     "es": "Zibu se sintió muy nervioso. Sintió algo raro en la pancita."
+    },
+    {
+     "who": "zibu",
+     "en": "Um... no... I don't know where it went!",
+     "es": "Mmm... no... ¡yo no sé a dónde fue!",
+     "mood": "scared",
+     "action": "shake"
+    },
+    {
+     "who": "guest",
+     "en": "Did it roll away under the bed?",
+     "es": "¿Se fue rodando debajo de la cama?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Maybe a little bird flew in and took it!",
+     "es": "¡Sí! ¡Quizás un pajarito voló y se la llevó!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu hid the truth because he was worried.",
+     "es": "Zibu ocultó la verdad porque estaba preocupado."
+    },
+    {
+     "who": "lila",
+     "en": "Hmm... Zibu...",
+     "es": "Mmm... Zibu...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Hiding the truth made Zibu feel very sad inside.",
+     "es": "Ocultar la verdad hizo que Zibu se sintiera muy triste por dentro.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "searching-the-garden",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ellie, Lila, and Zibu went outside to search the garden.",
+     "es": "Eli, Lila y Zibu salieron a buscar al jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Where could my cookie be? Under this bush?",
+     "es": "¿Dónde estará mi galleta? ¿Debajo de este arbusto?",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Let's look behind the big flowers!",
+     "es": "¡Buscemos detrás de las flores grandes!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Lila looked under the leaves. Ellie looked behind the tree.",
+     "es": "Lila buscó debajo de las hojas. Eli buscó detrás del árbol.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Not here... Oh dear...",
+     "es": "Aquí no está... Ay, ay, ay...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Um... look... maybe it flew away?",
+     "es": "Mmm... miren... ¿quizás salió volando?",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Cookies can't fly, Zibu! Let me check over here!",
+     "es": "¡Las galletas no vuelan, Zibu! ¡Déjame ver por aquí!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu pretended to search, but he knew the truth.",
+     "es": "Zibu fingía buscar, pero él sabía la verdad."
+    },
+    {
+     "who": "zibu",
+     "en": "Look... under this rock? No... not here...",
+     "es": "Miren... ¿debajo de esta piedra? No... aquí no está...",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.25
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "My tummy is rumbling. I miss my cookie...",
+     "es": "Me ruge la pancita. Extraño mi galleta...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Seeing Ellie so sad made Zibu feel worse and worse.",
+     "es": "Ver a Eli tan triste hizo que Zibu se sintiera cada vez peor."
+    },
+    {
+     "who": "lila",
+     "en": "Zibu... why are you moving so slowly?",
+     "es": "Zibu... ¿por qué te mueves tan despacito?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh... my tummy feels funny...",
+     "es": "Ay... mi pancita se siente rara...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu was carrying a heavy feeling in his heart.",
+     "es": "Zibu llevaba un sentimiento muy pesado en su corazón.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-emotions",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lila took Zibu to the quiet hill.",
+     "es": "Lila llevó a Zibu a la colina tranquila."
+    },
+    {
+     "who": "lila",
+     "en": "Zibu, you look very quiet today. How do you feel?",
+     "es": "Zibu, te ves muy callado hoy. ¿Cómo te sientes?",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "I don't know, Lila... I have so many feelings inside.",
+     "es": "No lo sé, Lila... Tengo muchos sentimientos por dentro.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Let's think about them together!",
+     "es": "¡Pensemos en ellos juntos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "First, remember when Ellie showed us the cookie?",
+     "es": "Primero, ¿recuerdas cuando Eli nos mostró la galleta?"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! It was huge! I was so surprised!",
+     "es": "¡Sí! ¡Era enorme! ¡Estaba muy sorprendido!",
+     "mood": "surprised",
+     "action": "jump",
+     "show": {
+      "en": "SURPRISED",
+      "es": "SORPRENDIDO",
+      "color": "#FF9900"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "And then... how did you feel when you tasted it?",
+     "es": "Y después... ¿cómo te sentiste cuando la probaste?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Mmm! It was sweet! I felt so happy!",
+     "es": "¡Mmm! ¡Estaba dulce! ¡Me sentí tan feliz!",
+     "mood": "happy",
+     "action": "spin",
+     "show": {
+      "en": "HAPPY",
+      "es": "FELIZ",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "But then Zibu didn't tell Ellie the truth.",
+     "es": "Pero luego Zibu no le dijo la verdad a Eli."
+    },
+    {
+     "who": "zibu",
+     "en": "Now Ellie is sad... and I feel very sad too.",
+     "es": "Ahora Eli está triste... y yo también me siento muy triste.",
+     "mood": "sad",
+     "show": {
+      "en": "SAD",
+      "es": "TRISTE",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "It's okay to feel sad, Zibu. But hiding the truth makes it worse.",
+     "es": "Está bien sentirse triste, Zibu. Pero ocultar la verdad lo hace peor.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "I want Ellie to be happy again...",
+     "es": "Quiero que Eli vuelva a estar feliz...",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Telling the truth will make your heart feel light!",
+     "es": "¡Decir la verdad hará que tu corazón se sienta ligero!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu knew what he had to do.",
+     "es": "Zibu sabía lo que tenía que hacer.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "telling-the-truth",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.15
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ellie came walking up the hill to meet them.",
+     "es": "Eli se acercó caminando a la colina para encontrarlos.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Did you find my cookie, Zibu?",
+     "es": "¿Encontraste mi galleta, Zibu?",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu took a big, deep breath...",
+     "es": "Zibu respiró muy, muy profundo..."
+    },
+    {
+     "who": "zibu",
+     "en": "Ellie... I have to tell you something.",
+     "es": "Eli... tengo que decirte algo.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "I ate your cookie... because it looked so yummy!",
+     "es": "¡Yo me comí tu galleta... porque se veía muy rica!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Ellie was very surprised!",
+     "es": "¡Eli estaba muy sorprendida!"
+    },
+    {
+     "who": "guest",
+     "en": "You ate it? Oh!",
+     "es": "¿Te la comiste? ¡Oh!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "I'm so sorry, Ellie... I lied before.",
+     "es": "Lo siento mucho, Eli... antes mentí.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Zibu is telling the truth now!",
+     "es": "¡Zibu está diciendo la verdad ahora!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for telling me the truth, Zibu!",
+     "es": "¡Gracias por decirme la verdad, Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Ellie was not sad anymore. Truth makes everything better!",
+     "es": "Eli ya no estaba triste. ¡La verdad lo arregla todo!"
+    },
+    {
+     "who": "guest",
+     "en": "It takes courage to be honest!",
+     "es": "¡Se necesita valentía para ser honesto!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "My heart feels so much lighter now!",
+     "es": "¡Mi corazón se siente mucho más ligero ahora!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Honesty is the best!",
+     "es": "¡Súper! ¡La honestidad es lo mejor!",
+     "mood": "happy",
+     "action": "spin"
+    }
+   ]
+  },
+  {
+   "id": "sharing-another-cookie",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "cookie",
+     "x": 0.7,
+     "y": 0.5,
+     "at": 2,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The three friends walked back to the garden together.",
+     "es": "Los tres amigos volvieron juntos al jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Look what I have in my bag!",
+     "es": "¡Miren lo que tengo en mi bolsa!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Ellie pulled out another big, yummy cookie!",
+     "es": "¡Eli sacó otra galleta grande y rica!"
+    },
+    {
+     "who": "lila",
+     "en": "Wow! Another cookie!",
+     "es": "¡Guao! ¡Otra galleta!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "I brought one more so we can all share!",
+     "es": "¡Traje una más para que la compartamos entre todos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Really? To share together?",
+     "es": "¿De verdad? ¿Para compartir entre todos?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! Because you were honest with me, Zibu.",
+     "es": "¡Sí! Porque fuiste honesto conmigo, Zibu.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Ellie shared the cookie with her sweet friends.",
+     "es": "Eli compartió la galleta con sus dulces amigos."
+    },
+    {
+     "who": "zibu",
+     "en": "Yummy! Sharing makes cookies taste even better!",
+     "es": "¡Qué rica! ¡Compartir hace que las galletas sepan aún mejor!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Mmm... delicious!",
+     "es": "Mmm... ¡deliciosa!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I feel so happy now that I told the truth!",
+     "es": "¡Me siento muy feliz ahora que dije la verdad!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Being honest filled Zibu's heart with joy!",
+     "es": "¡Decir la verdad llenó de alegría el corazón de Zibu!"
+    },
+    {
+     "who": "guest",
+     "en": "Good friends are always honest with each other!",
+     "es": "¡Los buenos amigos siempre se dicen la verdad!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Hooray for truth and yummy cookies!",
+     "es": "¡Viva la verdad y las galletas ricas!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "sunset-lesson",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "cookie",
+     "x": 0.5,
+     "y": 0.65,
+     "at": 0,
+     "until": 9
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun was setting over the warm, beautiful garden.",
+     "es": "El sol se ponía sobre el cálido y hermoso jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "I feel so much better inside now, Ellie!",
+     "es": "¡Ahora me siento mucho mejor por dentro, Eli!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "I'm so glad, Zibu! Telling the truth makes our hearts happy.",
+     "es": "¡Me alegro mucho, Zibu! Decir la verdad alegra el corazón.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "And being honest brings good friends closer!",
+     "es": "¡Y ser honestos acerca a los buenos amigos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Telling the truth is always the best choice.",
+     "es": "Decir la verdad siempre es la mejor opción.",
+     "show": {
+      "en": "TRUTH",
+      "es": "VERDAD",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "I love telling the truth! And I love my friends!",
+     "es": "¡Me encanta decir la verdad! ¡Y amo a mis amigos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "We love you too, Zibu! Let's share this cookie!",
+     "es": "¡Nosotros también te queremos, Zibu! ¡Compartamos esta galleta!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yum, yum, yum! Cookie time!",
+     "es": "¡Ñam, ñam, ñam! ¡Hora de la galleta!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "Munch, munch, munch! So yummy!",
+     "es": "¡Munch, munch, munch! ¡Qué rica!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The three friends smiled and enjoyed their sweet moment together.",
+     "es": "Los tres amigos sonrieron y disfrutaron juntos su dulce momento.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      },
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "What a wonderful day in the garden!",
+     "es": "¡Qué día tan maravilloso en el jardín!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "See you next time, everyone!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Bye-bye, friends! Always tell the truth!",
+     "es": "¡Adiós, amigos! ¡Siempre digan la verdad!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Goodnight, Zibu. Goodnight, everyone!",
+     "es": "Buenas noches, Zibu. ¡Buenas noches a todos!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tell the truth and shine so bright!",
+     "es": "¡Di la verdad con el corazón!"
+    },
+    {
+     "who": "narrator",
+     "en": "Make your heart feel warm and light!",
+     "es": "¡Llena tu vida de gran amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Honesty brings joy and smiles,",
+     "es": "Decir la verdad te hace feliz,"
+    },
+    {
+     "who": "narrator",
+     "en": "Friends will love you all the while!",
+     "es": "para jugar de inicio a fin."
+    },
+    {
+     "who": "zibu",
+     "en": "I ate the cookie, yes I did!",
+     "es": "¡Yo me comí esa galletita!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "You told the truth, no longer hid!",
+     "es": "¡Dijiste todo sin mentirita!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "My tummy feels so light and good!",
+     "es": "¡Mi pancita se siente bien!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "We share our snacks like best friends should!",
+     "es": "¡Galletas juntas a comer también!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Tell the truth and shine so bright!",
+     "es": "¡Di la verdad con el corazón!"
+    },
+    {
+     "who": "narrator",
+     "en": "Make your heart feel warm and light!",
+     "es": "¡Llena tu vida de gran amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Honesty brings joy and smiles,",
+     "es": "Decir la verdad te hace feliz,"
+    },
+    {
+     "who": "narrator",
+     "en": "Friends will love you all the while!",
+     "es": "para jugar de inicio a fin."
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Tell the truth and shine so bright!",
+     "es": "¡Di la verdad con el corazón!"
+    },
+    {
+     "who": "narrator",
+     "en": "Make your heart feel warm and light!",
+     "es": "¡Llena tu vida de gran amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Honesty brings joy and smiles,",
+     "es": "Decir la verdad te hace feliz,"
+    },
+    {
+     "who": "narrator",
+     "en": "Friends will love you all the while!",
+     "es": "para jugar de inicio a fin."
+    },
+    {
+     "who": "zibu",
+     "en": "Being honest is the key!",
+     "es": "¡Decir la verdad es lo mejor!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "For you and Ellie, you and me!",
+     "es": "¡Nos llena siempre de buen humor!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "No more worries, no more fear!",
+     "es": "¡Sin más secretos ni temor!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Truth brings happy moments here!",
+     "es": "¡Brille siempre nuestro amor!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Tell the truth and shine so bright!",
+     "es": "¡Di la verdad con el corazón!"
+    },
+    {
+     "who": "narrator",
+     "en": "Make your heart feel warm and light!",
+     "es": "¡Llena tu vida de gran amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Honesty brings joy and smiles,",
+     "es": "Decir la verdad te hace feliz,"
+    },
+    {
+     "who": "narrator",
+     "en": "Friends will love you all the while!",
+     "es": "para jugar de inicio a fin."
+    },
+    {
+     "who": "guest",
+     "en": "Telling the truth makes me so happy!",
+     "es": "¡Decir la verdad me hace muy feliz!",
+     "mood": "happy",
+     "action": "bigjump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who brought a big chocolate cookie?",
+     "es": "¿Quién trajo una gran galleta de chocolate?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Ellie!",
+     "es": "¡Eli!",
+     "show": {
+      "en": "Ellie",
+      "es": "Eli"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Who ate the cookie when no one was looking?",
+     "es": "¿Quién se comió la galleta cuando nadie miraba?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu!",
+     "es": "¡Zibu!",
+     "show": {
+      "en": "Zibu",
+      "es": "Zibu"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How did Zibu feel when he hid the truth?",
+     "es": "¿Cómo se sintió Zibu al ocultar la verdad?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Sad!",
+     "es": "¡Triste!",
+     "show": {
+      "en": "Sad",
+      "es": "Triste"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did Zibu tell Ellie on the hill?",
+     "es": "¿Qué le dijo Zibu a Eli en la colina?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "The truth!",
+     "es": "¡La verdad!",
+     "show": {
+      "en": "The Truth",
+      "es": "La verdad"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many cookies did Ellie share at the end?",
+     "es": "¿Cuántas galletas compartió Eli al final?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "One cookie!",
+     "es": "¡Una galleta!",
+     "show": {
+      "en": "1 Cookie",
+      "es": "1 Galleta"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Telling the truth gives us so much energy!",
+     "es": "¡Decir la verdad nos da mucha energía!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Let's jump three times together!",
+     "es": "¡Vamos a saltar tres veces juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "One! Two! Three!",
+     "es": "¡Uno! ¡Dos! ¡Tres!",
+     "mood": "happy",
+     "action": "bigjump",
+     "show": {
+      "en": "1, 2, 3!",
+      "es": "¡1, 2, 3!"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Great jumping, friends!",
+     "es": "¡Sí! ¡Qué buen salto, amigos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember: Telling the truth is always the best choice and makes everyone feel better.",
+     "es": "Recuerden: Decir la verdad siempre es la mejor opción y hace que todos se sientan mejor."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Move your trunk and dance to the beat!",
+     "es": "¡Muevan la trompa y bailen al ritmo!",
+     "mood": "happy",
+     "action": "bigjump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep035-zibu-and-the-cookie-truth"
+}
