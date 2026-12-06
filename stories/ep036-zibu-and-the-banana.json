@@ -1,0 +1,1394 @@
+{
+ "slug": "zibu-and-the-banana",
+ "title": {
+  "en": "Zibu and the Yellow Banana",
+  "es": "Zibu y el plátano amarillo"
+ },
+ "lesson": {
+  "en": "Taking care of your things keeps them safe and good to share.",
+  "es": "Cuidar tus cosas las mantiene seguras y listas para compartir."
+ },
+ "guest": {
+  "species": "frog",
+  "name": {
+   "en": "Flippy",
+   "es": "Flippy"
+  }
+ },
+ "thumb": {
+  "en": [
+   "OH NO!",
+   "SAVE THE BANANA!"
+  ],
+  "es": [
+   "¡OH NO!",
+   "¡CUIDA EL PLÁTANO!"
+  ],
+  "scene": 2
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu Takes Care of His Banana! 🍌 Learn Counting 1-5 | Zibu and Friends",
+   "description": "Oh no! Zibu's delicious yellow banana is rolling down the hill! 🍌\nJoin Zibu, Lila, and Flippy the Frog on a fun rescue adventure! 🐸\nLearn how to count from 1 to 5 with bright yellow bananas! 🔢\nDiscover why taking care of our things is so important! ✨\nPerfect for toddlers and preschoolers aged 2 to 6! 🌟\n\n#ZibuAndFriends #ToddlerLearning #CountTo5 #TakingCare #PreschoolCartoons",
+   "tags": [
+    "zibu and friends",
+    "taking care of things",
+    "counting 1 to 5",
+    "learn numbers for toddlers",
+    "frog cartoon",
+    "banana video for kids",
+    "preschool learning",
+    "educational cartoons",
+    "toddler videos",
+    "social emotional learning",
+    "cartoon for 2 year olds",
+    "kindness for kids"
+   ]
+  },
+  "es": {
+   "title": "¡Zibu cuida su plátano! 🍌 Aprende a contar del 1 al 5 | Zibu y sus amigos",
+   "description": "¡Oh no! ¡El delicioso plátano amarillo de Zibu rueda colina abajo! 🍌\n¡Acompaña a Zibu, Lila y el ranita Flippy en esta divertida aventura! 🐸\n¡Aprende a contar del 1 al 5 con plátanos brillantes! 🔢\nDescubre por qué es tan importante cuidar nuestras cosas. ✨\n¡Ideal para niños y niñas de 2 a 6 años! 🌟\n\n#ZibuYSusAmigos #AprenderAContar #CuidarLasCosas #CaricaturasInfantiles #VideosParaNiños",
+   "tags": [
+    "zibu y sus amigos",
+    "cuidar tus cosas",
+    "contar del 1 al 5",
+    "numeros para niños",
+    "ranita dibujo animado",
+    "platano para niños",
+    "educacion preescolar",
+    "caricaturas educativas",
+    "videos para niños de 2 años",
+    "aprendizaje temprano",
+    "videos infantiles cortos",
+    "valores para niños"
+   ]
+  }
+ },
+ "object": "banana",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Oh no! The banana is rolling down!",
+     "es": "¡Oh no! ¡El plátano va rodando!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help Zibu catch it?",
+     "es": "¿Nos ayudan a atraparlo?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's run together!",
+     "es": "¡Vamos a correr!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.3,
+     "y": 0.65
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Yellow Banana!",
+     "es": "¡Zibu y el plátano amarillo!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "rolling-banana",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.3,
+     "y": 0.65,
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a beautiful, sunny day on the green hill.",
+     "es": "Era un día hermoso y soleado en la colina verde."
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! I have a big, yellow banana!",
+     "es": "¡Mira, Lila! ¡Tengo un plátano grande y amarillo!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Yum! It looks so sweet and yummy, Zibu!",
+     "es": "¡Ñam! ¡Se ve muy dulce y rico, Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Ribbit! Someone was hopping up the hill!",
+     "es": "¡Ribbit! ¡Alguien venía saltando por la colina!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Hello, Zibu! Hello, Lila!",
+     "es": "¡Ribbit! ¡Hola, Zibu! ¡Hola, Lila!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Hi, Flippy! Welcome to the hill!",
+     "es": "¡Hola, Flippy! ¡Bienvenido a la colina!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Whoa! Flippy! I want to jump with you!",
+     "es": "¡Uy! ¡Flippy! ¡Quiero saltar contigo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "But oh no! As Zibu jumped, the banana slipped out of his hands!",
+     "es": "¡Pero oh no! Al saltar Zibu, ¡el plátano se le resbaló de las manos!"
+    },
+    {
+     "who": "zibu",
+     "en": "Oopsie! My banana!",
+     "es": "¡Ups! ¡Mi plátano!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "The bright yellow banana fell to the grass... and started to roll!",
+     "es": "El brillante plátano amarillo cayó al pasto... ¡y comenzó a rodar!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh look! It's rolling down the hill!",
+     "es": "¡Oh, mira! ¡Está rodando colina abajo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Quick! After that banana!",
+     "es": "¡Ribbit! ¡Rápido! ¡Tras ese plátano!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Wait for me, banana! Don't roll away!",
+     "es": "¡Espérame, plátano! ¡No te vayas rodando!",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.95
+      },
+      {
+       "who": "lila",
+       "to": 1.1
+      },
+      {
+       "who": "guest",
+       "to": 1.2
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "And down the hill they all ran!",
+     "es": "¡Y allá fueron todos, corriendo colina abajo!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "chasing-in-forest",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.6,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The yellow banana rolled right into the green forest!",
+     "es": "¡El plátano amarillo rodó directo al bosque verde!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.25
+      },
+      {
+       "who": "lila",
+       "to": 0.45
+      },
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Stop, banana, stop!",
+     "es": "¡Detente, plátano, detente!",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "It's moving so fast! Watch out for the trees!",
+     "es": "¡Va muy rápido! ¡Cuidado con los árboles!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! I can hop fast! Let's get it!",
+     "es": "¡Ribbit! ¡Puedo saltar rápido! ¡Vamos por él!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu ran as fast as his little legs could go.",
+     "es": "Zibu corrió tan rápido como sus patitas se lo permitieron.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Almost... almost got it!",
+     "es": "¡Casi... casi lo tengo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu reached out his hands...",
+     "es": "Zibu extendió sus manos..."
+    },
+    {
+     "who": "zibu",
+     "en": "Gotcha! Oh... wait!",
+     "es": "¡Te atrapé! Oh... ¡espera!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Swoosh! The banana slipped right past Zibu's hands!",
+     "es": "¡Fiuuu! ¡El plátano se resbaló de las manos de Zibu!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh no! It kept rolling!",
+     "es": "¡Oh, no! ¡Siguió rodando!",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Look! It landed on that soft patch of grass!",
+     "es": "¡Miren! ¡Cayó en ese parche de pasto suave!",
+     "mood": "surprised",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Phew! Is my banana okay?",
+     "es": "¡Uff! ¿Está bien mi plátano?",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "The banana stopped quietly on the soft grass.",
+     "es": "El plátano se detuvo suavemente en el pasto."
+    },
+    {
+     "who": "lila",
+     "en": "Let's go check on it very carefully!",
+     "es": "¡Vamos a verlo con mucho cuidado!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.65
+      },
+      {
+       "who": "guest",
+       "to": 0.8
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and his friends walked over softly to see the banana.",
+     "es": "Zibu y sus amigos se acercaron despacito para ver el plátano.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "river-rescue",
+   "bg": "river",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.78,
+     "y": 0.75,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The yellow banana stopped right on the soft grass near the water.",
+     "es": "El plátano amarillo se detuvo en el pasto suave cerca del agua."
+    },
+    {
+     "who": "zibu",
+     "en": "Phew! It is safe!",
+     "es": "¡Uff! ¡Está a salvo!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Be very gentle, Flippy!",
+     "es": "¡Ten mucho cuidado, Flippy!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! I can reach it!",
+     "es": "¡Croac! ¡Yo puedo alcanzarlo!",
+     "mood": "happy",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.72
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Flippy the frog gently picked up the banana.",
+     "es": "Flippy la rana levantó el plátano con mucho cuidado."
+    },
+    {
+     "who": "guest",
+     "en": "Here you go, Zibu! Hold it carefully.",
+     "es": "¡Aquí tienes, Zibu! Sostenlo con cuidado.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Thank you, Flippy!",
+     "es": "¡Gracias, Flippy!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "We must be gentle so it does not get bruised!",
+     "es": "¡Debemos ser cuidadosos para que no se maltrate!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Bananas need tender care to stay yummy.",
+     "es": "¡Sí! Los plátanos necesitan cuidado para seguir ricos.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! It is still nice and smooth!",
+     "es": "¡Mira! ¡Aún está muy bonito y suave!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu held the banana safely with both hands.",
+     "es": "Zibu sostuvo el plátano con mucho cuidado usando ambas manos."
+    },
+    {
+     "who": "lila",
+     "en": "Let's walk back to the garden together!",
+     "es": "¡Vamos a caminar juntos de vuelta al jardín!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Careful steps, everyone!",
+     "es": "¡Sí! ¡Pasitos con cuidado, todos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "And off they went, taking good care of their sweet treat.",
+     "es": "Y así se fueron, cuidando muy bien su dulce regalo.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "counting-bananas",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.5,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back in the sunny garden, Lila had a wonderful surprise!",
+     "es": "De vuelta en el jardín soleado, ¡Lila tenía una maravillosa sorpresa!"
+    },
+    {
+     "who": "lila",
+     "en": "Look, Zibu! I have more bananas here!",
+     "es": "¡Mira, Zibu! ¡Tengo más plátanos aquí!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Wow! Look at all the yellow bananas!",
+     "es": "¡Vaya! ¡Mira todos los plátanos amarillos!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Let's count them together! Ribbit!",
+     "es": "¡Vamos a contarlos juntos! ¡Croac!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "One!",
+     "es": "¡Uno!",
+     "mood": "happy",
+     "show": {
+      "en": "1",
+      "es": "1",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Two!",
+     "es": "¡Dos!",
+     "mood": "happy",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Three!",
+     "es": "¡Tres!",
+     "mood": "happy",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Four!",
+     "es": "¡Cuatro!",
+     "mood": "happy",
+     "show": {
+      "en": "4",
+      "es": "4",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "And five! Five big yellow bananas!",
+     "es": "¡Y cinco! ¡Cinco plátanos amarillos grandes!",
+     "mood": "happy",
+     "action": "bigjump",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Wow! Five sweet, yellow bananas, all safe and sound!",
+     "es": "¡Vaya! ¡Cinco plátanos amarillos y dulces, todos sanos y salvos!"
+    },
+    {
+     "who": "guest",
+     "en": "You took such good care of yours, Zibu!",
+     "es": "¡Cuidaste muy bien del tuyo, Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Taking care of my banana was fun!",
+     "es": "¡Cuidar mi plátano fue divertido!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Now they are all ready to enjoy.",
+     "es": "¡Sí! Ahora todos están listos para disfrutar.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Taking good care of things keeps them good for later!",
+     "es": "¡Cuidar bien las cosas las mantiene listas para después!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "safe-place",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.32,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back in the garden, Zibu looked closely at his banana.",
+     "es": "De vuelta en el jardín, Zibu miró de cerca su plátano."
+    },
+    {
+     "who": "zibu",
+     "en": "It looks so bright and delicious!",
+     "es": "¡Se ve tan brillante y delicioso!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "You saved it from rolling away, Zibu!",
+     "es": "¡Lo salvaste de rodar lejos, Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Taking care of our food keeps it fresh and soft.",
+     "es": "Cuidar nuestra comida la mantiene fresca y suave."
+    },
+    {
+     "who": "zibu",
+     "en": "Where can I put it so it stays safe?",
+     "es": "¿Dónde puedo ponerlo para que esté seguro?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Look! Here is a soft, shady leaf in the garden.",
+     "es": "¡Mira! Aquí hay una hoja suave con sombra en el jardín.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Ooh! That looks like a cozy bed for my banana!",
+     "es": "¡Oh! ¡Parece una camita afelpada para mi plátano!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu walked over carefully, step by step.",
+     "es": "Zibu se acercó con cuidado, pasito a pasito.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.58
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Gently... softly... right here!",
+     "es": "Despacito... suavemente... ¡aquí mismo!",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! It is safe from the hot sun now!",
+     "es": "¡Sí! ¡Ahora está a salvo del sol fuerte!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "No bump, no bruise! Perfect!",
+     "es": "¡Sin golpecitos ni apretones! ¡Perfecto!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Caring for our things is very easy when we try!",
+     "es": "¡Cuidar nuestras cosas es muy fácil cuando lo intentamos!"
+    },
+    {
+     "who": "zibu",
+     "en": "Now my banana will be super yummy later!",
+     "es": "¡Ahora mi plátano estará súper rico para después!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Good job, Zibu!",
+     "es": "¡Buen trabajo, Zibu!",
+     "mood": "happy",
+     "action": "wave"
+    }
+   ]
+  },
+  {
+   "id": "sharing-snack",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.3,
+     "y": 0.7,
+     "at": 3
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soon, the warm golden sun began to set over the garden.",
+     "es": "Pronto, el cálido sol dorado comenzó a ocultarse sobre el jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Is it snack time yet?",
+     "es": "¡Croac! ¿Ya es hora del bocadillo?",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes, Flippy! It is time to share!",
+     "es": "¡Sí, Flippy! ¡Es hora de compartir!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu ran to his cozy spot and brought out the safe, yellow bananas!",
+     "es": "¡Zibu corrió a su lugar seguro y trajo los plátanos bien cuidaditos!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Look how fresh and perfect they are!",
+     "es": "¡Mira qué frescos y perfectos están!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "One for Lila... one for Flippy... and one for me!",
+     "es": "¡Uno para Lila... uno para Flippy... y uno para mí!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yummy! Thank you, Zibu!",
+     "es": "¡Qué rico! ¡Gracias, Zibu!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "You took such good care of them!",
+     "es": "¡Los cuidaste muy bien!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Because Zibu was careful, everyone got to enjoy a sweet treat together.",
+     "es": "Como Zibu fue cuidadoso, todos pudieron disfrutar juntos un dulce bocado."
+    },
+    {
+     "who": "zibu",
+     "en": "Sharing is so much fun!",
+     "es": "¡Compartir es muy divertido!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Mmm! This banana is so sweet!",
+     "es": "¡Mmm! ¡Este plátano está tan dulce!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Best snack ever!",
+     "es": "¡Croac! ¡El mejor bocadillo de todos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay for happy snacks with friends!",
+     "es": "¡Que vivan los bocadillos felices con amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "What a wonderful, sunny day in the garden!",
+     "es": "¡Qué día tan maravilloso en el jardín!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "cozy-lesson",
+   "bg": "garden",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.38,
+     "y": 0.7,
+     "at": 0,
+     "until": 11
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The night arrived, gentle and quiet in the garden.",
+     "es": "Llegó la noche, suave y tranquila en el jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at the stars, Lila! So bright...",
+     "es": "¡Mira las estrellas, Lila! Tan brillantes...",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! And look at your banana, safe and cozy.",
+     "es": "¡Sí! Y mira tu plátano, seguro y cómodo.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I took good care of it all day!",
+     "es": "¡Lo cuidé muy bien todo el día!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "That's right, Zibu! When we care for our things, they stay safe.",
+     "es": "¡Así es, Zibu! Cuando cuidamos nuestras cosas, se mantienen seguras."
+    },
+    {
+     "who": "lila",
+     "en": "And then we can share them with our friends!",
+     "es": "¡Y luego podemos compartirlas con nuestros amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Sharing makes everyone so happy!",
+     "es": "¡Compartir nos hace muy felices a todos!",
+     "mood": "happy",
+     "show": {
+      "en": "CARE",
+      "es": "CUIDAR",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Taking care of your things keeps them safe and good to share.",
+     "es": "Cuidar tus cosas las mantiene seguras y listas para compartir."
+    },
+    {
+     "who": "lila",
+     "en": "Yawn... I am getting sleepy now.",
+     "es": "Oaah... Ya me está dando sueño.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Goodnight, stars! Goodnight, my nice banana!",
+     "es": "¡Buenas noches, estrellas! ¡Buenas noches, mi lindo plátano!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Goodnight, Zibu!",
+     "es": "¡Buenas noches, Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Goodnight, Lila!",
+     "es": "¡Buenas noches, Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "And goodnight to you, little friends! See you next time!",
+     "es": "¡Y buenas noches a ustedes, amiguitos! ¡Hasta la próxima!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.2,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "We take good care of what we hold,",
+     "es": "Cuidamos todo con amor,"
+    },
+    {
+     "who": "narrator",
+     "en": "More precious than a pot of gold!",
+     "es": "¡Le damos nuestro gran calor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Gentle hands and careful feet,",
+     "es": "Trata las cosas con bondad,"
+    },
+    {
+     "who": "narrator",
+     "en": "Keeping everything so sweet!",
+     "es": "¡Y durarán la eternidad!"
+    },
+    {
+     "who": "zibu",
+     "en": "My yellow banana did not fall,",
+     "es": "Mi plátano no se cayó,",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "You kept it safe for one and all!",
+     "es": "¡Tu lindo trato lo salvó!",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "We walk so soft, we move so slow,",
+     "es": "Caminas lento al andar,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Taking care makes friendship grow!",
+     "es": "¡Y tus cositas vas a cuidar!",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "We take good care of what we hold,",
+     "es": "Cuidamos todo con amor,"
+    },
+    {
+     "who": "narrator",
+     "en": "More precious than a pot of gold!",
+     "es": "¡Le damos nuestro gran calor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Gentle hands and careful feet,",
+     "es": "Trata las cosas con bondad,"
+    },
+    {
+     "who": "narrator",
+     "en": "Keeping everything so sweet!",
+     "es": "¡Y durarán la eternidad!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "We take good care of what we hold,",
+     "es": "Cuidamos todo con amor,"
+    },
+    {
+     "who": "narrator",
+     "en": "More precious than a pot of gold!",
+     "es": "¡Le damos nuestro gran calor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Gentle hands and careful feet,",
+     "es": "Trata las cosas con bondad,"
+    },
+    {
+     "who": "narrator",
+     "en": "Keeping everything so sweet!",
+     "es": "¡Y durarán la eternidad!"
+    },
+    {
+     "who": "zibu",
+     "en": "My yellow banana did not fall,",
+     "es": "Mi plátano no se cayó,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "You kept it safe for one and all!",
+     "es": "¡Tu lindo trato lo salvó!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We walk so soft, we move so slow,",
+     "es": "Caminas lento al andar,",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "Taking care makes friendship grow!",
+     "es": "¡Y tus cositas vas a cuidar!",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "We take good care of what we hold,",
+     "es": "Cuidamos todo con amor,"
+    },
+    {
+     "who": "narrator",
+     "en": "More precious than a pot of gold!",
+     "es": "¡Le damos nuestro gran calor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Gentle hands and careful feet,",
+     "es": "Trata las cosas con bondad,"
+    },
+    {
+     "who": "narrator",
+     "en": "Keeping everything so sweet!",
+     "es": "¡Y durarán la eternidad!"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Caring for things makes me hop with joy!",
+     "es": "¡Croac! ¡Cuidar las cosas me hace saltar de alegría!",
+     "action": "bigjump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "What yellow fruit did Zibu have?",
+     "es": "¿Qué fruta amarilla tenía Zibu?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "A yellow banana!",
+     "es": "¡Un plátano amarillo!",
+     "show": {
+      "en": "Banana",
+      "es": "Plátano",
+      "color": "#FFEE00"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did the banana roll down?",
+     "es": "¿Hacia dónde rodó el plátano?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Down the green hill!",
+     "es": "¡Por la colina verde!",
+     "show": {
+      "en": "Hill",
+      "es": "Colina",
+      "color": "#76D7C4"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Who helped get the banana back?",
+     "es": "¿Quién ayudó a recuperar el plátano?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Flippy the frog!",
+     "es": "¡Flippy la rana!",
+     "show": {
+      "en": "Flippy",
+      "es": "Flippy",
+      "color": "#52BE80"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Can you hop like Flippy the frog?",
+     "es": "¿Pueden saltar como Flippy la rana?",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Hop! Hop! Hop with us!",
+     "es": "¡Salten! ¡Salten! ¡Salten con nosotros!",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "One, two, three big hops!",
+     "es": "¡Uno, dos, tres grandes saltos!",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! You are so good at hopping!",
+     "es": "¡Sí! ¡Ustedes son muy buenos saltando!",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "How many bananas did Lila bring out?",
+     "es": "¿Cuántos plátanos trajo Lila?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Five yellow bananas!",
+     "es": "¡Cinco plátanos amarillos!",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#F4D03F"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did Zibu do to keep his banana safe?",
+     "es": "¿Qué hizo Zibu para mantener seguro su plátano?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "He put it under a cozy leaf!",
+     "es": "¡Lo puso debajo de una hoja cómoda!",
+     "show": {
+      "en": "Safe",
+      "es": "Seguro",
+      "color": "#27AE60"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Taking care of your things keeps them safe and good to share.",
+     "es": "Cuidar tus cosas las mantiene seguras y listas para compartir."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "pause": 14,
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Move your feet and hop around! Ribbit!",
+     "es": "¡Muevan los pies y salten! ¡Croac!",
+     "pause": 10,
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "pause": 3,
+     "action": "wave"
+    }
+   ]
+  }
+ ],
+ "id": "ep036-zibu-and-the-banana"
+}
