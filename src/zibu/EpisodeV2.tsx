@@ -5,6 +5,7 @@ import {
 } from "remotion";
 import { Img } from "remotion";
 import { BalloonShape, IconStar, Prop } from "./Props";
+import { SubscribeButton } from "./Subscribe";
 import { CharState, Line, Mood, PropItem, Scene, Timeline } from "./types";
 
 const { fontFamily } = loadFont("normal", { weights: ["800"], subsets: ["latin"] });
@@ -215,6 +216,7 @@ const SceneView: React.FC<{ scene: Scene; tl: Timeline }> = ({ scene, tl }) => {
       </AbsoluteFill>
 
       {scene.type === "title" && <BigText text={tl.title} since={local - 5} color="#ff5d8f" size={120} top={300} />}
+      {scene.type === "subscribe" && <SubscribeButton lang={tl.lang} local={local} />}
       {scene.type === "bye" && (
         <BigText text={({ es: "¡Hasta pronto!", pt: "Até logo!" } as Record<string, string>)[tl.lang] ?? "See you soon!"} since={local - 5} color="#3cc45a" size={150} top={120} />
       )}

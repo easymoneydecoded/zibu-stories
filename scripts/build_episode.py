@@ -204,6 +204,20 @@ def tts_eleven(key: str, voice_id: str, texto: str) -> np.ndarray:
     raise ElevenAgotado("ElevenLabs no responde")
 
 
+# Antes de la despedida, Zibu pide a los padres que se suscriban y una mano pulsa el boton (Subscribe.tsx).
+# Motivo (2026-12-06): ~1 suscriptor por cada 10 h vistas; muchos ninos lo ven en la tele y nadie pulsa nada.
+SUSCRIBIR = os.getenv("ZIBU_SUSCRIBIR", "1") != "0"
+
+
+def suscribir(ultima: dict) -> dict:
+    return {"id": "subscribe", "type": "subscribe", "bg": ultima["bg"], "time": ultima["time"], "cast": ultima["cast"],
+            "props": [], "lines": [{
+                "who": "zibu", "mood": "happy", "action": "jump",
+                "en": "Do you love Zibu's stories? Ask a grown-up to subscribe! There's a new story every day!",
+                "es": "¿Te gustan los cuentos de Zibu? ¡Pídele a papá o a mamá que se suscriban! ¡Hay un cuento nuevo cada día!",
+                "pt": "Você gosta das histórias do Zibu? Peça para o papai ou a mamãe se inscrever! Tem história nova todo dia!"}]}
+
+
 def main(story_path: str, lang: str, motor: str = "kokoro") -> None:
     story = json.loads(Path(story_path).read_text(encoding="utf-8"))
     out = BASE / "public" / "ep" / story["id"] / lang
@@ -226,7 +240,11 @@ def main(story_path: str, lang: str, motor: str = "kokoro") -> None:
     t = 0.0
     scenes, sfx, musica_tramos = [], [], []
     amigos = cancion("friends", lang)
-    for si, sc in enumerate(story["scenes"]):
+    escenas = list(story["scenes"])
+    if SUSCRIBIR:   # justo antes de la fiesta final (que ya acaba con "Bye-bye!"); si no hay fiesta, al final
+        i = next((j for j, x in enumerate(escenas) if x.get("type") == "dance"), len(escenas))
+        escenas.insert(i, suscribir(escenas[min(i, len(escenas) - 1)]))
+    for si, sc in enumerate(escenas):
         start = t
         if sc.get("type") == "song" and amigos:
             # La letra que escribe Gemini solo se podria leer, no cantar: en su lugar Zibu presenta la cancion fija
