@@ -129,16 +129,28 @@ def rethumb() -> None:
 
 
 def plan(langs: list[str], n: int) -> list[dict]:
-    """Los n episodios mas antiguos de cada idioma que aun no estan en ningun recopilatorio de ese idioma."""
-    eps = [e["id"] for e in json.loads((BASE / "stories" / "ledger.json").read_text(encoding="utf-8"))]
+    """Los n episodios mas antiguos de cada idioma que aun no estan en ningun recopilatorio de ese idioma.
+    Con dos recopilatorios por semana (12 episodios) y 7 episodios nuevos, los libres se acaban: entonces se completa
+    con los que salieron en un recopilatorio hace mas tiempo (nunca los del ultimo recopilatorio de ese idioma)."""
+    eps = [e for e in (x["id"] for x in json.loads((BASE / "stories" / "ledger.json").read_text(encoding="utf-8")))
+           if e not in EXCLUDE and (BASE / "stories" / f"{e}.json").exists()]
     out = []
     for lang in langs:
-        usados = {ep for c in ledger() if c["lang"] == lang for ep in c["episodes"]}
-        libres = [e for e in eps if e not in usados and e not in EXCLUDE and (BASE / "stories" / f"{e}.json").exists()]
-        if len(libres) >= n:
-            out += [{"lang": lang, "ep": e} for e in libres[:n]]
+        comps = sorted((c for c in ledger() if c["lang"] == lang), key=lambda c: c["date"])
+        ultimo = {}   # episodio -> fecha del ultimo recopilatorio en que salio
+        for c in comps:
+            for ep in c["episodes"]:
+                ultimo[ep] = c["date"]
+        libres = [e for e in eps if e not in ultimo]
+        recientes = set(comps[-1]["episodes"]) if comps else set()
+        repetibles = sorted((e for e in eps if e in ultimo and e not in recientes), key=lambda e: ultimo[e])
+        elegidos = (libres + repetibles)[:n]
+        if len(elegidos) >= n:
+            if len(libres) < n:
+                print(f"{lang}: solo {len(libres)} episodios nuevos, repito {n - len(libres)}", file=sys.stderr)
+            out += [{"lang": lang, "ep": e} for e in elegidos]
         else:
-            print(f"{lang}: solo {len(libres)} episodios libres (hacen falta {n}), no hay recopilatorio", file=sys.stderr)
+            print(f"{lang}: solo {len(elegidos)} episodios (hacen falta {n}), no hay recopilatorio", file=sys.stderr)
     return out
 
 

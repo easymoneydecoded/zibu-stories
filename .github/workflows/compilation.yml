@@ -1,11 +1,12 @@
 name: Zibu - recopilatorio semanal
 
-# Cada sabado: junta 6 episodios que aun no han salido en un recopilatorio (~1 hora) y lo sube a cada canal.
+# Miercoles y sabado (desde 2026-12-06: los de 1 hora sacan 3-4 min de media vista, frente a ~1:20 de un episodio,
+# y las horas de visualizacion son lo que mas falta para monetizar): junta 6 episodios que aun no han salido en un recopilatorio (~1 hora) y lo sube a cada canal.
 # Casi la mitad de las vistas en espanol y portugues son en TV, donde se deja puesto un video largo.
 # Los episodios se vuelven a renderizar (Kokoro, gratis) en paralelo; repo publico = minutos de Actions ilimitados.
 on:
   schedule:
-    - cron: '17 7 * * 6'
+    - cron: '17 7 * * 3,6'
   workflow_dispatch:
     inputs:
       langs:
