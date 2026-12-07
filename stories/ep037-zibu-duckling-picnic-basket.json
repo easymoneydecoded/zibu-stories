@@ -1,0 +1,1370 @@
+{
+ "slug": "zibu-duckling-picnic-basket",
+ "title": {
+  "en": "Zibu and the Clean Nature Basket",
+  "es": "Zibu y la canasta en la naturaleza"
+ },
+ "lesson": {
+  "en": "We must take care of nature and keep it clean.",
+  "es": "Debemos cuidar la naturaleza y mantenerla limpia."
+ },
+ "guest": {
+  "species": "duckling",
+  "name": {
+   "en": "Quacky",
+   "es": "Cuaquín"
+  }
+ },
+ "thumb": {
+  "en": [
+   "OH NO!",
+   "CATCH THE BASKET!"
+  ],
+  "es": [
+   "¡OH NO!",
+   "¡LA CANASTA CAE!"
+  ],
+  "scene": 2
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu & Friends - Taking Care of Nature with Opposites! 🌿🧺",
+   "description": "Oh no! Quacky the duckling lost his picnic basket on the hill! Join Zibu and Lila as they learn about UP, DOWN, IN, and OUT while keeping nature clean and beautiful. Perfect for children aged 2 to 6!\n\n#ZibuAndFriends #LearnOpposites #TakeCareOfNature #PreschoolLearning #ToddlerVideos",
+   "tags": [
+    "zibu and friends",
+    "taking care of nature",
+    "opposites for kids",
+    "up and down",
+    "in and out",
+    "duckling cartoon",
+    "toddler learning",
+    "preschool videos",
+    "nature for kids",
+    "cartoons for toddlers",
+    "clean nature",
+    "zibu english spanish"
+   ]
+  },
+  "es": {
+   "title": "Zibu y sus Amigos - ¡Cuidamos la Naturaleza y los Opuestos! 🌿🧺",
+   "description": "¡Oh no! ¡A Cuaquín el patito se le desliza la canasta en la colina! Acompaña a Zibu y Lila a aprender ARRIBA, ABAJO, DENTRO y FUERA mientras cuidan la naturaleza. ¡Ideal para niños de 2 a 6 años!\n\n#ZibuYSusAmigos #AprendeOpuestos #CuidarLaNaturaleza #EducacionPreescolar #VideosParaNinos",
+   "tags": [
+    "zibu y sus amigos",
+    "cuidar la naturaleza",
+    "opuestos para niños",
+    "arriba y abajo",
+    "dentro y fuera",
+    "patito caricatura",
+    "videos infantiles",
+    "educacion preescolar",
+    "naturaleza para niños",
+    "caricaturas para niños",
+    "limpiar la naturaleza"
+   ]
+  }
+ },
+ "object": "basket",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Oh no! The picnic basket is sliding!",
+     "es": "¡Oh no! ¡La canasta se desliza!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us stop it?",
+     "es": "Amigo, ¿nos ayudas a frenarla?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go save the basket!",
+     "es": "¡Vamos a rescatar la canasta!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "basket",
+     "x": 0.75,
+     "y": 0.7
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Clean Nature Basket!",
+     "es": "¡Zibu y la canasta en la naturaleza!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "basket-slides",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.35
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "basket",
+     "x": 0.75,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a sunny day on the grassy hill.",
+     "es": "Era un día soleado en la colina."
+    },
+    {
+     "who": "guest",
+     "en": "Quack, quack! I have a lovely picnic basket!",
+     "es": "¡Cua, cua! ¡Tengo una linda canasta de picnic!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, little duckling! I am Zibu!",
+     "es": "¡Hola, patito! ¡Yo soy Zibu!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "And I am Lila! What is your name?",
+     "es": "¡Y yo soy Lila! ¿Cómo te llamas?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I am Quacky! Look at my basket...",
+     "es": "¡Soy Cuaquín! Miren mi canasta...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "But oh no! The basket started to slide down the hill!",
+     "es": "¡Pero oh, no! ¡La canasta comenzó a deslizarse colina abajo!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.8
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Oh no! My basket is sliding!",
+     "es": "¡Oh, no! ¡Mi canasta se resbala!",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! It is going down, down, down!",
+     "es": "¡Mira! ¡Va hacia abajo, abajo, abajo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Don't worry, Quacky! We will help you!",
+     "es": "¡No te preocupes, Cuaquín! ¡Te ayudaremos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila ran down the hill after the basket.",
+     "es": "Zibu y Lila corrieron colina abajo tras la canasta.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.5
+      },
+      {
+       "who": "lila",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Wait for me! Quack, quack!",
+     "es": "¡Espérenme! ¡Cua, cua!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Quick, quick! Where is it going?",
+     "es": "¡Rápido, rápido! ¿A dónde va?",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "The picnic basket slid all the way into the forest!",
+     "es": "¡La canasta de picnic se deslizó hasta el bosque!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "basket-in-forest",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.35
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "basket",
+     "x": 0.7,
+     "y": 0.75,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the forest, the basket stopped right against a big tree.",
+     "es": "En el bosque, la canasta se detuvo junto a un gran árbol."
+    },
+    {
+     "who": "guest",
+     "en": "There it is! I found my basket!",
+     "es": "¡Ahí está! ¡Encontré mi canasta!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! It stopped!",
+     "es": "¡Siii! ¡Se detuvo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Quacky ran to get it... but dry twigs fell on top of it!",
+     "es": "Cuaquín corrió a tomarla... ¡pero cayeron ramitas secas encima!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Oh dear... now it is stuck!",
+     "es": "¡Ay, no!... ¡ahora está atrapada!",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Let me see... dry twigs are covering it!",
+     "es": "¡A ver... hay ramitas secas cubriéndola!",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "I will pull it UP! Heave... ho!",
+     "es": "¡La voy a jalar hacia ARRIBA! ¡A la una... a las dos!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Quacky pulled UP with all his duckling strength!",
+     "es": "¡Cuaquín jaló hacia ARRIBA con todas sus fuerzas de patito!"
+    },
+    {
+     "who": "guest",
+     "en": "It is too heavy! It won't move UP!",
+     "es": "¡Está muy pesada! ¡No sube hacia ARRIBA!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "The twigs are holding it down.",
+     "es": "Las ramitas la están sujetando abajo.",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Don't worry, Quacky. We are a team!",
+     "es": "No te preocupes, Cuaquín. ¡Somos un equipo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Can you help me pull it UP?",
+     "es": "¿Me ayudan a jalarla hacia ARRIBA?",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Together, Zibu, Lila, and Quacky got ready to help.",
+     "es": "Juntos, Zibu, Lila y Cuaquín se prepararon para ayudar.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-opposites",
+   "bg": "river",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "basket",
+     "x": 0.55,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Down by the river, everyone helped with the basket!",
+     "es": "¡Junto al río, todos ayudaron con la canasta!"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's lift it UP! One, two, three!",
+     "es": "¡Vamos a levantarla hacia ARRIBA! ¡Uno, dos, tres!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "UP",
+      "es": "ARRIBA",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Up, up, up!",
+     "es": "¡Arriba, arriba, arriba!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Now let's set it DOWN gently.",
+     "es": "Ahora vamos a ponerla ABAJO con cuidado.",
+     "mood": "happy",
+     "show": {
+      "en": "DOWN",
+      "es": "ABAJO",
+      "color": "#FF9800"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "UP and DOWN! Great job!",
+     "es": "¡ARRIBA y ABAJO! ¡Buen trabajo!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh! Look inside! Dry twigs!",
+     "es": "¡Oh! ¡Miren adentro! ¡Ramitas secas!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's take the twigs OUT!",
+     "es": "¡Vamos a sacar las ramitas AFUERA!",
+     "mood": "happy",
+     "show": {
+      "en": "OUT",
+      "es": "AFUERA",
+      "color": "#E91E63"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Out go the twigs!",
+     "es": "¡Fuera las ramitas!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Now let's put soft leaves IN!",
+     "es": "¡Ahora pongamos hojas suaves ADENTRO!",
+     "mood": "happy",
+     "show": {
+      "en": "IN",
+      "es": "ADENTRO",
+      "color": "#2196F3"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "In go the clean leaves!",
+     "es": "¡Adentro van las hojas limpias!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "UP, DOWN, OUT, and IN! You did it!",
+     "es": "¡ARRIBA, ABAJO, AFUERA y ADENTRO! ¡Lo lograron!"
+    },
+    {
+     "who": "guest",
+     "en": "The basket is so clean now!",
+     "es": "¡La canasta está muy limpia ahora!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Now let's bring it to the garden!",
+     "es": "¡Ahora llevémosla al jardín!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Together, they carried the basket to the garden.",
+     "es": "Juntos, llevaron la canasta hacia el jardín.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "first-try-nature",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "basket",
+     "x": 0.7,
+     "y": 0.75,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They arrived at the garden full of pretty flowers.",
+     "es": "Llegaron al jardín lleno de flores bonitas."
+    },
+    {
+     "who": "guest",
+     "en": "I can drag the basket by myself!",
+     "es": "¡Yo puedo jalar la canasta yo solo!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Quacky dragged the heavy basket across the grass...",
+     "es": "Cuaquín jaló la pesada canasta por el pasto...",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Oh! Be careful, Quacky!",
+     "es": "¡Oh! ¡Ten cuidado, Cuaquín!",
+     "mood": "scared"
+    },
+    {
+     "who": "narrator",
+     "en": "Oops! The basket scraped against the colorful flowers!",
+     "es": "¡Ups! ¡La canasta raspó las flores de colores!"
+    },
+    {
+     "who": "guest",
+     "en": "Oh no! The pretty flowers!",
+     "es": "¡Oh, no! ¡Las flores bonitas!",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Wait, little friend. Look at the quiet flowers.",
+     "es": "Espera, amiguito. Mira las flores tranquilas.",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Dragging things can hurt the plants.",
+     "es": "Jalar las cosas puede dañar a las plantas.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "We must always take care of nature!",
+     "es": "¡Siempre debemos cuidar la naturaleza!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "I'm sorry, flowers... I want to keep nature clean and safe!",
+     "es": "Perdón, flores... ¡quiero mantener la naturaleza limpia y segura!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "It's okay, Quacky! We can learn together!",
+     "es": "¡Está bien, Cuaquín! ¡Podemos aprender juntos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Let's find a better way to move the basket!",
+     "es": "¡Sí! ¡Encontremos una mejor forma de mover la canasta!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "How can our friends move the basket without touching the flowers?",
+     "es": "¿Cómo podrán nuestros amigos mover la canasta sin tocar las flores?",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "second-try-careful",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "basket",
+     "x": 0.5,
+     "y": 0.5,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Together, Zibu, Lila, and Quacky lift the picnic basket!",
+     "es": "¡Juntos, Zibu, Lila y Cuaquín levantan la canasta de pícnic!"
+    },
+    {
+     "who": "zibu",
+     "en": "Up, up, UP high!",
+     "es": "¡Bien ARRIBA!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "UP",
+      "es": "ARRIBA"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Be careful! We must not crush the sweet flowers!",
+     "es": "¡Con cuidado! ¡No debemos pisar las lindas flores!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! Look! We are floating over the flowers!",
+     "es": "¡Cua! ¡Miren! ¡Estamos pasando por encima de las flores!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "They walk gently so the flowers stay safe.",
+     "es": "Caminan despacito para que las flores estén a salvo.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      },
+      {
+       "who": "lila",
+       "to": 0.55
+      },
+      {
+       "who": "guest",
+       "to": 0.8
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Not a single flower was touched!",
+     "es": "¡Súper! ¡Ni una sola flor se tocó!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, Lila looks down at the grass.",
+     "es": "Luego, Lila mira abajo, al pasto."
+    },
+    {
+     "who": "lila",
+     "en": "Oh, look! There are dry twigs on the clean grass.",
+     "es": "¡Oh, miren! Hay ramitas secas en el pasto limpio.",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Let's pick them UP and clean the ground!",
+     "es": "¡Vamos a juntarlas ARRIBA y limpiar el suelo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Taking dry twigs OUT makes nature clean!",
+     "es": "¡Sí! ¡Sacar las ramitas secas mantiene limpia la naturaleza!",
+     "mood": "happy",
+     "show": {
+      "en": "OUT",
+      "es": "AFUERA"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "They work as a team to clean the spot.",
+     "es": "Trabajan en equipo para limpiar el lugar."
+    },
+    {
+     "who": "lila",
+     "en": "Look! Everything is clean and green now!",
+     "es": "¡Miren! ¡Todo está limpio y verde ahora!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, friends! Nature looks beautiful!",
+     "es": "¡Gracias, amigos! ¡La naturaleza se ve hermosa!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "happy-picnic-spot",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "basket",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The garden is clean, tidy, and spotless!",
+     "es": "¡El jardín está limpio, ordenado y reluciente!"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! This is the best spot for our picnic!",
+     "es": "¡Cua! ¡Este es el mejor lugar para nuestro pícnic!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "When we take care of nature, everyone is happy!",
+     "es": "¡Cuando cuidamos la naturaleza, todos están felices!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Keeping our world clean is important!",
+     "es": "¡Mantener nuestro mundo limpio es muy importante!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "We must always treat plants and animals with gentle love.",
+     "es": "Siempre debemos tratar a las plantas y animales con mucho amor."
+    },
+    {
+     "who": "zibu",
+     "en": "Remember to keep nature clean wherever you go!",
+     "es": "¡Recuerden mantener la naturaleza limpia a donde vayan!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Quack quack! Clean grass feels so nice!",
+     "es": "¡Cua, cua! ¡El pasto limpio se siente tan bien!",
+     "mood": "laugh"
+    },
+    {
+     "who": "lila",
+     "en": "Now we can share our picnic delicious snacks!",
+     "es": "¡Ahora podemos compartir los deliciosos bocadillos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Hooray for clean nature!",
+     "es": "¡Viva la naturaleza limpia!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Quacky sit down happily.",
+     "es": "Zibu, Lila y Cuaquín se sientan muy felices."
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for teaching me, Zibu and Lila!",
+     "es": "¡Gracias por enseñarme, Zibu y Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "We love nature, and we love helping our friends!",
+     "es": "¡Amamos la naturaleza y nos encanta ayudar a nuestros amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "What a beautiful, clean day in the garden!",
+     "es": "¡Qué día tan hermoso y limpio en el jardín!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "rest-time",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "basket",
+     "x": 0.45,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back inside their cozy room, Zibu and Lila were ready to rest.",
+     "es": "De regreso en su acogedor cuarto, Zibu y Lila estaban listos para descansar."
+    },
+    {
+     "who": "zibu",
+     "en": "What a wonderful day in the garden, Lila!",
+     "es": "¡Qué día tan maravilloso en el jardín, Lila!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! We helped Quacky and kept nature very clean!",
+     "es": "¡Sí! ¡Ayudamos a Cuaquín y mantuvimos la naturaleza muy limpia!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Now, it was time to put the picnic basket away safely.",
+     "es": "Ahora, era momento de guardar la canasta de picnic con cuidado."
+    },
+    {
+     "who": "zibu",
+     "en": "Let's put the basket right here in its place!",
+     "es": "¡Pongamos la canasta aquí mismo en su lugar!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Up... up... up it goes! It is so clean and safe!",
+     "es": "¡Arriba... arriba... arriba va! ¡Está tan limpia y segura!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "The picnic basket was stored away nicely.",
+     "es": "La canasta de picnic quedó muy bien guardada."
+    },
+    {
+     "who": "zibu",
+     "en": "Nature is so happy when we look after it!",
+     "es": "¡La naturaleza es tan feliz cuando la cuidamos!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Clean grass, pretty flowers, and a clean world for everyone!",
+     "es": "¡Pasto limpio, flores bonitas y un mundo limpio para todos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila felt very proud of their hard work.",
+     "es": "Zibu y Lila se sintieron muy orgullosos de su gran trabajo."
+    },
+    {
+     "who": "zibu",
+     "en": "Taking care of nature is so much fun!",
+     "es": "¡Cuidar la naturaleza es muy divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Goodbye, friends! See you next time!",
+     "es": "¡Adiós, amigos! ¡Nos vemos la próxima vez!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Goodbye, Zibu and Lila. What a great, clean day!",
+     "es": "¡Adiós, Zibu y Lila! ¡Qué gran día tan limpio!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "basket",
+     "x": 0.5,
+     "y": 0.75,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Clean the nature, keep it green!",
+     "es": "¡Limpia el campo, todo en paz!"
+    },
+    {
+     "who": "narrator",
+     "en": "Best bright garden ever seen!",
+     "es": "¡El jardín hermoso está!"
+    },
+    {
+     "who": "narrator",
+     "en": "Pick the twigs and care for flowers!",
+     "es": "¡Cuida plantas con amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Clean and happy garden hours!",
+     "es": "¡Cada día es mejor!"
+    },
+    {
+     "who": "zibu",
+     "en": "Lift the basket UP and high!",
+     "es": "¡La canasta va hacia arriba!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Keep it safe as we go by!",
+     "es": "¡Y la tierra está muy viva!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Take dry twigs OUT off the ground!",
+     "es": "¡Saca ramas sin parar!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Cleanest nature all around!",
+     "es": "¡El jardín hay que cuidar!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Clean the nature, keep it green!",
+     "es": "¡Limpia el campo, todo en paz!"
+    },
+    {
+     "who": "narrator",
+     "en": "Best bright garden ever seen!",
+     "es": "¡El jardín hermoso está!"
+    },
+    {
+     "who": "narrator",
+     "en": "Pick the twigs and care for flowers!",
+     "es": "¡Cuida plantas con amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Clean and happy garden hours!",
+     "es": "¡Cada día es mejor!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "bigjump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Clean the nature, keep it green!",
+     "es": "¡Limpia el campo, todo en paz!"
+    },
+    {
+     "who": "narrator",
+     "en": "Best bright garden ever seen!",
+     "es": "¡El jardín hermoso está!"
+    },
+    {
+     "who": "narrator",
+     "en": "Pick the twigs and care for flowers!",
+     "es": "¡Cuida plantas con amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Clean and happy garden hours!",
+     "es": "¡Cada día es mejor!"
+    },
+    {
+     "who": "zibu",
+     "en": "Lift the basket UP and high!",
+     "es": "¡La canasta va hacia arriba!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Keep it safe as we go by!",
+     "es": "¡Y la tierra está muy viva!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Take dry twigs OUT off the ground!",
+     "es": "¡Saca ramas sin parar!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Cleanest nature all around!",
+     "es": "¡El jardín hay que cuidar!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Clean the nature, keep it green!",
+     "es": "¡Limpia el campo, todo en paz!"
+    },
+    {
+     "who": "narrator",
+     "en": "Best bright garden ever seen!",
+     "es": "¡El jardín hermoso está!"
+    },
+    {
+     "who": "narrator",
+     "en": "Pick the twigs and care for flowers!",
+     "es": "¡Cuida plantas con amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Clean and happy garden hours!",
+     "es": "¡Cada día es mejor!"
+    },
+    {
+     "who": "guest",
+     "en": "Quack, quack! I love our clean garden!",
+     "es": "¡Cua, cua! ¡Amo nuestro jardín limpio!",
+     "action": "bigjump",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Recordémosla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who brought the lovely picnic basket?",
+     "es": "¿Quién trajo la linda canasta de picnic?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Quacky the duckling!",
+     "es": "¡Cuaquín el patito!",
+     "show": {
+      "en": "Quacky",
+      "es": "Cuaquín"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did the basket slide down to?",
+     "es": "¿Hacia dónde se deslizó la canasta?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Into the forest!",
+     "es": "¡Hacia el bosque!",
+     "show": {
+      "en": "Forest",
+      "es": "Bosque"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What was stuck on top of the basket?",
+     "es": "¿Qué quedó atrapado sobre la canasta?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Dry twigs!",
+     "es": "¡Ramas secas!",
+     "show": {
+      "en": "Twigs",
+      "es": "Ramas"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What sweet plants did we protect in the garden?",
+     "es": "¿Qué lindas plantas protegimos en el jardín?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "The colorful flowers!",
+     "es": "¡Las flores de colores!",
+     "show": {
+      "en": "Flowers",
+      "es": "Flores"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many friends worked together to clean nature?",
+     "es": "¿Cuántos amigos trabajaron juntos para limpiar la naturaleza?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Three friends!",
+     "es": "¡Tres amigos!",
+     "show": {
+      "en": "3",
+      "es": "3"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's jump up and down to celebrate clean nature!",
+     "es": "¡Saltemos arriba y abajo para celebrar la naturaleza limpia!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Jump with us! One!",
+     "es": "¡Salten con nosotros! ¡Uno!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Two!",
+     "es": "¡Dos!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Three!",
+     "es": "¡Tres!",
+     "action": "bigjump",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Keeping nature clean is wonderful!",
+     "es": "¡Sí! ¡Mantener limpia la naturaleza es maravilloso!",
+     "action": "glow",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "We must take care of nature and keep it clean.",
+     "es": "Debemos cuidar la naturaleza y mantenerla limpia."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "pause": 14,
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Quack and spin all around!",
+     "es": "¡A dar vueltas y bailar!",
+     "pause": 10,
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Nos vemos la próxima, amigos!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "pause": 3,
+     "action": "wave",
+     "mood": "happy"
+    }
+   ]
+  }
+ ],
+ "id": "ep037-zibu-duckling-picnic-basket"
+}
