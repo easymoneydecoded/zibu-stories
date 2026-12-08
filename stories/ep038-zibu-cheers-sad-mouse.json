@@ -1459,5 +1459,134 @@
    ]
   }
  ],
- "id": "ep038-zibu-cheers-sad-mouse"
+ "id": "ep038-zibu-cheers-sad-mouse",
+ "short": {
+  "title": {
+   "en": "Oh no! Milo's kite won't fly! 🪁",
+   "es": "¡Oh no! ¡La cometa de Milo no vuela! 🪁"
+  },
+  "question": {
+   "en": "Will Milo's kite fly in the sky again?",
+   "es": "¿Volará otra vez la cometa de Milo?"
+  },
+  "scenes": [
+   {
+    "id": "short-0",
+    "bg": "hill",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "lila",
+      "x": 0.5
+     },
+     {
+      "who": "guest",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "kite",
+      "x": 0.82,
+      "y": 0.4,
+      "at": 0,
+      "color": "#FF0000",
+      "anim": "bounce"
+     }
+    ],
+    "lines": [
+     {
+      "who": "zibu",
+      "mood": "surprised",
+      "action": "bigjump",
+      "en": "Oh no! Milo's red kite fell down!",
+      "es": "¡Oh no! ¡La cometa roja de Milo se cayó!"
+     },
+     {
+      "who": "guest",
+      "mood": "sad",
+      "action": "shake",
+      "en": "Sniff... it won't fly in the sky!",
+      "es": "¡Snif... no quiere volar en el cielo!"
+     },
+     {
+      "who": "lila",
+      "mood": "happy",
+      "action": "wave",
+      "en": "Look! Can you help us make it fly?",
+      "es": "¡Miren! ¿Nos ayudan a hacerla volar?"
+     },
+     {
+      "who": "zibu",
+      "mood": "happy",
+      "action": "jump",
+      "en": "I will run super fast! Watch this!",
+      "es": "¡Correré súper rápido! ¡Miren esto!"
+     }
+    ]
+   },
+   {
+    "id": "short-1",
+    "bg": "hill",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "lila",
+      "x": 0.5
+     },
+     {
+      "who": "guest",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "kite",
+      "x": 0.18,
+      "y": 0.3,
+      "at": 1,
+      "color": "#FF0000",
+      "anim": "float"
+     }
+    ],
+    "lines": [
+     {
+      "who": "narrator",
+      "mood": "happy",
+      "en": "Zibu ran as fast as his feet could go!",
+      "es": "¡Zibu corrió tan rápido como pudo!"
+     },
+     {
+      "who": "zibu",
+      "mood": "laugh",
+      "action": "spin",
+      "en": "Zoom! Fly, red kite, fly!",
+      "es": "¡Zuum! ¡Vuela, cometa roja, vuela!"
+     },
+     {
+      "who": "lila",
+      "mood": "surprised",
+      "action": "bigjump",
+      "en": "Uh oh! Swoop! It fell down again!",
+      "es": "¡Oh oh! ¡Fiuuu! ¡Cayó de nuevo!"
+     },
+     {
+      "who": "guest",
+      "mood": "sad",
+      "action": "shake",
+      "en": "Oh dear... my kite is still down.",
+      "es": "Ay no... mi cometa sigue en el suelo."
+     }
+    ]
+   }
+  ]
+ }
 }
