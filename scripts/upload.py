@@ -111,10 +111,11 @@ def subir(yt, body: dict, video: Path) -> str:
     return resp["id"]
 
 
-def subir_short(yt, story: dict, lang: str, video: Path, url_completo: str) -> None:
-    """Short gancho: privado y programado (publishAt) unas horas despues del episodio, con el enlace al completo."""
+def subir_short(yt, story: dict, lang: str, video: Path, url_completo: str, horas: float = SHORT_HORAS) -> None:
+    """Short gancho: privado y programado (publishAt) unas horas despues del episodio, con el enlace al completo.
+    Con horas=0 se publica en el momento."""
     sh, meta = story["short"], story["youtube"][lang]
-    cuando = datetime.now(timezone.utc).replace(microsecond=0) + timedelta(hours=SHORT_HORAS)
+    cuando = datetime.now(timezone.utc).replace(microsecond=0) + timedelta(hours=horas)
     titulo = sh["title"][lang][:100]
     body = {
         "snippet": {"title": titulo,
@@ -122,16 +123,41 @@ def subir_short(yt, story: dict, lang: str, video: Path, url_completo: str) -> N
                     "tags": limpiar_tags(["shorts"] + meta.get("tags", [])), "categoryId": "1",
                     "defaultLanguage": YT_LANG.get(lang, lang), "defaultAudioLanguage": YT_LANG.get(lang, lang)},
         "status": {"privacyStatus": "private", "publishAt": cuando.isoformat().replace("+00:00", "Z"),
-                   "selfDeclaredMadeForKids": True, "embeddable": True},
+                   "selfDeclaredMadeForKids": True, "embeddable": True} if horas > 0 else
+                  {"privacyStatus": "public", "selfDeclaredMadeForKids": True, "embeddable": True},
     }
     vid = subir(yt, body, video)
+    if horas <= 0:
+        print(f"Short publicado en {CHANNEL[lang]}: https://youtube.com/shorts/{vid}")
+        telegram(f"🎬 Short publicado en {CHANNEL[lang]}:\n{titulo}\nhttps://youtube.com/shorts/{vid}")
+        return
     hora = cuando.astimezone(ZoneInfo("Europe/Madrid")).strftime("%H:%M")
     print(f"Short programado en {CHANNEL[lang]} para las {hora} (Espana): https://youtube.com/shorts/{vid}")
     telegram(f"🎬 Short programado en {CHANNEL[lang]} para las {hora}:\n{titulo}\nhttps://youtube.com/shorts/{vid}")
 
 
+def solo_short(episode: str, lang: str) -> None:
+    """Sube ya (publico) el Short de un episodio que ya esta publicado (short.yml): el enlace al completo es el video
+    del canal con el mismo titulo; si no aparece (en pt el titulo se traduce de nuevo), el ultimo subido."""
+    story = json.loads((BASE / "stories" / f"{episode}.json").read_text(encoding="utf-8"))
+    video = BASE / "out" / f"{episode}-{lang}-short.mp4"
+    yt = youtube(lang)
+    uploads = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"][
+        "relatedPlaylists"]["uploads"]
+    items = yt.playlistItems().list(part="snippet", playlistId=uploads, maxResults=15).execute()["items"]
+    titulo = story["youtube"][lang]["title"][:100]
+    largo = next((i for i in items if i["snippet"]["title"] == titulo), None) or next(
+        i for i in items if "#Shorts" not in i["snippet"].get("description", ""))
+    url = f"https://www.youtube.com/watch?v={largo['snippet']['resourceId']['videoId']}"
+    print(f"Episodio completo: {largo['snippet']['title']} -> {url}")
+    subir_short(yt, story, lang, video, url, horas=0)
+
+
 if __name__ == "__main__":
     try:
+        if "--solo-short" in sys.argv:
+            solo_short(sys.argv[1], sys.argv[2])
+            sys.exit(0)
         main(sys.argv[1], sys.argv[2])
     except Exception as e:
         telegram(f"⚠️ Zibu: fallo subiendo {sys.argv[1]} ({sys.argv[2]}): {type(e).__name__}: {e}"[:3500])

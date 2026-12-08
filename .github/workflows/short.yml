@@ -1,0 +1,67 @@
+name: Zibu - publicar Short de un episodio ya subido
+
+# Sube YA (publico) el Short gancho que dejo como artefacto una ejecucion del episodio diario (por ejemplo una prueba
+# con upload=false) cuando el episodio completo ya esta publicado. Lo normal es que lo suba daily.yml, programado.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Ejecucion de "episodio diario" que tiene los videos (numero de la URL)'
+        required: true
+      episode:
+        description: 'Episodio (p. ej. ep038-zibu-cheers-sad-mouse)'
+        required: true
+      langs:
+        description: 'Idiomas separados por comas'
+        default: 'en,es,pt'
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [en, es, pt]
+    env:
+      EP: ${{ inputs.episode }}
+    steps:
+      - name: Idioma pedido?
+        id: pedido
+        run: echo "si=${{ contains(format(',{0},', inputs.langs), format(',{0},', matrix.lang)) }}" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.pedido.outputs.si == 'true'
+      - uses: actions/setup-python@v5
+        if: steps.pedido.outputs.si == 'true'
+        with:
+          python-version: '3.12'
+      - if: steps.pedido.outputs.si == 'true'
+        run: pip install requests google-api-python-client google-auth
+      - uses: actions/download-artifact@v4
+        if: steps.pedido.outputs.si == 'true'
+        with:
+          name: ${{ inputs.episode }}-${{ matrix.lang }}
+          path: out
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Titulo en portugues (el guion del repo no guarda el pt)
+        if: steps.pedido.outputs.si == 'true' && matrix.lang == 'pt'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/translate_pt.py "stories/$EP.json"
+      - name: Subir el Short
+        if: steps.pedido.outputs.si == 'true'
+        env:
+          YT_CLIENT_ID:       ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET:   ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_EN:      ${{ secrets.YT_REFRESH_EN }}
+          YT_REFRESH_ES:      ${{ secrets.YT_REFRESH_ES }}
+          YT_REFRESH_PT:      ${{ secrets.YT_REFRESH_PT }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID:   ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ls -la out
+          python scripts/upload.py "$EP" ${{ matrix.lang }} --solo-short
