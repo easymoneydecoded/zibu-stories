@@ -1,0 +1,1463 @@
+{
+ "slug": "zibu-cheers-sad-mouse",
+ "title": {
+  "en": "Zibu and the Sad Mouse",
+  "es": "Zibu y el ratoncito triste"
+ },
+ "lesson": {
+  "en": "When a friend is sad, we can give them love and help them feel better.",
+  "es": "Cuando un amigo está triste, podemos darle amor y ayudarlo a sentirse mejor."
+ },
+ "guest": {
+  "species": "mouse",
+  "name": {
+   "en": "Milo",
+   "es": "Milo"
+  }
+ },
+ "thumb": {
+  "en": [
+   "OH NO!",
+   "MILO IS SAD!"
+  ],
+  "es": [
+   "¡OH NO!",
+   "¡MILO ESTÁ TRISTE!"
+  ],
+  "scene": 3
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Sad Mouse 🪁 Learn Colors & Helping Friends | Zibu and Friends",
+   "description": "Milo the mouse is sad because his red kite won't fly! 🪁\nZibu and Lila try their best to cheer him up.\nTogether, they learn colors: RED, BLUE, YELLOW, and GREEN! ❤️💙💛💚\nSee how helping a sad friend brings big smiles to everyone.\nPerfect for toddlers and preschoolers aged 2-6!\n\n#ZibuAndFriends #LearnColors #ToddlerLearning #SocialEmotional #KidsCartoons",
+   "tags": [
+    "zibu and friends",
+    "sad friend",
+    "helping friends",
+    "learn colors",
+    "colors for toddlers",
+    "kite story",
+    "cartoons for kids",
+    "preschool learning",
+    "toddler videos",
+    "social emotional learning",
+    "zibu",
+    "mouse character"
+   ]
+  },
+  "es": {
+   "title": "Zibu y el ratoncito triste 🪁 Aprende los colores y a ayudar a un amigo",
+   "description": "Milo el ratoncito está triste porque su cometa roja no vuela. 🪁\nZibu y Lila intentan animarlo y ayudarlo a sentirse mejor.\n¡Juntos aprenden los colores: ROJO, AZUL, AMARILLO y VERDE! ❤️💙💛💚\nDescubran lo hermoso que es ayudar a un amigo que está triste.\nIdeal para niños pequeños de 2 a 6 años.\n\n#ZibuYSusAmigos #AprendeLosColores #VideosParaNiños #CaricaturasEducativas #EducacionEmocional",
+   "tags": [
+    "zibu y sus amigos",
+    "amigo triste",
+    "ayudar a un amigo",
+    "aprender los colores",
+    "colores para niños",
+    "historia de cometa",
+    "caricaturas infantiles",
+    "preescolar",
+    "videos para niños pequeños",
+    "educacion emocional"
+   ]
+  }
+ },
+ "object": "kite",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Oh no! Milo is crying!",
+     "es": "¡Oh no! ¡Milo está llorando!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "His red kite fell down!",
+     "es": "¡Su cometa roja cayó!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us cheer him up?",
+     "es": "Amigo, ¿nos ayudas a animarlo?",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "kite",
+     "color": "#FF0000",
+     "x": 0.7,
+     "y": 0.8
+    },
+    {
+     "what": "kite",
+     "color": "#FF0000",
+     "x": 0.25,
+     "y": 0.5
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Sad Mouse!",
+     "es": "¡Zibu y el ratoncito triste!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "milo-is-sad",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "kite",
+     "color": "#FF0000",
+     "x": 0.7,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a bright and sunny day on the hill.",
+     "es": "Era un día brillante y soleado en la colina."
+    },
+    {
+     "who": "narrator",
+     "en": "Look! Little Milo the mouse is sitting all alone.",
+     "es": "¡Miren! El pequeño ratoncito Milo está sentado muy solo."
+    },
+    {
+     "who": "guest",
+     "en": "Sniff... sniff...",
+     "es": "Snif... snif...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh dear! Milo is crying! A red kite is lying on the ground.",
+     "es": "¡Ay, no! ¡Milo está llorando! Una cometa roja está en el suelo."
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, Milo!",
+     "es": "¡Hola, Milo!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.25
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "We came to play!",
+     "es": "¡Vinimos a jugar!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Oh... Milo? Why are you sad?",
+     "es": "Oh... ¿Milo? ¿Por qué estás triste?",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "My red kite fell down...",
+     "es": "Mi cometa roja se cayó...",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "It won't fly in the sky anymore... Sniff...",
+     "es": "Ya no quiere volar en el cielo... Snif...",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Oh no! Poor Milo!",
+     "es": "¡Oh, no! ¡Pobre Milo!",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't worry, friend!",
+     "es": "¡No te preocupes, amigo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "We will help your kite fly again!",
+     "es": "¡Te ayudaremos a hacer volar tu cometa de nuevo!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Friends always help each other!",
+     "es": "¡Sí! ¡Los amigos siempre se ayudan!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Really? You will try?",
+     "es": "¿De verdad? ¿Van a intentarlo?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Watch this!",
+     "es": "¡Sí! ¡Miren esto!",
+     "mood": "happy",
+     "action": "bigjump"
+    }
+   ]
+  },
+  {
+   "id": "first-try-running",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "kite",
+     "color": "#FF0000",
+     "x": 0.7,
+     "y": 0.8,
+     "at": 0,
+     "until": 1
+    },
+    {
+     "what": "kite",
+     "color": "#FF0000",
+     "x": 0.25,
+     "y": 0.5,
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu walked over to the red kite and picked it up.",
+     "es": "Zibu se acercó a la cometa roja y la levantó."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! I have the red kite!",
+     "es": "¡Miren! ¡Tengo la cometa roja!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Run fast, Zibu! Run, run, run!",
+     "es": "¡Corre rápido, Zibu! ¡Corre, corre, corre!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Here I go! Zoom!",
+     "es": "¡Aquí voy! ¡Zuum!",
+     "mood": "happy",
+     "action": "spin",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.1
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu ran as fast as his little feet could go!",
+     "es": "¡Zibu corrió tan rápido como sus patitas se lo permitieron!"
+    },
+    {
+     "who": "zibu",
+     "en": "Fly, kite, fly!",
+     "es": "¡Vuela, cometa, vuela!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "The kite lifted up a little bit...",
+     "es": "La cometa se levantó un poquito..."
+    },
+    {
+     "who": "narrator",
+     "en": "But then... swoop! It fell gently back down to the grass.",
+     "es": "Pero luego... ¡fiuuu! Cayó suavemente de nuevo al pasto.",
+     "pause": 1.0
+    },
+    {
+     "who": "zibu",
+     "en": "Oh... it didn't stay up.",
+     "es": "Oh... no se quedó arriba.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Sniff... it won't fly...",
+     "es": "Snif... no va a volar...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Milo wiped another tear from his tiny cheek.",
+     "es": "Milo se limpió otra lágrima de su pequeña mejilla.",
+     "pause": 0.5
+    },
+    {
+     "who": "lila",
+     "en": "Don't be sad, Milo! We won't give up!",
+     "es": "¡No estés triste, Milo! ¡No nos rendiremos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "That's right! We can try another way!",
+     "es": "¡Así es! ¡Podemos intentarlo de otra manera!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Okay... thank you, friends...",
+     "es": "Está bien... gracias, amigos...",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "id": "second-try-breeze",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "kite",
+     "x": 0.5,
+     "y": 0.4,
+     "at": 2,
+     "color": "red"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They walked into the forest, looking for a sweet breeze.",
+     "es": "Caminaron hacia el bosque, buscando una brisa suave."
+    },
+    {
+     "who": "lila",
+     "en": "Look! The trees are waving! There is wind up here!",
+     "es": "¡Miren! ¡Los árboles se mueven! ¡Hay viento aquí arriba!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Go for it, Lila! Lift the kite high!",
+     "es": "¡Vamos, Lila! ¡Levanta la cometa alto!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Up... up... up goes the red kite!",
+     "es": "¡Arriba... arriba... sube la cometa roja!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila stretched her arms high into the air.",
+     "es": "Lila estiró los brazos muy alto en el aire."
+    },
+    {
+     "who": "guest",
+     "en": "Is it flying?",
+     "es": "¿Está volando?",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Almost, Milo! Come on, wind!",
+     "es": "¡Casi, Milo! ¡Vamos, viento!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "But suddenly... the breeze stopped blowing!",
+     "es": "Pero de repente... ¡la brisa dejó de soplar!"
+    },
+    {
+     "who": "lila",
+     "en": "Uh oh... the wind went away!",
+     "es": "Oh oh... ¡el viento se fue!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Swoop! The red kite fell down onto the soft leaves.",
+     "es": "¡Fiuuu! La cometa roja cayó sobre las hojas suaves."
+    },
+    {
+     "who": "guest",
+     "en": "Oh dear... it dropped again.",
+     "es": "Ay... se cayó otra vez.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Sigh...",
+     "es": "Ayyy...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't worry, Milo! Zibu has a big idea!",
+     "es": "¡No te preocupes, Milo! ¡Zibu tiene una gran idea!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "A big idea? What is it, Zibu?",
+     "es": "¿Una gran idea? ¿Qué es, Zibu?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Follow me to the garden! Come see!",
+     "es": "¡Síganme al jardín! ¡Vengan a ver!",
+     "mood": "happy",
+     "action": "spin",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.95
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "What could Zibu's surprise be? Let's find out!",
+     "es": "¿Cuál será la sorpresa de Zibu? ¡Vamos a ver!"
+    }
+   ]
+  },
+  {
+   "id": "learning-four-kites",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "kite",
+     "x": 0.2,
+     "y": 0.3,
+     "at": 2,
+     "color": "red"
+    },
+    {
+     "what": "kite",
+     "x": 0.3,
+     "y": 0.3,
+     "at": 5,
+     "color": "blue"
+    },
+    {
+     "what": "kite",
+     "x": 0.4,
+     "y": 0.3,
+     "at": 7,
+     "color": "yellow"
+    },
+    {
+     "what": "kite",
+     "x": 0.5,
+     "y": 0.3,
+     "at": 9,
+     "color": "green"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the bright garden, Zibu brought out a big surprise!",
+     "es": "En el lindo jardín, ¡Zibu trajo una gran sorpresa!"
+    },
+    {
+     "who": "zibu",
+     "en": "Ta-da! Look, Milo! Four beautiful kites!",
+     "es": "¡Tachán! ¡Mira, Milo! ¡Cuatro cometas hermosas!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Wow... so many colors!",
+     "es": "Vaya... ¡cuántos colores!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "This one is RED!",
+     "es": "¡Esta es ROJA!",
+     "mood": "happy",
+     "show": {
+      "en": "RED",
+      "es": "ROJO",
+      "color": "#FF0000"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Red! Like a sweet strawberry!",
+     "es": "¡Roja! ¡Como una linda fresa!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "And this one is BLUE!",
+     "es": "¡Y esta es AZUL!",
+     "mood": "happy",
+     "show": {
+      "en": "BLUE",
+      "es": "AZUL",
+      "color": "#0000FF"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Blue! Like the big sky!",
+     "es": "¡Azul! ¡Como el gran cielo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Next is YELLOW!",
+     "es": "¡La siguiente es AMARILLA!",
+     "mood": "happy",
+     "show": {
+      "en": "YELLOW",
+      "es": "AMARILLO",
+      "color": "#FFFF00"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Yellow! Like the bright sun!",
+     "es": "¡Amarilla! ¡Como el brillante sol!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "And the last one is GREEN!",
+     "es": "¡Y la última es VERDE!",
+     "mood": "happy",
+     "show": {
+      "en": "GREEN",
+      "es": "VERDE",
+      "color": "#00FF00"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Green! Like the fresh grass!",
+     "es": "¡Verde! ¡Como el pasto fresco!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Red, Blue, Yellow, and Green! Four bright kites!",
+     "es": "¡Roja, Azul, Amarilla y Verde! ¡Cuatro cometas brillantes!"
+    },
+    {
+     "who": "guest",
+     "en": "Are all of these for us?",
+     "es": "¿Todas son para nosotros?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! One for you, Milo, and more to share!",
+     "es": "¡Sí! ¡Una para ti, Milo, y más para compartir!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Now we can all fly kites together!",
+     "es": "¡Ahora todos podemos volar cometas juntos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Milo's little heart started to feel happy again!",
+     "es": "¡El corazoncito de Milo comenzó a sentirse feliz otra vez!"
+    }
+   ]
+  },
+  {
+   "id": "flying-together",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "kite",
+     "x": 0.75,
+     "y": 0.35,
+     "at": 0,
+     "anim": "float",
+     "color": "#0099ff"
+    },
+    {
+     "what": "kite",
+     "x": 0.25,
+     "y": 0.3,
+     "at": 4,
+     "anim": "float",
+     "color": "#ff3333"
+    },
+    {
+     "what": "kite",
+     "x": 0.5,
+     "y": 0.25,
+     "at": 4,
+     "anim": "float",
+     "color": "#ffcc00"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu handed the soft blue kite string to little Milo.",
+     "es": "Zibu le entregó el hilo de la cometa azul al pequeño Milo."
+    },
+    {
+     "who": "zibu",
+     "en": "Here you go, Milo! This blue kite is just for you!",
+     "es": "¡Aquí tienes, Milo! ¡Esta cometa azul es para ti!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Squeak! For me? Thank you, Zibu!",
+     "es": "¡Cui! ¿Para mí? ¡Gracias, Zibu!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And I have the yellow one... and the green one too!",
+     "es": "¡Y yo tengo la amarilla... y también la verde!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Up, up, up into the sky the colorful kites went!",
+     "es": "¡Arriba, arriba, arriba volaron las cometas de colores!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.25
+      },
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Wheee! Run, everybody, run!",
+     "es": "¡Wiii! ¡Corran, todos, corran!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Look at them zoom! They are flying so high!",
+     "es": "¡Miren cómo van! ¡Están volando muy alto!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Ha ha! It's flying! My kite is flying so high!",
+     "es": "¡Ja, ja! ¡Está volando! ¡Mi cometa está volando alto!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "The four kites danced together in the sunny breeze.",
+     "es": "Las cuatro cometas bailaban juntas en la brisa soleada."
+    },
+    {
+     "who": "zibu",
+     "en": "Red... blue... yellow... and green!",
+     "es": "¡Roja... azul... amarilla... y verde!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "They look like a beautiful flying rainbow!",
+     "es": "¡Parecen un hermoso arcoíris volador!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "This is so much fun! My heart feels happy now!",
+     "es": "¡Esto es muy divertido! ¡Mi corazón se siente feliz ahora!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Milo was flying his kite with the biggest smile on his face.",
+     "es": "Milo volaba su cometa con la sonrisa más grande de todas."
+    }
+   ]
+  },
+  {
+   "id": "milo-smiles",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "kite",
+     "x": 0.5,
+     "y": 0.3,
+     "at": 0,
+     "anim": "float",
+     "color": "#0099ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun began to set, painting the sky with warm colors.",
+     "es": "El sol comenzó a ponerse, pintando el cielo con colores cálidos."
+    },
+    {
+     "who": "guest",
+     "en": "Look at the sunset! It's so pretty!",
+     "es": "¡Miren el atardecer! ¡Es muy bonito!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "The wind is blowing gently now... swoosh, swoosh.",
+     "es": "El viento sopla suavemente ahora... fiuuu, fiuuu.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "The kites are swaying slowly in the air!",
+     "es": "¡Las cometas se mecen despacio en el aire!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Giggle... giggles! Flying kites with friends is wonderful!",
+     "es": "¡Je, je... je, je! ¡Volar cometas con amigos es maravilloso!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Milo gave Zibu and Lila a warm, happy hug.",
+     "es": "Milo les dio a Zibu y a Lila un abrazo cálido y feliz.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.45
+      },
+      {
+       "who": "lila",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "You helped me feel better when I was sad.",
+     "es": "Me ayudaron a sentirme mejor cuando estaba triste.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "That's what best friends are for, Milo!",
+     "es": "¡Para eso están los mejores amigos, Milo!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "When a friend is sad, we give them love!",
+     "es": "¡Cuando un amigo está triste, le damos amor!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping a sad friend brings warmth and joy to everyone.",
+     "es": "Ayudar a un amigo triste trae calor y alegría para todos.",
+     "pause": 1.0
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Zibu! Thank you, Lila!",
+     "es": "¡Gracias, Zibu! ¡Gracias, Lila!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "We are so happy to see you smile, Milo!",
+     "es": "¡Estamos muy felices de verte sonreír, Milo!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! A big hooray for friendship!",
+     "es": "¡Sí! ¡Un gran viva por la amistad!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "cozy-ending",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "kite",
+     "x": 0.85,
+     "y": 0.75,
+     "at": 0,
+     "color": "#FF3333"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back inside their cozy room, Zibu and Lila sat together.",
+     "es": "De vuelta en su cuarto acogedor, Zibu y Lila se sentaron juntos."
+    },
+    {
+     "who": "zibu",
+     "en": "Ahhh... What a wonderful day, Lila!",
+     "es": "¡Ahhh... Qué día tan maravilloso, Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Flying kites with Milo was so much fun!",
+     "es": "¡Sí! ¡Volar cometas con Milo fue muy divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Milo was not sad anymore. He was smiling so big!",
+     "es": "Milo ya no estaba triste. ¡Estaba sonriendo muy grande!"
+    },
+    {
+     "who": "zibu",
+     "en": "When a friend is sad, a hug always helps!",
+     "es": "¡Cuando un amigo está triste, un abrazo siempre ayuda!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.42
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "And playing with colorful kites together!",
+     "es": "¡Y jugar juntos con cometas de colores!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Red, blue, yellow, and green kites filled the bright sky!",
+     "es": "¡Cometas rojas, azules, amarillas y verdes llenaron el cielo brillante!"
+    },
+    {
+     "who": "zibu",
+     "en": "Seeing Milo happy made my heart feel warm!",
+     "es": "¡Ver a Milo feliz hizo que mi corazón se sintiera tibiecito!",
+     "mood": "laugh",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Mine too, Zibu! Helping friends is the very best.",
+     "es": "¡El mío también, Zibu! Ayudar a los amigos es lo mejor.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "When a friend feels sad, giving love makes everything better.",
+     "es": "Cuando un amigo se siente triste, darle amor lo mejora todo."
+    },
+    {
+     "who": "zibu",
+     "en": "Goodbye, friends! Remember to give big hugs!",
+     "es": "¡Adiós, amigos! ¡Recuerden dar grandes abrazos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "See you next time! Bye-bye!",
+     "es": "¡Hasta la próxima! ¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Have a wonderful rest, Zibu and Lila. Bye-bye!",
+     "es": "Que tengan un maravilloso descanso, Zibu y Lila. ¡Adiós!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When a friend is sad today,",
+     "es": "Si un amigo triste está,",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "We can help them play!",
+     "es": "¡A jugar él volverá!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Give a hug and give some love,",
+     "es": "Dale ayuda y un abrazo,",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Fly a kite up above!",
+     "es": "¡Y un cometa paso a paso!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "If you see a little tear,",
+     "es": "Si ves a alguien llorar,",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "We will stay so very near!",
+     "es": "¡Un cometa hay que volar!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Red and blue and yellow too,",
+     "es": "Rojo, azul y amarillo,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "We bring happy smiles to you!",
+     "es": "¡Tu sonrisa tiene brillo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "When a friend is sad today,",
+     "es": "Si un amigo triste está,",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "We can help them play!",
+     "es": "¡A jugar él volverá!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Give a hug and give some love,",
+     "es": "Dale ayuda y un abrazo,",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Fly a kite up above!",
+     "es": "¡Y un cometa paso a paso!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "When a friend is sad today,",
+     "es": "Si un amigo triste está,",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "We can help them play!",
+     "es": "¡A jugar él volverá!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Give a hug and give some love,",
+     "es": "Dale ayuda y un abrazo,",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Fly a kite up above!",
+     "es": "¡Y un cometa paso a paso!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "If you see a little tear,",
+     "es": "Si ves a alguien llorar,",
+     "mood": "happy",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "We will stay so very near!",
+     "es": "¡Un cometa hay que volar!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Red and blue and yellow too,",
+     "es": "Rojo, azul y amarillo,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "We bring happy smiles to you!",
+     "es": "¡Tu sonrisa tiene brillo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "When a friend is sad today,",
+     "es": "Si un amigo triste está,",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "We can help them play!",
+     "es": "¡A jugar él volverá!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Give a hug and give some love,",
+     "es": "Dale ayuda y un abrazo,",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Fly a kite up above!",
+     "es": "¡Y un cometa paso a paso!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Squeak! I am so happy now!",
+     "es": "¡Squeak! ¡Ahora estoy muy feliz!",
+     "mood": "happy",
+     "action": "bigjump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Who was feeling sad at the beginning?",
+     "es": "¿Quién estaba triste al principio?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Little Milo the mouse!",
+     "es": "¡El pequeño ratoncito Milo!",
+     "mood": "surprised",
+     "show": {
+      "en": "Milo",
+      "es": "Milo"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What fell down and couldn't fly?",
+     "es": "¿Qué se cayó y no podía volar?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "The red kite!",
+     "es": "¡El cometa rojo!",
+     "mood": "sad",
+     "show": {
+      "en": "Red Kite",
+      "es": "Cometa rojo"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many kites did Zibu bring to share?",
+     "es": "¿Cuántos cometas trajo Zibu para compartir?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Four kites!",
+     "es": "¡Cuatro cometas!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "4",
+      "es": "4"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What colors were the bright kites?",
+     "es": "¿De qué colores eran los cometas?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Red, blue, yellow, and green!",
+     "es": "¡Rojo, azul, amarillo y verde!",
+     "mood": "happy",
+     "show": {
+      "en": "4 Colors",
+      "es": "4 Colores"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What made Milo feel warm and happy inside?",
+     "es": "¿Qué hizo que Milo se sintiera feliz?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "A big, warm hug!",
+     "es": "¡Un gran abrazo!",
+     "mood": "happy",
+     "show": {
+      "en": "A Hug",
+      "es": "Un abrazo"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Can you jump four times with us?",
+     "es": "¿Pueden saltar cuatro veces con nosotros?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "One! Two!",
+     "es": "¡Uno! ¡Dos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Three! Four!",
+     "es": "¡Tres! ¡Cuatro!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Good job, everyone!",
+     "es": "¡Sí! ¡Buen trabajo, todos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "When a friend is sad, we can give them love and help them feel better.",
+     "es": "Cuando un amigo está triste, podemos darle amor y ayudarlo a sentirse mejor.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75,
+     "y": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Squeak! Flying kites makes me dance!",
+     "es": "¡Squeak! ¡Volar cometas me hace bailar!",
+     "mood": "happy",
+     "action": "bigjump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Nos vemos la próxima vez, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep038-zibu-cheers-sad-mouse"
+}
