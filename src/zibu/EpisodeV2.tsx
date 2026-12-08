@@ -16,7 +16,7 @@ export { calculateEpisode };
 // ---------------------------------------------------------------------------------------------------------------
 // Estilo nuevo (prueba 2026-11-25): piezas dibujadas con IA (public/v2, scripts/v2_assets.py) animadas por codigo.
 // ---------------------------------------------------------------------------------------------------------------
-const ALTO: Record<string, number> = { zibu: 520, lila: 660, guest: 470 };  // alto en pantalla (px)
+export const ALTO: Record<string, number> = { zibu: 520, lila: 660, guest: 470 };  // alto en pantalla (px)
 // Caras por parejas (public/v2/chars3, scripts/v2_assets.py pairs): cada expresion con boca cerrada y abierta
 type Expr = "happy" | "neutral" | "surprised" | "sad" | "laugh";
 const EXPR: Record<Mood, Expr> = { happy: "happy", laugh: "laugh", surprised: "surprised", scared: "surprised", sad: "sad" };
@@ -28,7 +28,7 @@ const cara = (s: CharState, f: number, seed: number): string => {
   return `${e}_closed`;
 };
 
-const Sprite: React.FC<{ who: string; folder: string; s: CharState; f: number; seed: number }> = ({ who, folder, s, f, seed }) => {
+export const Sprite: React.FC<{ who: string; folder: string; s: CharState; f: number; seed: number }> = ({ who, folder, s, f, seed }) => {
   const h = ALTO[who] ?? 400;
   const t = s.actionFrame;
   let dy = Math.sin((f + seed * 20) / 14) * 4;          // respira
@@ -75,7 +75,10 @@ const hue = (hex?: string) => {
   const h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
   return h * 60;
 };
-const PropV2: React.FC<{ p: PropItem; appear: number; f: number }> = ({ p, appear, f }) => {
+// W/H/k: el Short vertical (ShortV2) los coloca en un lienzo de 1080x1920 y un poco mas grandes
+export const PropV2: React.FC<{ p: PropItem; appear: number; f: number; W?: number; H?: number; k?: number }> = ({
+  p, appear, f, W = 1920, H = 1080, k = 1,
+}) => {
   const cfg = PROP_V2[p.what];
   if (!cfg) return <Prop p={p} appear={appear} />;   // episodios viejos: objeto dibujado por codigo
   const anim = p.anim ?? cfg.anim;
@@ -87,24 +90,24 @@ const PropV2: React.FC<{ p: PropItem; appear: number; f: number }> = ({ p, appea
   // solo el globo cambia de color (el dibujo es rojo: se gira el tono hasta el color pedido)
   const tinte = p.what === "balloon" && p.color ? `hue-rotate(${hue(p.color)}deg) ` : "";
   return (
-    <Img src={staticFile(`v2/props/${p.what}.png`)} style={{ position: "absolute", left: p.x * 1920 + dx,
-      top: p.y * 1080 + dy, height: cfg.size, translate: "-50% -50%", scale: `${appear}`, rotate: `${rot}deg`,
+    <Img src={staticFile(`v2/props/${p.what}.png`)} style={{ position: "absolute", left: p.x * W + dx,
+      top: p.y * H + dy, height: cfg.size * k, translate: "-50% -50%", scale: `${appear}`, rotate: `${rot}deg`,
       filter: `${tinte}drop-shadow(0 8px 6px rgba(0,0,0,0.15))` }} />
   );
 };
 // Fondos dibujados con IA (public/v2/bg); si un guion pide uno que no existe se usa el mas parecido
 const FONDOS_V2 = ["garden-day", "garden-sunset", "garden-night", "forest-day", "river-day", "beach-day", "hill-day",
   "room-day"];
-const fondo = (bg: string, time: string) =>
+export const fondo = (bg: string, time: string) =>
   [`${bg}-${time}`, `${bg}-day`, `garden-${time}`].find((x) => FONDOS_V2.includes(x)) ?? "garden-day";
-const INVITADOS_V2 = ["puppy", "kitten", "bear", "duckling", "frog", "piglet", "owl", "mouse", "elephant", "giraffe"];
+export const INVITADOS_V2 = ["puppy", "kitten", "bear", "duckling", "frog", "piglet", "owl", "mouse", "elephant", "giraffe"];
 
 const GROUND = 1010; // linea del suelo (px) donde apoyan los pies
 const ease = Easing.inOut(Easing.cubic);
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 /** Posicion del personaje en el fotograma f, aplicando en orden los desplazamientos del guion. */
-const position = (scene: Scene, who: string, f: number) => {
+export const position = (scene: Scene, who: string, f: number) => {
   const c = scene.cast.find((m) => m.who === who)!;
   let x = c.x;
   let y = c.y ?? 0;
@@ -120,7 +123,7 @@ const position = (scene: Scene, who: string, f: number) => {
   return { x, y };
 };
 
-const charState = (scene: Scene, who: string, f: number): CharState => {
+export const charState = (scene: Scene, who: string, f: number): CharState => {
   const past = scene.lines.filter((l) => l.start <= f);
   let mood: Mood = "happy";
   for (const l of past) if (l.who === who) mood = l.mood ?? "happy";
@@ -141,7 +144,7 @@ const charState = (scene: Scene, who: string, f: number): CharState => {
   };
 };
 
-const BigText: React.FC<{ text: string; color?: string | null; since: number; top?: number; size?: number }> = ({
+export const BigText: React.FC<{ text: string; color?: string | null; since: number; top?: number; size?: number }> = ({
   text, color, since, top = 60, size = 210,
 }) => {
   const s = spring({ frame: since, fps: 30, config: { damping: 9, mass: 0.6 } });

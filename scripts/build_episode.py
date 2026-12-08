@@ -1,9 +1,11 @@
 """Prepara un episodio para Remotion: voces (Kokoro), musica, efectos y timeline.
 
-Uso: python scripts/build_episode.py stories/ep001-lost-star.json en|es|pt
+Uso: python scripts/build_episode.py stories/ep001-lost-star.json en|es|pt [--short]
 
 Salida en public/ep/<id>/<lang>/: una pista .wav por frase, musica.wav y timeline.json
 (escenas con sus fotogramas de inicio y fin, frases, movimientos, textos y efectos).
+Con --short prepara el Short gancho del guion (clave "short", scripts/make_short.py): short_*.wav y short.json,
+con la escena final en la que Zibu hace la pregunta y pide ver el cuento completo y suscribirse.
 """
 import json
 import os
@@ -218,9 +220,28 @@ def suscribir(ultima: dict) -> dict:
                 "pt": "Você gosta das histórias do Zibu? Peça para o papai ou a mamãe se inscrever! Tem história nova todo dia!"}]}
 
 
-def main(story_path: str, lang: str, motor: str = "kokoro") -> None:
+# Short gancho: ritmo mas rapido que el episodio (en el feed se pasa de video en un segundo) y cierre fijo
+SHORT_GAP, SHORT_LEAD, SHORT_TAIL = 0.4, 0.35, 0.5
+SHORT_CTA = {"en": "Watch the full story on our channel! And subscribe!",
+             "es": "¡Mira el cuento completo en nuestro canal! ¡Y suscríbete!",
+             "pt": "Assista à história completa no nosso canal! E se inscreva!"}
+
+
+def cierre_short(story: dict) -> dict:
+    """Escena final del Short: Zibu lanza la pregunta que responde el episodio y pide verlo y suscribirse (boton)."""
+    ultima = story["short"]["scenes"][-1]
+    cast = ultima["cast"] if any(c["who"] == "zibu" for c in ultima["cast"]) else [{"who": "zibu", "x": 0.5}]
+    return {"id": "short-cta", "type": "subscribe", "bg": ultima["bg"], "time": ultima["time"], "cast": cast,
+            "props": [], "lines": [
+                {"who": "zibu", "mood": "surprised", "action": "jump"} | story["short"]["question"],
+                {"who": "zibu", "mood": "happy", "action": "bigjump"} | SHORT_CTA]}
+
+
+def main(story_path: str, lang: str, motor: str = "kokoro", short: bool = False) -> None:
     story = json.loads(Path(story_path).read_text(encoding="utf-8"))
     out = BASE / "public" / "ep" / story["id"] / lang
+    pre = "short_" if short else ""
+    gap, lead, tail = (SHORT_GAP, SHORT_LEAD, SHORT_TAIL) if short else (GAP, SCENE_LEAD, SCENE_TAIL)
     k = Kokoro(str(BASE / "models" / "kokoro-v1.0.onnx"), str(BASE / "models" / "voices-v1.0.bin"))
     guest = story["guest"].get("species") or story["guest"]["id"]
     voces = dict(VOICES[lang], guest=GUEST_VOICES[guest][lang], star=GUEST_VOICES[guest][lang])
@@ -240,8 +261,8 @@ def main(story_path: str, lang: str, motor: str = "kokoro") -> None:
     t = 0.0
     scenes, sfx, musica_tramos = [], [], []
     amigos = cancion("friends", lang)
-    escenas = list(story["scenes"])
-    if SUSCRIBIR:   # justo antes de la fiesta final (que ya acaba con "Bye-bye!"); si no hay fiesta, al final
+    escenas = list(story["short"]["scenes"]) + [cierre_short(story)] if short else list(story["scenes"])
+    if SUSCRIBIR and not short:   # justo antes de la fiesta final (que ya acaba con "Bye-bye!"); si no hay fiesta, al final
         i = next((j for j, x in enumerate(escenas) if x.get("type") == "dance"), len(escenas))
         escenas.insert(i, suscribir(escenas[min(i, len(escenas) - 1)]))
     for si, sc in enumerate(escenas):
@@ -256,7 +277,7 @@ def main(story_path: str, lang: str, motor: str = "kokoro") -> None:
                  "pt": "Vamos cantar a nossa música da amizade! Cante com a gente!"}]}
         song = sc.get("type") == "song"
         # el gancho y el titulo entran rapido: los primeros segundos deciden si el nino se queda
-        t += 2 * BAR if song else (0.3 if si == 0 or sc.get("type") == "title" else SCENE_LEAD)
+        t += 2 * BAR if song else (0.3 if si == 0 or sc.get("type") == "title" else lead)
         lines = []
         tema = None  # cancion fija que suena en esta escena
         intro, baile = cancion("intro", lang), cancion("dance", lang)
@@ -284,7 +305,7 @@ def main(story_path: str, lang: str, motor: str = "kokoro") -> None:
                 t += baile["dur"] + 0.6
             audio = tts(ln["who"], ln[lang])
             dur = len(audio) / SR
-            src = f"ep/{story['id']}/{lang}/s{si:02d}_l{li:02d}.wav"
+            src = f"ep/{story['id']}/{lang}/{pre}s{si:02d}_l{li:02d}.wav"
             guardar_wav(BASE / "public" / src, audio)
             moves = ln.get("moves", [])
             entry = {k2: v for k2, v in ln.items() if k2 not in LANGS}
@@ -301,7 +322,7 @@ def main(story_path: str, lang: str, motor: str = "kokoro") -> None:
             else:
                 # con la cancion de baile, las pausas largas de la fiesta (para bailar) ya no hacen falta
                 pausa = min(ln.get("pause", 0), 1.0) if sc.get("type") == "dance" and baile else ln.get("pause", 0)
-                t += dur + GAP + pausa
+                t += dur + gap + pausa
                 if moves:  # que el desplazamiento termine antes de la siguiente frase
                     t = max(t, (entry["start"] + entry["moveDur"]) / FPS + 0.3)
         for p in sc.get("props", []):
@@ -310,17 +331,17 @@ def main(story_path: str, lang: str, motor: str = "kokoro") -> None:
         if sc.get("type") == "sing":
             tema = {"src": amigos["src"], "start": round(t * FPS), "dur": round(amigos["dur"] * FPS)}
             t += amigos["dur"] + 0.3
-        t += 2 * BAR if song else SCENE_TAIL
+        t += 2 * BAR if song else tail
         scenes.append({k2: v for k2, v in sc.items() if k2 != "lines"} |
                       {"start": round(start * FPS), "end": round(t * FPS), "lines": lines} | ({"song": tema} if tema else {}))
         if tema:  # sin musiquilla mientras suena la cancion de baile
             a0, a1 = tema["start"] / FPS, (tema["start"] + tema["dur"]) / FPS
             musica_tramos += [(start, a0, True), (a0, a1, None), (a1, t, True)]
         else:
-            musica_tramos.append((start, t, song or sc.get("type") in ("dance", "hook")))
+            musica_tramos.append((start, t, song or short or sc.get("type") in ("dance", "hook")))
 
     # Despedida con su cancion al final: Zibu y Lila dicen adios con la mano
-    adios = cancion("bye", lang)
+    adios = None if short else cancion("bye", lang)
     if adios:
         ultima = scenes[-1]
         start = t
@@ -331,8 +352,8 @@ def main(story_path: str, lang: str, motor: str = "kokoro") -> None:
         musica_tramos.append((start, t, None))
 
     # Duracion minima: se alarga la ultima escena (fiesta o despedida) con musica alegre
-    total = t + 1.0
-    falta = MIN_TOTAL - total
+    total = t + (0.6 if short else 1.0)
+    falta = 0 if short else MIN_TOTAL - total
     if falta > 0:
         if falta > MAX_PAD or scenes[-1].get("type") not in ("dance", "bye"):
             raise SystemExit(f"Episodio demasiado corto: {total:.0f} s (minimo {MIN_TOTAL} s)")
@@ -345,13 +366,14 @@ def main(story_path: str, lang: str, motor: str = "kokoro") -> None:
     for a, b, song in musica_tramos:
         if song is None or b - a < 0.5:
             continue
-        tramo = tramo_musical(b - a, ALEGRE if song else CALMA, 2.4 if song else 1.0)
+        # en el Short la musica alegre va mas baja: suena todo el rato bajo las voces
+        tramo = tramo_musical(b - a, ALEGRE if song else CALMA, (1.3 if short else 2.4) if song else 1.0)
         i = int(a * SR)
         fade = min(int(SR * 0.4), len(tramo) // 4)
         tramo[:fade] *= np.linspace(0, 1, fade)
         tramo[-fade:] *= np.linspace(1, 0, fade)
         musica[i:i + len(tramo)] += tramo[:len(musica) - i]
-    guardar_wav(out / "musica.wav", musica)
+    guardar_wav(out / f"{pre}musica.wav", musica)
     for nombre, x in efectos().items():
         guardar_wav(BASE / "public" / "sfx" / f"{nombre}.wav", x)
     for sc in scenes:  # el invitado que cae desde fuera del cuadro suena con un "fiuuu"
@@ -362,9 +384,11 @@ def main(story_path: str, lang: str, motor: str = "kokoro") -> None:
                 sfx.append({"name": "fiu", "at": ln["start"]})
 
     timeline = {"id": story["id"], "lang": lang, "title": story["title"][lang], "fps": FPS,
-                "durationInFrames": round(total * FPS), "music": f"ep/{story['id']}/{lang}/musica.wav",
+                "durationInFrames": round(total * FPS), "music": f"ep/{story['id']}/{lang}/{pre}musica.wav",
                 "names": {"guest": story["guest"]["name"][lang]}, "guest": guest, "sfx": sfx, "scenes": scenes}
-    if "thumb" in story:
+    if short:
+        timeline["title"] = story["short"]["title"][lang]
+    if "thumb" in story and not short:
         key = story["scenes"][min(max(1, int(story["thumb"].get("scene", 1))), len(story["scenes"]) - 1)]
         timeline["thumb"] = {"text": story["thumb"][lang], "bg": key["bg"], "time": key["time"]}
         # solo objetos que se reconocen en pequeno (una piedra o una luciernaga parecen una mancha)
@@ -374,19 +398,20 @@ def main(story_path: str, lang: str, motor: str = "kokoro") -> None:
                  if isinstance(p, dict) and p.get("what") in claro]
         if props:  # el objeto de la historia, para la miniatura en primer plano
             timeline["thumb"]["prop"] = props[0]
-    (out / "timeline.json").write_text(json.dumps(timeline, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out / ("short.json" if short else "timeline.json")).write_text(json.dumps(timeline, ensure_ascii=False, indent=1), encoding="utf-8")
     n = sum(len(s["lines"]) for s in scenes)
-    print(f"{story['id']} [{lang}]: {len(scenes)} escenas, {n} frases, {int(total // 60)}:{int(total % 60):02d} min")
+    print(f"{story['id']} [{lang}]{' Short' if short else ''}: {len(scenes)} escenas, {n} frases, {int(total // 60)}:{int(total % 60):02d} min")
 
 
 if __name__ == "__main__":
     story_path, lang = sys.argv[1], sys.argv[2]
+    corto = "--short" in sys.argv
     # Espanol con ElevenLabs mientras queden creditos; si se acaban a mitad, el episodio entero con Kokoro
     if lang == "es" and eleven_key():
         try:
-            main(story_path, lang, "eleven")
+            main(story_path, lang, "eleven", corto)
         except ElevenAgotado as e:
             print(f"   ! ElevenLabs no disponible ({e}): rehago el episodio entero con Kokoro")
-            main(story_path, lang, "kokoro")
+            main(story_path, lang, "kokoro", corto)
     else:
-        main(story_path, lang)
+        main(story_path, lang, short=corto)

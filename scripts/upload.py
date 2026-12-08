@@ -5,12 +5,18 @@ Uso: python scripts/upload.py <episode-id> en|es|pt   (out/<id>-<lang>.mp4 y out
 Cada canal tiene su refresh token (el canal se elige al autorizar con scripts/autorizar_youtube.py): YT_REFRESH_EN y YT_REFRESH_ES,
 con YT_CLIENT_ID y YT_CLIENT_SECRET del proyecto de Google Cloud del canal de finanzas.
 Avisos (opcional): TELEGRAM_BOT_TOKEN y TELEGRAM_CHAT_ID.
+
+Si existe out/<id>-<lang>-short.mp4 (el Short gancho, ShortV2), se sube despues del episodio como video privado
+programado para publicarse ZIBU_SHORT_HORAS horas mas tarde (3 por defecto), con el enlace al episodio completo.
+Un fallo del Short no afecta al episodio, que ya esta publicado: solo se avisa por Telegram.
 """
 import json
 import os
 import sys
 import time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 from google.oauth2.credentials import Credentials
@@ -21,6 +27,10 @@ from googleapiclient.http import MediaFileUpload
 BASE = Path(__file__).resolve().parent.parent
 YT_LANG = {"pt": "pt-BR"}
 CHANNEL = {"en": "Zibu and Friends", "es": "Zibu y sus amigos", "pt": "Zibu e seus amigos"}
+# Short gancho (ShortV2): se programa SHORT_HORAS despues del episodio, con el enlace al cuento completo
+HASHTAG = {"en": "#ZibuAndFriends", "es": "#ZibuYSusAmigos", "pt": "#ZibuESeusAmigos"}
+COMPLETO = {"en": "▶ Watch the full story", "es": "▶ Mira el cuento completo", "pt": "▶ Assista à história completa"}
+SHORT_HORAS = float(os.getenv("ZIBU_SHORT_HORAS", "3"))
 
 
 def limpiar_tags(tags: list[str], limite: int = 450) -> list[str]:
@@ -66,6 +76,24 @@ def main(episode: str, lang: str) -> None:
         # Contenido para ninos: obligatorio por COPPA (sin comentarios ni anuncios personalizados)
         "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": True, "embeddable": True},
     }
+    vid = subir(yt, body, video)
+    try:
+        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb), mimetype="image/png")).execute()
+    except HttpError as e:  # sin verificar el canal por telefono YouTube no deja poner miniaturas
+        print(f"   ! miniatura no subida: {e}")
+    url = f"https://www.youtube.com/watch?v={vid}"
+    print(f"Publicado en {CHANNEL[lang]}: {url}")
+    telegram(f"🧸 Nuevo episodio en {CHANNEL[lang]}:\n{meta['title']}\n{url}")
+    corto = BASE / "out" / f"{episode}-{lang}-short.mp4"
+    if corto.exists() and story.get("short", {}).get("title", {}).get(lang):
+        try:
+            subir_short(yt, story, lang, corto, url)
+        except Exception as e:  # el episodio ya esta publicado: el Short no debe tumbar el job
+            print(f"   ! Short no subido: {e}")
+            telegram(f"⚠️ Zibu: el Short de {episode} ({lang}) no se ha subido: {type(e).__name__}: {e}"[:3500])
+
+
+def subir(yt, body: dict, video: Path) -> str:
     req = yt.videos().insert(part="snippet,status", body=body,
                              media_body=MediaFileUpload(str(video), mimetype="video/mp4", resumable=True,
                                                         chunksize=8 * 1024 * 1024))
@@ -74,20 +102,32 @@ def main(episode: str, lang: str) -> None:
         try:
             status, resp = req.next_chunk()
             if status:
-                print(f"   subiendo {lang}: {int(status.progress() * 100)}%")
+                print(f"   subiendo {video.name}: {int(status.progress() * 100)}%")
         except HttpError as e:
             if e.resp.status not in (500, 502, 503, 504) or intentos >= 5:
                 raise
             intentos += 1
             time.sleep(2 ** intentos)
-    vid = resp["id"]
-    try:
-        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb), mimetype="image/png")).execute()
-    except HttpError as e:  # sin verificar el canal por telefono YouTube no deja poner miniaturas
-        print(f"   ! miniatura no subida: {e}")
-    url = f"https://www.youtube.com/watch?v={vid}"
-    print(f"Publicado en {CHANNEL[lang]}: {url}")
-    telegram(f"🧸 Nuevo episodio en {CHANNEL[lang]}:\n{meta['title']}\n{url}")
+    return resp["id"]
+
+
+def subir_short(yt, story: dict, lang: str, video: Path, url_completo: str) -> None:
+    """Short gancho: privado y programado (publishAt) unas horas despues del episodio, con el enlace al completo."""
+    sh, meta = story["short"], story["youtube"][lang]
+    cuando = datetime.now(timezone.utc).replace(microsecond=0) + timedelta(hours=SHORT_HORAS)
+    titulo = sh["title"][lang][:100]
+    body = {
+        "snippet": {"title": titulo,
+                    "description": f"{titulo}\n\n{COMPLETO[lang]}: {url_completo}\n\n#Shorts {HASHTAG[lang]}"[:4900],
+                    "tags": limpiar_tags(["shorts"] + meta.get("tags", [])), "categoryId": "1",
+                    "defaultLanguage": YT_LANG.get(lang, lang), "defaultAudioLanguage": YT_LANG.get(lang, lang)},
+        "status": {"privacyStatus": "private", "publishAt": cuando.isoformat().replace("+00:00", "Z"),
+                   "selfDeclaredMadeForKids": True, "embeddable": True},
+    }
+    vid = subir(yt, body, video)
+    hora = cuando.astimezone(ZoneInfo("Europe/Madrid")).strftime("%H:%M")
+    print(f"Short programado en {CHANNEL[lang]} para las {hora} (Espana): https://youtube.com/shorts/{vid}")
+    telegram(f"🎬 Short programado en {CHANNEL[lang]} para las {hora}:\n{titulo}\nhttps://youtube.com/shorts/{vid}")
 
 
 if __name__ == "__main__":

@@ -3,6 +3,7 @@ import { AIThumb, Avatar, Banner, BrandProps, calculateThumb, CastProps, CastShe
 import { Catalog, CatalogBgs } from "./zibu/Catalog";
 import { calculateEpisode, Episode, EpisodeProps } from "./zibu/Episode";
 import { EpisodeV2 } from "./zibu/EpisodeV2";
+import { calculateShort, ShortV2 } from "./zibu/ShortV2";
 
 // Un episodio se elige con --props='{"episode":"ep001-lost-star","lang":"es"}'
 export const RemotionRoot: React.FC = () => {
@@ -21,6 +22,10 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="EpisodeV2" component={EpisodeV2} durationInFrames={300} fps={30} width={1920} height={1080}
         defaultProps={{ episode: "ep023-zibu-piglet-colorful-balloons", lang: "es" } satisfies EpisodeProps}
         calculateMetadata={calculateEpisode} />
+      {/* Short gancho vertical del episodio (build_episode.py --short): npx remotion render ShortV2 out/x-short.mp4 */}
+      <Composition id="ShortV2" component={ShortV2} durationInFrames={300} fps={30} width={1080} height={1920}
+        defaultProps={{ episode: "ep038-zibu-cheers-sad-mouse", lang: "es" } satisfies EpisodeProps}
+        calculateMetadata={calculateShort} />
       {/* Imagenes del canal: npx remotion still Banner out/banner-es.png --props='{"lang":"es"}' */}
       <Still id="Avatar" component={Avatar} width={800} height={800} defaultProps={{ lang: "en" } satisfies BrandProps} />
       <Still id="Banner" component={Banner} width={2560} height={1440} defaultProps={{ lang: "en" } satisfies BrandProps} />

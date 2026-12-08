@@ -67,6 +67,18 @@ jobs:
           git add stories/
           git commit -m "Guion: ${{ steps.pick.outputs.episode }}"
           git push
+      - name: Guion del Short gancho (si falla, hoy no hay Short; el episodio sale igual)
+        if: steps.pick.outputs.episode != ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EP: ${{ steps.pick.outputs.episode }}
+        run: |
+          git pull -q || true
+          python scripts/make_short.py "stories/$EP.json" || exit 0
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add stories/
+          git diff --cached --quiet || { git commit -m "Short: $EP" && git push; }
       - name: Imagen de IA para la miniatura (una para los 3 idiomas; si falla, la de siempre)
         if: steps.pick.outputs.episode != ''
         env:
@@ -161,6 +173,17 @@ jobs:
             THUMB=Thumbnail; [ -f "public/ep/$EP/thumb-ai.png" ] && THUMB=AIThumb
             npx remotion still $THUMB "out/$EP-${{ matrix.lang }}.png" --props="{\"episode\":\"$EP\",\"lang\":\"${{ matrix.lang }}\"}" --log=error
           fi
+      - name: Short gancho vertical (si falla, se sube solo el episodio)
+        continue-on-error: true
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          if ! python -c "import json,sys; sys.exit(0 if json.load(open(sys.argv[1],encoding='utf-8')).get('short') else 1)" "stories/$EP.json"; then
+            echo "Este guion no tiene Short"; exit 0
+          fi
+          python scripts/build_episode.py "stories/$EP.json" ${{ matrix.lang }} --short
+          npx remotion render ShortV2 "out/$EP-${{ matrix.lang }}-short.mp4" --props="{\"episode\":\"$EP\",\"lang\":\"${{ matrix.lang }}\"}" --log=error \
+            || rm -f "out/$EP-${{ matrix.lang }}-short.mp4"
       - name: Subir a YouTube
         if: github.event_name == 'schedule' || inputs.upload  # en el cron de GitHub los inputs son nulos (y nulo == false)
         env:
@@ -177,7 +200,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ${{ env.EP }}-${{ matrix.lang }}
-          path: out/${{ env.EP }}-${{ matrix.lang }}.*
+          path: |
+            out/${{ env.EP }}-${{ matrix.lang }}.*
+            out/${{ env.EP }}-${{ matrix.lang }}-short.mp4
           retention-days: 3
           if-no-files-found: ignore
 
