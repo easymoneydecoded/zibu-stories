@@ -1,0 +1,1385 @@
+{
+ "slug": "zibu-umbrella-apology",
+ "title": {
+  "en": "Zibu's Umbrella Apology",
+  "es": "Zibu y el paraguas de Elías"
+ },
+ "lesson": {
+  "en": "Saying sorry and making up when we make a mistake.",
+  "es": "Pedir perdón y reparar los errores con nuestros amigos."
+ },
+ "guest": {
+  "species": "elephant",
+  "name": {
+   "en": "Ellie",
+   "es": "Elías"
+  }
+ },
+ "thumb": {
+  "en": [
+   "OH NO!",
+   "THE UMBRELLA FELL!"
+  ],
+  "es": [
+   "¡OH NO!",
+   "¡EL PARAGUAS CAYÓ!"
+  ],
+  "scene": 2
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu Learns to Say Sorry! 🐘 Weather & Opposites for Toddlers | Zibu & Friends",
+   "description": "Oh no! Zibu accidentally knocks over Ellie the Elephant's favorite umbrella! ☔\nWatch Zibu learn how to say sorry and make things right with his friend.\nPlus, explore BIG and SMALL opposites with fun colorful umbrellas! 🐘✨\nPerfect for toddlers aged 2-6 to learn social skills and early concepts.\n#ZibuAndFriends #ToddlerLearning #SayingSorry #PreschoolCartoons #OppositesForKids",
+   "tags": [
+    "zibu and friends",
+    "saying sorry for kids",
+    "toddler learning videos",
+    "big and small opposites",
+    "social emotional learning",
+    "cartoons for toddlers",
+    "preschool show",
+    "elephant cartoon",
+    "umbrella story",
+    "learning opposites",
+    "kindness for kids",
+    "educational animation"
+   ]
+  },
+  "es": {
+   "title": "¡Zibu aprende a pedir perdón! 🐘 Opuestos Grande y Pequeño | Zibu y sus amigos",
+   "description": "¡Oh no! Zibu tira sin querer el paraguas de Elías el elefante. ☔\nAcompaña a Zibu mientras aprende a pedir perdón y reparar su error.\nAdemás, ¡aprenderemos sobre lo GRANDE y PEQUEÑO con coloridos paraguas! 🐘✨\nIdeal para niños de 2 a 6 años para aprender valores y conceptos básicos.\n#ZibuYSusAmigos #VideoEducativo #PedirPerdon #OpuestosParaNinos #CaricaturasInfantiles",
+   "tags": [
+    "zibu y sus amigos",
+    "pedir perdon para ninos",
+    "videos educativos para ninos",
+    "grande y pequeno opuestos",
+    "valores para ninos",
+    "caricaturas para preescolar",
+    "elefante caricatura",
+    "paraguas infantil",
+    "aprender opuestos",
+    "empatia infantil",
+    "videos para ninos pequeños",
+    "educacion emocional"
+   ]
+  }
+ },
+ "object": "umbrella",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Oh no! Ellie's umbrella fell down!",
+     "es": "¡Oh no! ¡El paraguas cayó!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us fix it?",
+     "es": "Amigo, ¿nos ayuda a arreglarlo?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go help our friends!",
+     "es": "¡Vamos a ayudar a nuestros amigos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "umbrella",
+     "x": 0.7,
+     "y": 0.6,
+     "color": "#1e90ff"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu's Umbrella Apology!",
+     "es": "¡Zibu y el paraguas de Elías!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "umbrella-surprise",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 1.2
+    }
+   ],
+   "props": [
+    {
+     "what": "umbrella",
+     "x": 0.7,
+     "y": 0.6,
+     "at": 2,
+     "color": "#1e90ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a bright, beautiful sunny day in the garden.",
+     "es": "Era un día hermoso y brillante en el jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! Here comes our friend Ellie!",
+     "es": "¡Mira, Lila! ¡Ahí viene nuestro amigo Elías!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Ellie the elephant walked in, holding a pretty blue umbrella!",
+     "es": "¡Elías el elefante llegó con un lindo paraguas azul!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Hello, Zibu! Hello, Lila! Look at my umbrella!",
+     "es": "¡Hola, Zibu! ¡Hola, Lila! ¡Miren mi paraguas!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Wow! It is so bright and blue!",
+     "es": "¡Guau! ¡Es tan brillante y azul!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I want to see! Yay, Ellie!",
+     "es": "¡Yo quiero ver! ¡Súper, Elías!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu was so excited, he ran very fast!",
+     "es": "¡Zibu estaba tan emocionado que corrió muy rápido!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.68
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Zibu, watch out!",
+     "es": "¡Zibu, cuidado!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh no! Bump! Zibu accidentally knocked into the umbrella!",
+     "es": "¡Oh, no! ¡Pum! ¡Zibu chocó sin querer con el paraguas!"
+    },
+    {
+     "who": "zibu",
+     "en": "Oopsie! Whoa!",
+     "es": "¡Ups! ¡Uy!",
+     "mood": "surprised",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "The umbrella dropped to the ground and folded backwards!",
+     "es": "¡El paraguas cayó al suelo y se dobló al revés!"
+    },
+    {
+     "who": "guest",
+     "en": "Oh dear! My umbrella!",
+     "es": "¡Oh, cielos! ¡Mi paraguas!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Oh no, Zibu... look what happened.",
+     "es": "Oh no, Zibu... mira lo que pasó.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "id": "feeling-sorry",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.68
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "umbrella",
+     "x": 0.72,
+     "y": 0.7,
+     "at": 0,
+     "color": "#1e90ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ellie looked down at the broken umbrella. He felt very sad.",
+     "es": "Elías miró el paraguas roto. Se sentía muy triste."
+    },
+    {
+     "who": "guest",
+     "en": "My lovely blue umbrella... it's all bent.",
+     "es": "Mi lindo paraguas azul... está todo doblado.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Poor Ellie...",
+     "es": "Pobre Elías...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu stopped and looked at his friend.",
+     "es": "Zibu se detuvo y miró a su amigo.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.62
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Oh... I was running too fast.",
+     "es": "Oh... estaba corriendo demasiado rápido.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu realized he made a mistake.",
+     "es": "Zibu se dio cuenta de que cometió un error."
+    },
+    {
+     "who": "zibu",
+     "en": "I didn't mean to do that...",
+     "es": "No fue mi intención hacer eso...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu stepped forward gently to talk to Ellie.",
+     "es": "Zibu dio un paso al frente despacito para hablar con Elías.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.66
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "I'm so sorry, Ellie... I was careless.",
+     "es": "Lo siento mucho, Elías... Fui descuidado.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for saying sorry, Zibu.",
+     "es": "Gracias por pedir perdón, Zibu.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "It's good to say sorry when we make a mistake.",
+     "es": "Es bueno pedir perdón cuando cometemos un error.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Can I help you fix it, Ellie?",
+     "es": "¿Puedo ayudarte a arreglarlo, Elías?",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Yes, please! Let's try together!",
+     "es": "¡Sí, por favor! ¡Vamos a intentarlo juntos!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "trying-to-fix",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "umbrella",
+     "x": 0.35,
+     "y": 0.65,
+     "at": 1,
+     "color": "#3366CC"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Everyone walked up the hill to fix the little umbrella.",
+     "es": "Todos subieron a la colina para arreglar el paraguas.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Let me try... push... pull...",
+     "es": "Déjame intentar... empujar... jalar...",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu pulled gently on the bent handle.",
+     "es": "Zibu jaló despacito del mango doblado."
+    },
+    {
+     "who": "lila",
+     "en": "Be gentle, Zibu!",
+     "es": "¡Con cuidado, Zibu!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! It moved a tiny bit!",
+     "es": "¡Mira! ¡Se movió un poquitito!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Oh! You are helping so nicely, Zibu!",
+     "es": "¡Oh! ¡Me estás ayudando mucho, Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The little blue umbrella opened just a tiny squeeze.",
+     "es": "El paraguas azul se abrió solo un poquitito."
+    },
+    {
+     "who": "zibu",
+     "en": "Huff... puff... but it's still stuck!",
+     "es": "Uff... puff... ¡pero sigue atascado!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Hmm, it needs a bigger helper to open!",
+     "es": "Mmm, ¡necesita una ayuda más grande para abrirse!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I can help with my trunk!",
+     "es": "¡Yo puedo ayudar con mi trompa!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Ellie reached out her gentle trunk to help.",
+     "es": "Elías acercó su suave trompa para ayudar."
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Together we can do it!",
+     "es": "¡Sí! ¡Juntos podemos lograrlo!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Good friends always help each other!",
+     "es": "¡Los buenos amigos siempre se ayudan!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Fixing mistakes takes patience and good friends.",
+     "es": "Arreglar los errores requiere paciencia y buenos amigos.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-opposites",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "umbrella",
+     "x": 0.3,
+     "y": 0.65,
+     "at": 0,
+     "color": "#3366CC"
+    },
+    {
+     "what": "umbrella",
+     "x": 0.8,
+     "y": 0.5,
+     "at": 1,
+     "color": "#FFCC00"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Ellie brought out another umbrella to show the friends!",
+     "es": "¡Elías sacó otro paraguas para mostrárselo a sus amigos!"
+    },
+    {
+     "who": "guest",
+     "en": "Look! I have a giant umbrella too!",
+     "es": "¡Miren! ¡También tengo un paraguas gigante!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Wow! That umbrella is huge!",
+     "es": "¡Guau! ¡Ese paraguas es enorme!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Ellie's umbrella is very BIG!",
+     "es": "¡El paraguas de Elías es muy GRANDE!",
+     "show": {
+      "en": "BIG",
+      "es": "GRANDE",
+      "color": "#FF8C00"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "So big! BIG!",
+     "es": "¡Tan grande! ¡GRANDE!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "guest",
+     "en": "And Zibu's umbrella is...",
+     "es": "Y el paraguas de Zibu es...",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "It's SMALL!",
+     "es": "¡Es PEQUEÑO!",
+     "mood": "happy",
+     "show": {
+      "en": "SMALL",
+      "es": "PEQUEÑO",
+      "color": "#1E90FF"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "That's right! One umbrella is big, and one is small!",
+     "es": "¡Así es! ¡Un paraguas es grande y otro es pequeño!"
+    },
+    {
+     "who": "zibu",
+     "en": "Big... and small! Yay!",
+     "es": "¡Grande... y pequeño! ¡Sí!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "My big umbrella keeps us safe from sun and rain!",
+     "es": "¡Mi paraguas grande nos protege del sol y la lluvia!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Now let's help the small umbrella!",
+     "es": "¡Ahora ayudemos al paraguas pequeño!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! I want to fix it for Ellie!",
+     "es": "¡Sí! ¡Quiero arreglarlo para Elías!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Zibu! Let's pop it open together!",
+     "es": "¡Gracias, Zibu! ¡Vamos a abrirlo juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "All three friends got ready to open the small blue umbrella.",
+     "es": "Los tres amigos se prepararon para abrir el pequeño paraguas azul.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "making-it-right",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "umbrella",
+     "x": 0.35,
+     "y": 0.6,
+     "at": 0,
+     "color": "#1e88e5"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the friendly forest, the three friends held the small blue umbrella together.",
+     "es": "En el bonito bosque, los tres amigos sostuvieron juntos el pequeño paraguas azul."
+    },
+    {
+     "who": "zibu",
+     "en": "Okay... one, two, three... push!",
+     "es": "¡Muy bien... uno, dos, tres... empujen!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Push together! You can do it!",
+     "es": "¡Empujen juntos! ¡Ustedes pueden!"
+    },
+    {
+     "who": "guest",
+     "en": "Pop! Look! It opened!",
+     "es": "¡Pum! ¡Miren! ¡Se abrió!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Click! The small umbrella popped back into shape!",
+     "es": "¡Clic! ¡El pequeño paraguas volvió a su forma!"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! It's fixed! It's round and pretty again!",
+     "es": "¡Sí! ¡Está arreglado! ¡Volvió a ser redondo y bonito!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Great job, Zibu! You fixed Ellie's umbrella!",
+     "es": "¡Buen trabajo, Zibu! ¡Arreglaste el paraguas de Elías!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Oh, thank you, Zibu! I am so happy!",
+     "es": "¡Oh, gracias, Zibu! ¡Estoy muy feliz!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "I'm sorry I bumped into it before, Ellie.",
+     "es": "Disculpa que lo tropecé antes, Elías.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "It's okay, Zibu! You said sorry and you helped me fix it.",
+     "es": "¡Está bien, Zibu! Pediste perdón y me ayudaste a arreglarlo.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Ellie gave Zibu a sweet, gentle hug with his trunk.",
+     "es": "Elías le dio a Zibu un abrazo suave con su trompa."
+    },
+    {
+     "who": "lila",
+     "en": "Now both umbrellas are ready!",
+     "es": "¡Ahora los dos paraguas están listos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! The big one and the small one!",
+     "es": "¡Sí! ¡El grande y el pequeño!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu felt super happy inside because he made things right.",
+     "es": "Zibu se sintió muy feliz por dentro porque arregló su error.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sharing-umbrella",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "umbrella",
+     "x": 0.5,
+     "y": 0.35,
+     "at": 0,
+     "color": "#1e88e5"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun was warm in the forest, but the friends wanted to play together.",
+     "es": "El sol estaba tibiecito en el bosque, pero los amigos querían jugar juntos."
+    },
+    {
+     "who": "guest",
+     "en": "Come here, everyone! The big umbrella is so big!",
+     "es": "¡Vengan aquí, todos! ¡El paraguas grande es muy grande!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Can we all fit under it?",
+     "es": "¿Podemos caber todos debajo?",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Let's check! One, two, three... step inside!",
+     "es": "¡Vamos a ver! Uno, dos, tres... ¡entren!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.52
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Ellie stood close together under the cozy shade.",
+     "es": "Zibu, Lila y Elías se pusieron muy juntos bajo la sombrita."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! We all fit! It's like a little house!",
+     "es": "¡Miren! ¡Sí cabemos! ¡Es como una casita!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Tee-hee! A cozy umbrella house!",
+     "es": "¡Ji, ji! ¡Una casita paraguas!",
+     "mood": "laugh"
+    },
+    {
+     "who": "guest",
+     "en": "I love sharing with my good friends!",
+     "es": "¡Me encanta compartir con mis buenos amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "All three friends held hands and giggled under the umbrella.",
+     "es": "Los tres amigos se tomaron de las manos y se rieron bajo el paraguas."
+    },
+    {
+     "who": "zibu",
+     "en": "I'm so glad we are happy together, Ellie.",
+     "es": "Me alegra mucho que estemos felices juntos, Elías.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Me too, Zibu! Saying sorry makes friends happy!",
+     "es": "¡A mí también, Zibu! ¡Pedir perdón hace felices a los amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Hooray for fixing mistakes!",
+     "es": "¡Viva! ¡Arreglamos los errores!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "Hooray! Friends forever!",
+     "es": "¡Viva! ¡Amigos para siempre!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "They shared warm smiles, knowing that love and sorry fix everything.",
+     "es": "Compartieron sonrisas bonitas, sabiendo que el perdón lo arregla todo.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "lesson-learned",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "umbrella",
+     "x": 0.82,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The warm sunset covered the garden in golden light.",
+     "es": "El cálido atardecer cubrió el jardín con luz dorada."
+    },
+    {
+     "who": "zibu",
+     "en": "I feel so happy now, Ellie!",
+     "es": "¡Me siento muy feliz ahora, Elías!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Me too, Zibu! My umbrella is happy too!",
+     "es": "¡Yo también, Zibu! ¡Mi paraguas también está feliz!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I'm sorry I bumped into it before.",
+     "es": "Siento mucho haberlo golpeado antes.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "It is okay! You said sorry and helped me fix it!",
+     "es": "¡Está bien! ¡Dijiste perdón y me ayudaste a arreglarlo!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "When we make mistakes, saying sorry helps so much!",
+     "es": "Cuando cometemos errores, ¡pedir perdón ayuda mucho!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "That's right! Saying sorry shows our friends that we care.",
+     "es": "¡Así es! Pedir perdón les demuestra a nuestros amigos que nos importan."
+    },
+    {
+     "who": "narrator",
+     "en": "And fixing things together brings back big happy smiles.",
+     "es": "Y arreglar las cosas juntos devuelve las grandes sonrisas.",
+     "show": {
+      "en": "SAYING SORRY",
+      "es": "PEDIR PERDÓN",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Can I give you a big hug, Ellie?",
+     "es": "¿Puedo darte un gran abrazo, Elías?",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Yes! A big, gentle elephant hug!",
+     "es": "¡Sí! ¡Un gran y suave abrazo de elefante!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Wait for me! Group hug!",
+     "es": "¡Espérenme! ¡Abrazo grupal!",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "All three friends shared a warm and cozy hug.",
+     "es": "Los tres amigos se dieron un abrazo cálido y acogedor."
+    },
+    {
+     "who": "zibu",
+     "en": "Goodbye, Ellie! Thank you for playing with us!",
+     "es": "¡Adiós, Elías! ¡Gracias por jugar con nosotros!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Goodbye, Zibu! Goodbye, Lila!",
+     "es": "¡Adiós, Zibu! ¡Adiós, Lila!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "See you next time, little friends! Bye-bye!",
+     "es": "¡Nos vemos la próxima vez, amiguitos! ¡Adiós!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "umbrella",
+     "x": 0.8,
+     "y": 0.6,
+     "at": 0,
+     "color": "#1E90FF"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When you make a mistake, do not hide!",
+     "es": "Si un error cometiste al jugar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Saying sorry brings back joy inside!",
+     "es": "¡Pedir perdón todo va a arreglar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Fixing things together with a smile,",
+     "es": "Reparar las cosas con amor,"
+    },
+    {
+     "who": "narrator",
+     "en": "Makes us happy for a long long while!",
+     "es": "¡Nos devuelve siempre lo mejor!"
+    },
+    {
+     "who": "zibu",
+     "en": "I ran too fast and bumped your blue umbrella!",
+     "es": "Corrí muy rápido y tiré el paraguas,",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "You said you're sorry to our friendly fellow!",
+     "es": "Le dijiste lo siento a nuestro amigo,",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We pushed it together until it popped,",
+     "es": "Lo empujamos juntos hasta arreglarlo,",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And then the sad feelings quickly stopped!",
+     "es": "¡Y con un gran abrazo a celebrarlo!",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "When you make a mistake, do not hide!",
+     "es": "Si un error cometiste al jugar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Saying sorry brings back joy inside!",
+     "es": "¡Pedir perdón todo va a arreglar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Fixing things together with a smile,",
+     "es": "Reparar las cosas con amor,"
+    },
+    {
+     "who": "narrator",
+     "en": "Makes us happy for a long long while!",
+     "es": "¡Nos devuelve siempre lo mejor!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "When you make a mistake, do not hide!",
+     "es": "Si un error cometiste al jugar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Saying sorry brings back joy inside!",
+     "es": "¡Pedir perdón todo va a arreglar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Fixing things together with a smile,",
+     "es": "Reparar las cosas con amor,"
+    },
+    {
+     "who": "narrator",
+     "en": "Makes us happy for a long long while!",
+     "es": "¡Nos devuelve siempre lo mejor!"
+    },
+    {
+     "who": "zibu",
+     "en": "A big umbrella and a small one too!",
+     "es": "¡El paraguas grande y el chiquito!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "We share with friends in everything we do!",
+     "es": "¡Compartir con amigos es bonito!",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Saying sorry makes our hearts feel light,",
+     "es": "Decir lo siento nos llena de paz,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "And fixing things makes everything bright!",
+     "es": "¡Y jugar juntos nos gusta mucho más!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "When you make a mistake, do not hide!",
+     "es": "Si un error cometiste al jugar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Saying sorry brings back joy inside!",
+     "es": "¡Pedir perdón todo va a arreglar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Fixing things together with a smile,",
+     "es": "Reparar las cosas con amor,"
+    },
+    {
+     "who": "narrator",
+     "en": "Makes us happy for a long long while!",
+     "es": "¡Nos devuelve siempre lo mejor!"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you friends! I love my umbrella!",
+     "es": "¡Gracias amigos! ¡Amo mi paraguas!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who came to visit the garden?",
+     "es": "¿Quién vino a visitar el jardín?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Ellie the elephant!",
+     "es": "¡Elías el elefante!",
+     "show": {
+      "en": "Ellie",
+      "es": "Elías"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What color was Ellie's small umbrella?",
+     "es": "¿De qué color era el paraguas pequeño de Elías?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Blue!",
+     "es": "¡Azul!",
+     "show": {
+      "en": "Blue",
+      "es": "Azul",
+      "color": "#1E90FF"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did Zibu say when he bumped into it?",
+     "es": "¿Qué dijo Zibu cuando chocó con el paraguas?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "I'm sorry!",
+     "es": "¡Lo siento!",
+     "show": {
+      "en": "I'm sorry",
+      "es": "Lo siento"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many umbrellas did Ellie have?",
+     "es": "¿Cuántos paraguas tenía Elías?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Two umbrellas!",
+     "es": "¡Dos paraguas!",
+     "show": {
+      "en": "2",
+      "es": "2"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did Zibu do after saying sorry?",
+     "es": "¿Qué hizo Zibu después de pedir perdón?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "I helped fix it!",
+     "es": "¡Ayudé a arreglarlo!",
+     "show": {
+      "en": "Help",
+      "es": "Ayudar"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Let me hear you clap your hands two times!",
+     "es": "¡Quiero escucharlos aplaudir dos veces!"
+    },
+    {
+     "who": "zibu",
+     "en": "One... two!",
+     "es": "¡Uno... dos!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! That was great!",
+     "es": "¡Sí! ¡Eso fue genial!",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "We love clapping with you!",
+     "es": "¡Nos encanta aplaudir con ustedes!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Saying sorry and making up when we make a mistake.",
+     "es": "Pedir perdón y reparar los errores con nuestros amigos."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "umbrella",
+     "x": 0.8,
+     "y": 0.6,
+     "at": 0,
+     "color": "#1E90FF"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "pause": 14,
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Move your ears and wiggle around!",
+     "es": "¡Muevan las orejas y a bailar!",
+     "pause": 10,
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Nos vemos la próxima, amigos!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "pause": 3,
+     "action": "wave"
+    }
+   ]
+  }
+ ],
+ "id": "ep039-zibu-umbrella-apology"
+}
