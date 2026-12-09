@@ -1381,5 +1381,140 @@
    ]
   }
  ],
- "id": "ep039-zibu-umbrella-apology"
+ "id": "ep039-zibu-umbrella-apology",
+ "short": {
+  "title": {
+   "en": "Oh no! Ellie's umbrella is broken! ☂️",
+   "es": "¡Oh no! ¡El paraguas de Elías se rompió! ☂️"
+  },
+  "question": {
+   "en": "Can Zibu fix Ellie's umbrella?",
+   "es": "¿Podrá Zibu arreglar el paraguas de Elías?"
+  },
+  "scenes": [
+   {
+    "id": "short-0",
+    "bg": "garden",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "lila",
+      "x": 0.5
+     },
+     {
+      "who": "guest",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "umbrella",
+      "x": 0.5,
+      "y": 0.35,
+      "at": 0,
+      "color": "#1E88E5",
+      "anim": "bounce"
+     }
+    ],
+    "lines": [
+     {
+      "who": "zibu",
+      "mood": "surprised",
+      "action": "bigjump",
+      "en": "Oh no! Ellie's blue umbrella is broken!",
+      "es": "¡Oh no! ¡El paraguas azul de Elías se rompió!"
+     },
+     {
+      "who": "zibu",
+      "mood": "sad",
+      "action": "shake",
+      "en": "I ran too fast and bumped into it!",
+      "es": "¡Corrí muy rápido y lo tropecé!"
+     },
+     {
+      "who": "lila",
+      "mood": "surprised",
+      "action": "wave",
+      "en": "Look! It folded all backwards!",
+      "es": "¡Miren! ¡Se dobló todo al revés!"
+     },
+     {
+      "who": "guest",
+      "mood": "sad",
+      "en": "My poor blue umbrella...",
+      "es": "Mi pobre paraguas azul..."
+     }
+    ]
+   },
+   {
+    "id": "short-1",
+    "bg": "hill",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "lila",
+      "x": 0.5
+     },
+     {
+      "who": "guest",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "umbrella",
+      "x": 0.5,
+      "y": 0.35,
+      "at": 0,
+      "color": "#1E88E5",
+      "anim": "float"
+     }
+    ],
+    "lines": [
+     {
+      "who": "zibu",
+      "mood": "happy",
+      "action": "jump",
+      "en": "Can you help us fix it?",
+      "es": "Amigo, ¿nos ayudas a arreglarlo?"
+     },
+     {
+      "who": "narrator",
+      "mood": "happy",
+      "en": "Zibu pulled hard on the handle!",
+      "es": "¡Zibu jaló muy fuerte del mango!"
+     },
+     {
+      "who": "zibu",
+      "mood": "laugh",
+      "action": "spin",
+      "en": "Whoa! It popped me up high!",
+      "es": "¡Uy! ¡Me lanzó muy alto!"
+     },
+     {
+      "who": "lila",
+      "mood": "laugh",
+      "action": "jump",
+      "en": "Tee-hee! That didn't work at all!",
+      "es": "¡Ji, ji! ¡Eso no funcionó para nada!"
+     },
+     {
+      "who": "guest",
+      "mood": "scared",
+      "action": "shake",
+      "en": "Oh no, it is still stuck!",
+      "es": "¡Oh no, sigue atascado!"
+     }
+    ]
+   }
+  ]
+ }
 }
