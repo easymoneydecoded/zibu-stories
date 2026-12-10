@@ -1,0 +1,29 @@
+name: Zibu - descripcion de los canales
+
+# Lee o pone la descripcion de cada canal (scripts/channel_description.py). Solo a mano.
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: 'leer o poner (poner usa public/branding/descripcion-<lang>.txt)'
+        default: 'leer'
+      langs:
+        description: 'Idiomas separados por comas'
+        default: 'es,pt,en'
+
+jobs:
+  descripcion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install google-api-python-client google-auth requests
+      - env:
+          YT_CLIENT_ID:     ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_EN:    ${{ secrets.YT_REFRESH_EN }}
+          YT_REFRESH_ES:    ${{ secrets.YT_REFRESH_ES }}
+          YT_REFRESH_PT:    ${{ secrets.YT_REFRESH_PT }}
+        run: python scripts/channel_description.py "${{ inputs.accion }}" "${{ inputs.langs }}"
