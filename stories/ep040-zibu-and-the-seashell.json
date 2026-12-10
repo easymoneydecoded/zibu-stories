@@ -1,0 +1,1379 @@
+{
+ "slug": "zibu-and-the-seashell",
+ "title": {
+  "en": "Zibu and the Calm Seashell",
+  "es": "Zibu y la caracola tranquila"
+ },
+ "lesson": {
+  "en": "Taking deep breaths helps us calm down when we feel angry.",
+  "es": "Respirar profundo nos ayuda a calmarnos cuando sentimos enojo."
+ },
+ "guest": {
+  "species": "bear",
+  "name": {
+   "en": "Bruno",
+   "es": "Bruno"
+  }
+ },
+ "thumb": {
+  "en": [
+   "OH NO!",
+   "THE SHELL ROLLS!"
+  ],
+  "es": [
+   "¡CUIDADO!",
+   "¡LA CONCHA RUEDA!"
+  ],
+  "scene": 4
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Calm Seashell 🐚 Learn to Calm Down When Angry | Kids Emotional Learning",
+   "description": "Bruno the Bear finds a special seashell, but when it drops and rolls away, he starts to feel very angry! 🐚 Zibu and Lila help Bruno take slow, deep breaths to feel peaceful again. 🐻 Children discover how to identify feelings like HAPPY, SAD, and SURPRISED, and learn healthy ways to calm down. Perfect social-emotional learning for toddlers and preschoolers aged 2 to 6. ❤️\n\n#ZibuAndFriends #CalmDown #EmotionsForKids #PreschoolCartoons #SocialEmotionalLearning",
+   "tags": [
+    "zibu and friends",
+    "calm down for kids",
+    "angry toddler",
+    "emotions for children",
+    "deep breaths for kids",
+    "happy sad surprised",
+    "bear cartoon",
+    "preschool feelings",
+    "social emotional learning",
+    "educational cartoons",
+    "kids calm down song",
+    "toddler mindfulness"
+   ]
+  },
+  "es": {
+   "title": "Zibu y la caracola tranquila 🐚 Aprende a calmarte cuando te enojas | Videos para niños",
+   "description": "¡Bruno el oso encuentra una linda caracola marina, pero cuando se le cae se enoja muchísimo! 🐚 Zibu y Lila le enseñan a respirar profundo para encontrar la calma. 🐻 Los niños aprenderán a reconocer emociones como FELIZ, TRISTE y SORPRENDIDO mientras descubren cómo manejar el enojo de forma positiva. Ideal para niños de 2 a 6 años. ❤️\n\n#ZibuYSusAmigos #AprenderAControlarElEnojo #EmocionesParaNiños #CaricaturasEducativas #EducacionEmocional",
+   "tags": [
+    "zibu y sus amigos",
+    "calmar el enojo",
+    "emociones para niños",
+    "respirar profundo",
+    "feliz triste sorprendido",
+    "oso bruno",
+    "dibujos animados educativos",
+    "preescolar valores",
+    "aprender a calmarse",
+    "videos para niños en español",
+    "inteligencia emocional niños",
+    "cuento infantil"
+   ]
+  }
+ },
+ "object": "shell",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Oh no, the seashell is rolling away!",
+     "es": "¡Cuidado, la caracola está rodando muy rápido!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, help Bruno take a deep breath!",
+     "es": "¡Amigo, ayuda a Bruno a respirar!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's stop it together!",
+     "es": "¡Vamos a detenerla juntos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.68,
+     "y": 0.62,
+     "color": "#FFE4B5"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Calm Seashell!",
+     "es": "¡Zibu y la caracola tranquila!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "brunos-seashell-trouble",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.38
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.68,
+     "y": 0.85,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a sunny day at the beach! The sand was warm and bright.",
+     "es": "¡Era un día soleado en la playa! La arena estaba tibia y brillante."
+    },
+    {
+     "who": "guest",
+     "en": "Look, Zibu! Look, Lila! I found a seashell!",
+     "es": "¡Miren, Zibu! ¡Mira, Lila! ¡Encontré una caracola!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Ooh! It's so pretty, Bruno!",
+     "es": "¡Ohhh! ¡Es muy bonita, Bruno!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "It looks like a little swirl!",
+     "es": "¡Parece un pequeño espiral!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "I want to show you... oops!",
+     "es": "Se las quiero mostrar... ¡uy!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh no! Bruno's big paws slipped, and the seashell fell into the sand!",
+     "es": "¡Oh, no! ¡Las patitas de Bruno resbalaron y la caracola cayó a la arena!"
+    },
+    {
+     "who": "guest",
+     "en": "Grrr! No, no, no!",
+     "es": "¡Grrr! ¡No, no, no!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno clenched his paws. His face felt hot and angry.",
+     "es": "Bruno apretó sus patas. Su carita se sentía caliente y enojada."
+    },
+    {
+     "who": "guest",
+     "en": "I dropped it! I am so mad!",
+     "es": "¡Se me cayó! ¡Estoy muy enojado!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "It's okay, Bruno! We can help!",
+     "es": "¡Está bien, Bruno! ¡Te podemos ayudar!",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.58
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Yes, don't worry! Accidents happen!",
+     "es": "¡Sí, no te preocupes! ¡Los accidentes pasan!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Hmph... but I feel like stomping!",
+     "es": "Mmm... ¡pero tengo ganas de pisotear!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno was very upset. What could his friends do?",
+     "es": "Bruno estaba muy molesto. ¿Qué podrían hacer sus amigos?",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "breathing-by-the-shore",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.45
+    },
+    {
+     "who": "lila",
+     "x": 0.58
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.68,
+     "y": 0.85,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lila stepped closer to Bruno with a gentle smile.",
+     "es": "Lila se acercó a Bruno con una sonrisa tierna."
+    },
+    {
+     "who": "lila",
+     "en": "Bruno, let's breathe together. Like the gentle waves.",
+     "es": "Bruno, respiremos juntos. Como las suaves olas.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Breathe? Like the waves?",
+     "es": "¿Respirar? ¿Como las olas?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Breathe in slowly through your nose... in, in, in...",
+     "es": "¡Sí! Respira hondo por la nariz... adentro, adentro...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila took a deep breath. Bruno tried to do the same.",
+     "es": "Lila respiró profundo. Bruno intentó hacer lo mismo."
+    },
+    {
+     "who": "zibu",
+     "en": "And now blow it out softly... whooosh...",
+     "es": "Y ahora sopla suavecito... fuuuush...",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Whoooosh...",
+     "es": "Fuuuush...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno blew the air out like a gentle sea breeze.",
+     "es": "Bruno sopló el aire como una suave brisa marina."
+    },
+    {
+     "who": "lila",
+     "en": "One more time! Deep breath in... and blow it out...",
+     "es": "¡Una vez más! Aire adentro... y sopla afuera...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno's shoulders relaxed. His angry frown melted away.",
+     "es": "Los hombros de Bruno se relajaron. Su ceño enojado desapareció."
+    },
+    {
+     "who": "guest",
+     "en": "My tummy feels soft now. I am not angry anymore!",
+     "es": "Mi pancita se siente suave ahora. ¡Ya no estoy enojado!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Now you can pick up your seashell slowly!",
+     "es": "¡Hurra! ¡Ahora puedes levantar tu caracola despacito!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Look! Gently... very gently!",
+     "es": "¡Miren! Despacito... ¡muy despacito!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno scooped up the shell with calm, gentle paws.",
+     "es": "Bruno levantó la caracola con patitas tranquilas y suaves.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "the-rolling-shell",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.68,
+     "y": 0.62,
+     "at": 0,
+     "until": 7,
+     "color": "#FFE4B5"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The three friends walked up the sunny, grassy hill.",
+     "es": "Los tres amigos subieron la colina soleada y verde.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.25
+      },
+      {
+       "who": "lila",
+       "to": 0.45
+      },
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Look! The breeze feels so fresh up here!",
+     "es": "¡Miren! ¡La brisa se siente tan fresca aquí arriba!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Can we listen to the seashell again, Bruno?",
+     "es": "¿Podemos escuchar la caracola otra vez, Bruno?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! Hold it like this... and...",
+     "es": "¡Sí! La sostenemos así... y...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh, no! Whoosh! The seashell slipped away!",
+     "es": "¡Oh, no! ¡Fiuuu! ¡La caracola se resbaló!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh my! It's rolling down the hill!",
+     "es": "¡Ay, no! ¡Va rodando por la colina!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Roll, roll, roll... away went the shell!",
+     "es": "Rueda, rueda, rueda... ¡se fue la caracola!"
+    },
+    {
+     "who": "guest",
+     "en": "Grrr! My shell! I want to stomp!",
+     "es": "¡Grrr! ¡Mi caracola! ¡Quiero pisotear!",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Wait, Bruno! Remember our calm breath!",
+     "es": "¡Espera, Bruno! ¡Recuerda nuestra respiración tranquila!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Breathe in slowly with me... like the gentle tide.",
+     "es": "Respira despacito conmigo... como la marea suave.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Inhale... and... blow out soft air...",
+     "es": "Tomo aire... y... soplo despacito...",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "That's it! Your paws are soft again!",
+     "es": "¡Eso es! ¡Tus patitas ya están suaves otra vez!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno took a deep breath, and his angry grumble melted away.",
+     "es": "Bruno respiró hondo, y su queja enojada desapareció.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-our-feelings",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu smiled warmly at his big friend Bruno.",
+     "es": "Zibu le sonrió con cariño a su gran amigo Bruno."
+    },
+    {
+     "who": "zibu",
+     "en": "Bruno, it is okay to feel big feelings!",
+     "es": "¡Bruno, está bien sentir emociones grandes!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "When the shell slipped... I felt SURPRISED!",
+     "es": "Cuando la caracola se resbaló... ¡me sentí SORPRENDIDO!",
+     "mood": "surprised",
+     "show": {
+      "en": "SURPRISED",
+      "es": "SORPRENDIDO",
+      "color": "#FFA500"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Accidents can surprise anyone!",
+     "es": "¡Sí! ¡Los accidentes nos pueden sorprender a todos!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "And then... I felt SAD!",
+     "es": "Y después... ¡me sentí TRISTE!",
+     "mood": "sad",
+     "show": {
+      "en": "SAD",
+      "es": "TRISTE",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Feeling sad is okay, too. But now?",
+     "es": "Sentirse triste también está bien. ¿Pero ahora?",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno took three big, quiet breaths. One... two... three...",
+     "es": "Bruno tomó tres respiraciones grandes y suaves. Una... dos... tres..."
+    },
+    {
+     "who": "guest",
+     "en": "Now... my tummy feels all peaceful!",
+     "es": "Ahora... ¡mi pancita se siente muy tranquila!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Hooray! Now you feel HAPPY!",
+     "es": "¡Hurra! ¡Ahora te sientes FELIZ!",
+     "mood": "happy",
+     "action": "bigjump",
+     "show": {
+      "en": "HAPPY",
+      "es": "FELIZ",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "I do! I feel happy and ready!",
+     "es": "¡Sí! ¡Me siento feliz y listo!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Come on, friends! Let's find your seashell together!",
+     "es": "¡Vamos, amigos! ¡Busquemos tu caracola juntos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Calm and happy, the friends followed the gentle path down.",
+     "es": "Tranquilos y felices, los amigos siguieron el caminito hacia abajo.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      },
+      {
+       "who": "lila",
+       "to": 0.6
+      },
+      {
+       "who": "guest",
+       "to": 0.8
+      }
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "rescued-at-the-river",
+   "bg": "river",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.35
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.8,
+     "y": 0.78,
+     "at": 0,
+     "until": 7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The friends arrived at the sparkling riverbank.",
+     "es": "Los amigos llegaron a la orilla del río brillante."
+    },
+    {
+     "who": "lila",
+     "en": "Look over there! In the soft green grass!",
+     "es": "¡Miren allá! ¡En el pasto verde y suave!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Is that... your seashell, Bruno?",
+     "es": "¿Esa es... tu caracola, Bruno?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "It is! My seashell is safe!",
+     "es": "¡Sí es! ¡Mi caracola está a salvo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno wanted to rush, but he remembered to breathe.",
+     "es": "Bruno quería correr, pero recordó respirar profundo."
+    },
+    {
+     "who": "guest",
+     "en": "Slow steps... nice and gentle...",
+     "es": "Pasitos lentos... despacito y suave...",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Very slowly, Bruno lifted the shell with calm paws.",
+     "es": "Muy despacio, Bruno levantó la caracola con patitas tranquilas."
+    },
+    {
+     "who": "guest",
+     "en": "I got it! Safe and sound!",
+     "es": "¡La tengo! ¡Sana y salva!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Hooray! You stayed so calm, Bruno!",
+     "es": "¡Hurra! ¡Mantuviste la calma, Bruno!",
+     "mood": "happy",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Deep breaths really work wonders!",
+     "es": "¡Respirar profundo de verdad ayuda mucho!",
+     "mood": "happy",
+     "action": "bigjump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Yes! When I am calm, I can do everything better!",
+     "es": "¡Sí! ¡Cuando estoy tranquilo, puedo hacer todo mejor!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for helping me, best friends!",
+     "es": "¡Gracias por ayudarme, mejores amigos!",
+     "mood": "laugh",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Let's take it to the garden to listen together!",
+     "es": "¡Vamos al jardín a escucharla juntos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Happy and peaceful, the friends walked back side by side.",
+     "es": "Felices y tranquilos, los amigos regresaron juntos.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 1.1
+      },
+      {
+       "who": "lila",
+       "to": 1.1
+      },
+      {
+       "who": "zibu",
+       "to": 1.1
+      }
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sharing-the-ocean-sound",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.72
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.72,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the sunny garden, the flowers danced in the breeze.",
+     "es": "En el jardín soleado, las flores bailaban con la brisa."
+    },
+    {
+     "who": "guest",
+     "en": "Now I can listen to the ocean song!",
+     "es": "¡Ahora puedo escuchar la canción del mar!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno held the seashell gently against his ear.",
+     "es": "Bruno sostuvo la caracola suavemente contra su oreja."
+    },
+    {
+     "who": "guest",
+     "en": "Ooh... shhh... it sounds like gentle waves!",
+     "es": "¡Oh... shhh... suena como olas suaves!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can I listen too, Bruno? Please?",
+     "es": "¿Puedo escuchar yo también, Bruno? ¿Por favor?",
+     "mood": "happy",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Of course! Here you go, Zibu!",
+     "es": "¡Claro que sí! ¡Aquí tienes, Zibu!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Bruno passed the shell with great, gentle care.",
+     "es": "Bruno le pasó la caracola con mucho, mucho cuidado."
+    },
+    {
+     "who": "zibu",
+     "en": "Whoosh... whoosh... It makes my heart feel so quiet!",
+     "es": "¡Fiuuu... fiuuu... Hace que mi corazón se sienta tan tranquilo!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "My turn! May I hear the quiet song?",
+     "es": "¡Mi turno! ¿Puedo escuchar la canción suave?",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Here, Lila! Listen softly!",
+     "es": "¡Toma, Lila! ¡Escucha despacito!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Lila closed her eyes and smiled with pure joy.",
+     "es": "Lila cerró los ojos y sonrió con pura alegría."
+    },
+    {
+     "who": "lila",
+     "en": "It sounds like a warm, sleepy whisper.",
+     "es": "Suena como un susurro tibio y soñoliento.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Sharing our calm shell makes me so happy!",
+     "es": "¡Compartir nuestra caracola tranquila me hace muy feliz!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "We are all calm and peaceful together!",
+     "es": "¡Todos estamos tranquilos y en paz juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "The friends sat close, enjoying the sweet, quiet sound.",
+     "es": "Los amigos se sentaron juntos, disfrutando del sonido suave y tranquilo.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sunset-peace",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.68
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.45,
+     "y": 0.8,
+     "at": 0,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "As golden light covered the garden, Bruno held the seashell close with gentle paws.",
+     "es": "Mientras la luz dorada cubría el jardín, Bruno sostuvo la caracola cerca con patitas suaves."
+    },
+    {
+     "who": "zibu",
+     "en": "The sunset is so pretty! Look at those bright colors!",
+     "es": "¡El atardecer es muy bonito! ¡Miren esos colores brillantes!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "It is like a warm hug from the sky...",
+     "es": "Es como un abrazo calientito del cielo...",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Hold the shell tight, Bruno. It feels so peaceful now!",
+     "es": "Sujeta la caracola fuerte, Bruno. ¡Ahora se siente muy en paz!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The narrator explained that whenever we feel angry, taking deep, slow breaths always helps us find our calm.",
+     "es": "El narrador explicó que siempre que sentimos enojo, respirar profundo y lento nos ayuda a encontrar la calma.",
+     "pause": 1.0
+    },
+    {
+     "who": "guest",
+     "en": "In... and out... Ahhh, I feel so relaxed!",
+     "es": "Adentro... y afuera... ¡Ah, me siento muy relajado!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Taking deep breaths is our secret superpower!",
+     "es": "¡Respirar profundo es nuestro superpoder secreto!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Whenever we are upset, we can always calm down.",
+     "es": "¡Sí! Siempre que estamos molestos, podemos calmarnos.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The little friends stood together under the evening sky, feeling safe and happy.",
+     "es": "Los amiguitos se quedaron juntos bajo el cielo de la tarde, sintiéndose seguros y felices."
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, my sweet friends, for helping me today!",
+     "es": "¡Gracias, mis dulces amigos, por ayudarme hoy!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "We love playing with you, Bruno!",
+     "es": "¡Nos encanta jugar contigo, Bruno!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Goodbye, seashell! See you tomorrow!",
+     "es": "¡Adiós, caracola! ¡Hasta mañana!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Bruno waved goodbye, feeling peaceful and happy.",
+     "es": "Zibu, Lila y Bruno se despidieron con la mano, sintiéndose en paz y felices.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": -0.2
+      },
+      {
+       "who": "lila",
+       "to": 1.2
+      },
+      {
+       "who": "guest",
+       "to": -0.3
+      }
+     ],
+     "pause": 1.5
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Breathe in deep and feel so bright,",
+     "es": "Respira hondo y siente paz,"
+    },
+    {
+     "who": "narrator",
+     "en": "Let it out and feel just right!",
+     "es": "Saca el aire y ya verás."
+    },
+    {
+     "who": "narrator",
+     "en": "When big feelings come your way,",
+     "es": "Cuando enojos vengan hoy,"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a breath and happy stay!",
+     "es": "¡Respira hondo y contento estoy!"
+    },
+    {
+     "who": "zibu",
+     "en": "Smell the flower, in, in, in...",
+     "es": " hueles flor, uno, dos, tres..."
+    },
+    {
+     "who": "lila",
+     "en": "Blow the candle out again!",
+     "es": "Sopla la vela otra vez."
+    },
+    {
+     "who": "zibu",
+     "en": "Calm your tummy, soft and slow,",
+     "es": "Calma tu pancita así,"
+    },
+    {
+     "who": "lila",
+     "en": "Happy feelings start to glow!",
+     "es": "¡Sonríe para mí y para ti!"
+    },
+    {
+     "who": "narrator",
+     "en": "Breathe in deep and feel so bright,",
+     "es": "Respira hondo y siente paz,"
+    },
+    {
+     "who": "narrator",
+     "en": "Let it out and feel just right!",
+     "es": "Saca el aire y ya verás."
+    },
+    {
+     "who": "narrator",
+     "en": "When big feelings come your way,",
+     "es": "Cuando enojos vengan hoy,"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a breath and happy stay!",
+     "es": "¡Respira hondo y contento estoy!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Otra vez! ¡Canten con nosotros!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Breathe in deep and feel so bright,",
+     "es": "Respira hondo y siente paz,"
+    },
+    {
+     "who": "narrator",
+     "en": "Let it out and feel just right!",
+     "es": "Saca el aire y ya verás."
+    },
+    {
+     "who": "narrator",
+     "en": "When big feelings come your way,",
+     "es": "Cuando enojos vengan hoy,"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a breath and happy stay!",
+     "es": "¡Respira hondo y contento estoy!"
+    },
+    {
+     "who": "zibu",
+     "en": "Smell the flower, in, in, in...",
+     "es": " hueles flor, uno, dos, tres..."
+    },
+    {
+     "who": "lila",
+     "en": "Blow the candle out again!",
+     "es": "Sopla la vela otra vez."
+    },
+    {
+     "who": "zibu",
+     "en": "Calm your tummy, soft and slow,",
+     "es": "Calma tu pancita así,"
+    },
+    {
+     "who": "lila",
+     "en": "Happy feelings start to glow!",
+     "es": "¡Sonríe para mí y para ti!"
+    },
+    {
+     "who": "narrator",
+     "en": "Breathe in deep and feel so bright,",
+     "es": "Respira hondo y siente paz,"
+    },
+    {
+     "who": "narrator",
+     "en": "Let it out and feel just right!",
+     "es": "Saca el aire y ya verás."
+    },
+    {
+     "who": "narrator",
+     "en": "When big feelings come your way,",
+     "es": "Cuando enojos vengan hoy,"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a breath and happy stay!",
+     "es": "¡Respira hondo y contento estoy!"
+    },
+    {
+     "who": "guest",
+     "en": "I love singing our calm song!",
+     "es": "¡Me encanta cantar nuestra canción!",
+     "action": "spin"
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 0,
+     "anim": "float"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Te gustó el cuento? ¡Vamos a recordarlo juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "What did Bruno find on the sandy beach?",
+     "es": "¿Qué encontró Bruno en la arena de la playa?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "A seashell!",
+     "es": "¡Una caracola!",
+     "show": {
+      "en": "Seashell",
+      "es": "Caracola",
+      "color": "#ffaa00"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did the seashell roll down?",
+     "es": "¿A dónde rodó la caracola?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Down the hill!",
+     "es": "¡Por la colina abajo!",
+     "show": {
+      "en": "Hill",
+      "es": "Colina",
+      "color": "#00aa55"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many deep breaths did Bruno take to calm down?",
+     "es": "¿Cuántas respiraciones profundas hizo Bruno para calmarse?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Three breaths!",
+     "es": "¡Tres respiraciones!",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#0088ff"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did they find the shell safe at last?",
+     "es": "¿Dónde encontraron la caracola al final?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "By the riverbank!",
+     "es": "¡En la orilla del río!",
+     "show": {
+      "en": "River",
+      "es": "Río",
+      "color": "#00bbff"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What sound did the shell make?",
+     "es": "¿Qué sonido hacía la caracola?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Gentle waves!",
+     "es": "¡Olas suaves!",
+     "show": {
+      "en": "Waves",
+      "es": "Olas",
+      "color": "#ff6699"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's take three calm breaths with us, friends!",
+     "es": "¡Demos tres respiraciones tranquilas con nosotros, amigos!"
+    },
+    {
+     "who": "lila",
+     "en": "Breathe in...",
+     "es": "Inhala..."
+    },
+    {
+     "who": "zibu",
+     "en": "And blow out!",
+     "es": "¡Y exhala!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Taking deep breaths helps us calm down when we feel angry.",
+     "es": "Respirar profundo nos ayuda a calmarnos cuando sentimos enojo."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "My paws love to dance in the sunset breeze!",
+     "es": "¡A mis patitas les encanta bailar con la brisa del atardecer!",
+     "action": "jump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep040-zibu-and-the-seashell"
+}
