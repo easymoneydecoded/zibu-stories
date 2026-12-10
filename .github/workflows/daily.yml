@@ -108,6 +108,7 @@ jobs:
           path: |
             public/ep/${{ steps.pick.outputs.episode }}/thumb-ai.png
             public/ep/${{ steps.pick.outputs.episode }}/thumb-ai-*.png
+            public/ep/${{ steps.pick.outputs.episode }}/thumb-guion.json
           retention-days: 3
           if-no-files-found: ignore
 

@@ -21,6 +21,7 @@ BASE = Path(__file__).resolve().parent.parent
 MODELS = [m for m in (os.getenv("AI_THUMB_MODEL"), "gemini-3.1-flash-image", "gemini-2.5-flash-image",
                       "gemini-3-pro-image") if m]
 BG = {"garden": "a sunny flower garden with soft green hills", "forest": "a friendly bright forest clearing",
+      "beach": "a sunny sandy beach with gentle blue waves", "room": "a cozy colorful children's room",
       "river": "a sparkling blue river bank with stepping stones", "hill": "a grassy hill top under a big sky",
       "sky": "a soft sky with fluffy clouds", "house": "a cozy colorful living room"}
 TIME = {"day": "bright daylight", "sunset": "warm golden sunset light", "night": "a magical night with glowing stars"}
@@ -36,6 +37,70 @@ def key() -> str | None:
     return k or None
 
 
+# Cada episodio usa un encuadre distinto (rota con el numero de episodio) y el titulo alterna izquierda/derecha,
+# para que en "videos sugeridos" las miniaturas no parezcan la misma foto (10-dic: todas eran "corren hacia el objeto")
+ENCUADRES = [
+    "CLOSE-UP: the character who has the problem is VERY BIG in the foreground (head and body fill a third of the image), "
+    "its face showing the key emotion clearly; the other two are smaller behind, reacting",
+    "OBJECT HERO: the main object is big near the center, caught in the exact moment of what happens to it; the three "
+    "characters around it react, each with a DIFFERENT emotion",
+    "FACE TO FACE: two characters face each other in medium shot at the key moment of the problem (one has the "
+    "problem, the other comforts, helps or explains); the third peeks in from the side",
+    "WIDE ACTION: the three characters in a dynamic diagonal scene inside the setting (chasing, slipping, reaching, "
+    "hiding), seen from a low angle, with depth",
+    "LOOK!: one character in the foreground, seen from behind or in three-quarter view, points at or gasps at what is "
+    "happening a little further away, where the other characters and the object show the problem",
+]
+
+
+def encuadre(story: dict) -> tuple[str, str]:
+    import re
+    n = int((re.match(r"ep(\d+)", story["id"]) or [0, 0])[1])
+    return ENCUADRES[n % len(ENCUADRES)], ("left", "right")[n % 2]
+
+
+def guion(story: dict) -> dict:
+    """Gemini (gratis) lee el cuento y describe la miniatura: el momento clave, el lugar real de esa escena, las
+    emociones y donde va cada uno segun el encuadre que toca. Si falla, {} y se usa la descripcion generica."""
+    k = env_key("GEMINI_API_KEY")
+    if not k:
+        return {}
+    comp, lado = encuadre(story)
+    escenas = "\n".join(f"[{i}] place={sc.get('bg')} {sc.get('time')}: " + " | ".join(ln.get("en", "") for ln in sc.get("lines", []))
+                        for i, sc in enumerate(story["scenes"]) if sc.get("type") in (None, "hook"))
+    guest = story["guest"].get("species") or story["guest"]["id"]
+    texto = (
+        "You design the YouTube thumbnail of one episode of a preschool cartoon. Characters: Zibu (round blue monster), "
+        f"Lila (pink bunny) and {story['guest']['name']['en']} the {guest}. Main object: {story.get('object') or 'none'}.\n"
+        f"Thumbnail title (already decided, the image must match it): {' '.join(story.get('thumb', {}).get('en', []))}\n"
+        f"Lesson: {story.get('lesson', {}).get('en', '')}\nStory scenes:\n{escenas}\n\n"
+        "Pick the single most intriguing moment of the PROBLEM (never the happy ending), the one that makes a child "
+        "want to know what happens next and that matches the title. Describe it so an illustrator can draw it.\n"
+        f"Mandatory framing: {comp}. The title goes in the upper-{lado} corner, so that corner must be only sky.\n"
+        "Return ONLY JSON: {\"scene\": index of that scene, \"moment\": \"one vivid sentence: exactly what is happening, "
+        "faithful to the story\", \"setting\": \"the place of THAT scene (same place as its place= tag) with 2-3 concrete "
+        "details from the story and the light\", \"emotions\": \"the expression and pose of each of the three characters, "
+        "different from each other\", \"layout\": \"where each character and the object are in the image following the "
+        "mandatory framing\"}")
+    body = {"contents": [{"parts": [{"text": texto}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.8}}
+    for model in ("gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"):
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                              params={"key": k}, json=body, timeout=120)
+            if r.status_code != 200:
+                continue
+            g = json.loads("".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]))
+            if all(g.get(c) for c in ("moment", "setting", "emotions", "layout")):
+                g["comp"], g["lado"] = comp, lado
+                print(f"   . guion de la miniatura ({model}): {g['moment'][:140]}")
+                return g
+        except (requests.RequestException, KeyError, IndexError, ValueError):
+            continue
+    print("   ! sin guion de Gemini: miniatura con la descripcion generica")
+    return {}
+
+
 def prompt(story: dict) -> str:
     guest = story["guest"].get("species") or story["guest"]["id"]
     name = story["guest"]["name"]["en"]
@@ -49,6 +114,27 @@ def prompt(story: dict) -> str:
     if story.get("object"):   # estilo nuevo: un solo objeto por episodio (nombre en ingles)
         from generate_story import OBJETOS
         props = [OBJETOS.get(story["object"], story["object"])]
+    g = story.get("_guion") or {}
+    if g:
+        lado = g["lado"]
+        return (
+            "Create a YouTube thumbnail image, 16:9 landscape, for a preschool cartoon (children aged 2-5).\n"
+            f"Episode: \"{story['title']['en']}\".\n"
+            f"Characters, EXACTLY as in the reference image (same shapes, colors, eyes and proportions, flat 2D cartoon "
+            f"style with soft shading): Zibu (round blue monster with big eyes and a yellow ball antenna), Lila (pink "
+            f"bunny with a purple bow) and {name} the {guest}. Do not redesign them and do not add new characters. "
+            "The reference image only shows what they look like: do NOT copy its layout, its poses or its row of "
+            "characters.\n"
+            f"Story object: {', '.join(props[:3]) or 'none'}, with its normal natural proportions.\n"
+            f"THE MOMENT TO SHOW: {g['moment']}\n"
+            f"Setting: {g['setting']}. A full, rich, detailed landscape, never a plain background.\n"
+            f"Emotions and poses: {g['emotions']}\n"
+            f"Framing: {g['comp']}.\nLayout: {g['layout']}\n"
+            f"Leave the upper-{lado} area (about 40% wide, 35% tall) as plain sky or soft wall with nothing important: "
+            "a title is added there later. Faces large and very expressive, readable at a small size. Bright, "
+            "saturated, cheerful colors, soft glow and depth, high contrast. The image will be cropped to 16:9: keep "
+            "every important element (the object, faces, ears, antenna) away from the top and bottom 10% of the image.\n"
+            "ABSOLUTELY NO text, letters, numbers, logos or watermarks anywhere in the image.")
     return (
         "Create a YouTube thumbnail image, 16:9 landscape, for a preschool cartoon (children aged 2-5).\n"
         f"Episode: \"{story['title']['en']}\". Exciting moment: {hook}\n"
@@ -209,7 +295,7 @@ def verify(img: bytes, lines: list[str]) -> bool:
     return False
 
 
-def colocar(img, pega):
+def colocar(img, pega, lado: str = "left"):
     """Busca donde pegar el titulo (arriba, mitad izquierda) tapando lo minimo: solo cielo y nubes, no el sol, ni
     antenas, ni personajes, ni el objeto. Prueba varias posiciones y tamanos y se queda con el mas grande que tape
     poco; si nada queda limpio, el que menos tape."""
@@ -226,7 +312,9 @@ def colocar(img, pega):
         a = alfa.load()
         opacos = [(i, j) for j in range(alfa.height) for i in range(alfa.width) if a[i, j] > 60]
         for y in range(12, 200, 12):
-            for x in range(20, 700 - w if 700 - w > 20 else 21, 16):
+            xs = range(20, 700 - w if 700 - w > 20 else 21, 16) if lado == "left" else \
+                range(max(580, 1260 - w - 680), 1261 - w, 16)
+            for x in xs:
                 tapa = sum(not libre[min(179, y // 4 + j)][min(319, x // 4 + i)] for i, j in opacos) / max(1, len(opacos))
                 nota = tapa + y / 4000          # a igualdad, mas arriba
                 if mejor is None or nota < mejor[0]:
@@ -260,7 +348,7 @@ def texted(story: dict, base: Path, langs=("es", "pt", "en"), tries: int = 2) ->
                 continue
             pega = pega.crop(caja)
             img = Image.open(base).convert("RGBA").resize((1280, 720))
-            pega, pos = colocar(img, pega)
+            pega, pos = colocar(img, pega, (story.get("_guion") or {}).get("lado", "left"))
             img.alpha_composite(pega, pos)
             buf = io.BytesIO()
             img.convert("RGB").save(buf, "PNG")
@@ -276,7 +364,7 @@ def ref_v2(story: dict) -> Path:
     para que la IA pinte a los personajes y el objeto tal cual salen en el video."""
     from PIL import Image
     v2 = BASE / "public" / "v2"
-    idx = int(story.get("thumb", {}).get("scene", 2))
+    idx = int((story.get("_guion") or {}).get("scene", story.get("thumb", {}).get("scene", 2)))
     sc = story["scenes"][min(max(idx, 0), len(story["scenes"]) - 1)]
     fondo = next((v2 / "bg" / f"{n}.png" for n in (f"{sc.get('bg')}-{sc.get('time')}", f"{sc.get('bg')}-day")
                   if (v2 / "bg" / f"{n}.png").exists()), v2 / "bg" / "garden-day.png")
@@ -301,6 +389,11 @@ def ref_v2(story: dict) -> Path:
 
 def generate(story_path: str) -> Path | None:
     story = json.loads(Path(story_path).read_text(encoding="utf-8"))
+    story["_guion"] = guion(story)
+    if story["_guion"]:   # lo necesita el job de PT (--text pt) para poner el titulo en el mismo lado
+        out = BASE / "public" / "ep" / story["id"] / "thumb-guion.json"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(story["_guion"], ensure_ascii=False, indent=1), encoding="utf-8")
     guest = story["guest"].get("species") or story["guest"]["id"]
     ref = ref_v2(story) if story.get("style") == "v2" else BASE / "public" / "ref" / f"cast-{guest}.png"
     if ref.exists() and (hecho := openai(story, ref)):
@@ -341,6 +434,8 @@ if __name__ == "__main__":
     if len(sys.argv) > 3 and sys.argv[2] == "--text":
         st = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
         b = BASE / "public" / "ep" / st["id"] / "thumb-ai.png"
+        gj = b.parent / "thumb-guion.json"
+        st["_guion"] = json.loads(gj.read_text(encoding="utf-8")) if gj.exists() else {}
         if b.exists():
             texted(st, b, langs=(sys.argv[3],))
     else:

@@ -261,9 +261,10 @@ Return ONLY JSON:
 {{"slug": "kebab-case, 2-4 words", "title": {{"en", "es"}}, "lesson": {{"en", "es"}},
  "guest": {{"species": "{species}", "name": {{"en", "es"}}}},
  "thumb": {{"en": [2 very short lines for the thumbnail, max 20 characters each, complete and grammatical], "es": [2 very short lines, max 20 characters each], "scene": index of the most exciting story scene, where something HAPPENS to the object (1-based position in the full episode, the title scene is 0)}},
-   The thumbnail text tells the ACTION or the problem with emotion, like a cry of surprise, NEVER just the name of
-   the object or of the lesson: good "OH NO!" + "THE KITE FLEW!", "WHERE IS" + "THE GIFT?", "CATCH THE" + "BALL!";
-   bad "THE WATERING CAN!", "SHAPES GIFT".
+   The thumbnail text tells the ACTION or the problem with emotion, NEVER just the name of the object or of the
+   lesson: good "MILO IS" + "SO SAD!", "WHO ATE" + "THE COOKIE?", "BRUNO IS" + "ANGRY!", "CATCH THE" + "BALL!",
+   "WHERE IS" + "THE GIFT?"; bad "THE WATERING CAN!", "SHAPES GIFT". Do NOT start with "OH NO" (almost every
+   episode already did): name the feeling, ask the question or shout the action of THIS story.
  "youtube": {{"en": {{"title": "max 90 chars, with an emoji, says what kids learn", "description": "5-8 lines with emojis: what happens and what kids learn, ages 2-6, ends with 3-5 hashtags", "tags": [10-14 tags]}}, "es": {{same in Spanish}}}},
  "hook": {{"en": [2 or 3 very short lines], "es": [same in Spanish], "scene": index (0-based) in "story" of the most exciting scene}}:
    the first seconds of the video, before the title. They decide if children keep watching (most leave in the
