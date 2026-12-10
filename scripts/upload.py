@@ -49,8 +49,11 @@ def limpiar_tags(tags: list[str], limite: int = 450) -> list[str]:
 def telegram(text: str) -> None:
     token, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
     if token and chat:
-        requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=30,
-                      data={"chat_id": chat, "text": text, "disable_web_page_preview": "true"})
+        try:  # un fallo de red del aviso no debe tumbar la subida (9-dic: el Short EN no se subio por esto)
+            requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=30,
+                          data={"chat_id": chat, "text": text, "disable_web_page_preview": "true"})
+        except requests.RequestException as e:
+            print(f"   ! aviso de Telegram no enviado: {e}")
 
 
 def youtube(lang: str):
