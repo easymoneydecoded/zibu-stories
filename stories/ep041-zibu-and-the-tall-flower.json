@@ -1399,5 +1399,129 @@
    ]
   }
  ],
- "id": "ep041-zibu-and-the-tall-flower"
+ "id": "ep041-zibu-and-the-tall-flower",
+ "short": {
+  "title": {
+   "en": "Oh no! The flower is too high! 🌸",
+   "es": "¡Oh no! ¡La flor está muy alta! 🌸"
+  },
+  "question": {
+   "en": "Can Zibu wait nicely for his turn?",
+   "es": "¿Podrá Zibu esperar su turno con calma?"
+  },
+  "scenes": [
+   {
+    "id": "short-0",
+    "bg": "hill",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.25
+     },
+     {
+      "who": "guest",
+      "x": 0.75
+     }
+    ],
+    "props": [
+     {
+      "what": "flower",
+      "x": 0.75,
+      "y": 0.3,
+      "at": 0,
+      "color": "#FFD700",
+      "anim": "bounce"
+     }
+    ],
+    "lines": [
+     {
+      "who": "zibu",
+      "mood": "surprised",
+      "action": "bigjump",
+      "en": "Oh no! Gina's flower is way too high up!",
+      "es": "¡Oh no! ¡La flor de Gina está muy arriba!"
+     },
+     {
+      "who": "zibu",
+      "mood": "happy",
+      "action": "wave",
+      "en": "Look! I want to smell it right now!",
+      "es": "¡Miren! ¡Quiero olerla ya mismo!"
+     },
+     {
+      "who": "guest",
+      "mood": "happy",
+      "en": "Wait a moment, Zibu! I am still smelling it.",
+      "es": "¡Espera un momento, Zibu! Todavía la estoy oliendo."
+     },
+     {
+      "who": "zibu",
+      "mood": "scared",
+      "action": "jump",
+      "en": "I cannot wait! Watch me jump super high!",
+      "es": "¡No puedo esperar! ¡Mírenme saltar súper alto!"
+     }
+    ]
+   },
+   {
+    "id": "short-1",
+    "bg": "hill",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "lila",
+      "x": 0.5
+     },
+     {
+      "who": "guest",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "flower",
+      "x": 0.82,
+      "y": 0.3,
+      "at": 0,
+      "color": "#FFD700",
+      "anim": "bounce"
+     }
+    ],
+    "lines": [
+     {
+      "who": "zibu",
+      "mood": "sad",
+      "action": "shake",
+      "en": "Whoops! I jumped and tumbled into the grass!",
+      "es": "¡Ups! ¡Salté y me caí en el césped!"
+     },
+     {
+      "who": "lila",
+      "mood": "laugh",
+      "action": "spin",
+      "en": "Silly Zibu! Waiting your turn is much safer!",
+      "es": "¡Qué gracioso, Zibu! ¡Esperar tu turno es mejor!"
+     },
+     {
+      "who": "narrator",
+      "mood": "happy",
+      "en": "Zibu really wants to smell that sweet yellow flower!",
+      "es": "¡Zibu de verdad quiere oler esa dulce flor amarilla!"
+     },
+     {
+      "who": "lila",
+      "mood": "surprised",
+      "action": "wave",
+      "en": "Can you help Zibu learn to wait calmly?",
+      "es": "¿Nos ayudas a enseñarle a Zibu a esperar con calma?"
+     }
+    ]
+   }
+  ]
+ }
 }
