@@ -1,0 +1,1403 @@
+{
+ "slug": "zibu-and-the-tall-flower",
+ "title": {
+  "en": "Zibu and the Tall Flower",
+  "es": "Zibu y la flor alta"
+ },
+ "lesson": {
+  "en": "Be patient and wait for your turn.",
+  "es": "Ten paciencia y espera tu turno."
+ },
+ "guest": {
+  "species": "giraffe",
+  "name": {
+   "en": "Gina",
+   "es": "Gina"
+  }
+ },
+ "thumb": {
+  "en": [
+   "WAIT YOUR",
+   "TURN, ZIBU!"
+  ],
+  "es": [
+   "¡ESPERA TU",
+   "TURNO, ZIBU!"
+  ],
+  "scene": 3
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu Learns to Wait His Turn! 🌸 Count 1 to 5 with Gina Giraffe",
+   "description": "Gina the Giraffe is smelling a pretty flower on top of the hill! 🌸\nZibu is excited and wants to smell the flower right now!\nCan Zibu learn to be patient and wait his turn with Lila's help? 🦒\nJoin Zibu as we count 1 to 5 colorful flowers along the way! 🔢\nGreat educational video for toddlers and preschoolers aged 2 to 6.\n#ZibuAndFriends #WaitYourTurn #LearnToCount #PreschoolLearning",
+   "tags": [
+    "zibu and friends",
+    "kids animation",
+    "wait your turn",
+    "patience for kids",
+    "learn counting 1 to 5",
+    "counting for toddlers",
+    "giraffe for kids",
+    "nursery stories",
+    "toddler learning video",
+    "social emotional learning",
+    "cartoons for 2 year olds"
+   ]
+  },
+  "es": {
+   "title": "¡Zibu aprende a esperar su turno! 🌸 Cuenta del 1 al 5 con Gina",
+   "description": "¡Gina la Jirafa está oliendo una linda flor en la colina! 🌸\nZibu está muy emocionado y quiere oler la flor de inmediato.\n¿Podrá Zibu aprender a tener paciencia y esperar su turno con Lila? 🦒\n¡Acompaña a Zibu a contar 5 hermosas flores en el bosque! 🔢\nVideo educativo perfecto para niños pequeños de 2 a 6 años.\n#ZibuYSusAmigos #EsperarElTurno #AprenderAContar #EducacionPreescolar",
+   "tags": [
+    "zibu y sus amigos",
+    "animacion infantil",
+    "esperar el turno",
+    "paciencia para niños",
+    "aprender a contar 1 al 5",
+    "numeros para niños",
+    "jirafa para niños",
+    "cuentos infantiles",
+    "videos para ninos de 2 a 6 anos",
+    "aprendizaje socioemocional",
+    "caricaturas educativas"
+   ]
+  }
+ },
+ "object": "flower",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Look! Gina has a pretty flower!",
+     "es": "¡Mira! ¡Gina tiene una linda flor!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Zibu wants to smell it now!",
+     "es": "¡Zibu quiere olerla ya mismo!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help Zibu wait nicely?",
+     "es": "¿Nos ayudas a esperar con calma?",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.75,
+     "y": 0.5,
+     "color": "#FFD700"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Tall Flower!",
+     "es": "¡Zibu y la flor alta!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "gina-and-the-flower",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "guest",
+     "x": 0.7
+    },
+    {
+     "who": "zibu",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.75,
+     "y": 0.5,
+     "at": 0,
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a bright, sunny day on the big hill.",
+     "es": "Era un día brillante y soleado en la gran colina."
+    },
+    {
+     "who": "guest",
+     "en": "Mmm... what a lovely yellow flower!",
+     "es": "Mmm... ¡qué flor tan amarilla y bonita!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Gina the Giraffe was happily smelling the tall flower.",
+     "es": "Gina la Jirafa estaba oliendo alegremente la flor alta."
+    },
+    {
+     "who": "zibu",
+     "en": "Wow! Look at that tall yellow flower!",
+     "es": "¡Guao! ¡Mira esa flor alta y amarilla!",
+     "mood": "surprised",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "I want to smell it too! Me first! Me first!",
+     "es": "¡Yo también quiero olerla! ¡Primero yo! ¡Primero yo!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu ran up fast and tried to reach the flower right away!",
+     "es": "¡Zibu corrió rápido e intentó alcanzar la flor de inmediato!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Oh! Wait a little bit, Zibu. I am still smelling it.",
+     "es": "¡Oh! Espera un poquito, Zibu. Todavía la estoy oliendo.",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "But... but I want my turn right now!",
+     "es": "Pero... ¡pero yo quiero mi turno ahora mismo!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu was so excited, but Gina was taking her turn.",
+     "es": "Zibu estaba muy emocionado, pero Gina estaba en su turno."
+    },
+    {
+     "who": "zibu",
+     "en": "Can I smell it please, Gina?",
+     "es": "¿Puedo olerla por favor, Gina?",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "In just a moment, Zibu! I am almost done.",
+     "es": "¡En un momento, Zibu! Casi termino.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember, Zibu! It is good to ask politely and wait for your turn.",
+     "es": "¡Recuerda, Zibu! Es bueno pedir con amabilidad y esperar tu turno."
+    },
+    {
+     "who": "zibu",
+     "en": "Okay... I am trying to wait!",
+     "es": "Está bien... ¡estoy intentando esperar!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "learning-to-wait",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.75,
+     "y": 0.5,
+     "at": 0,
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu was trying to wait, but it was so hard!",
+     "es": "Zibu estaba intentando esperar, ¡pero era muy difícil!"
+    },
+    {
+     "who": "zibu",
+     "en": "Hop, hop, hop! Is it my turn yet?",
+     "es": "¡Salto, salto, salto! ¿Ya es mi turno?",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Look! Lila came hopping up the hill.",
+     "es": "¡Mira! Lila llegó saltando a la colina.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.15
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Hello, friends! Zibu, why are you jumping around?",
+     "es": "¡Hola, amigos! Zibu, ¿por qué estás saltando tanto?",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "I am waiting for the tall flower! But waiting is tough!",
+     "es": "¡Estoy esperando la flor alta! ¡Pero esperar es difícil!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Waiting can be tricky, Zibu. But taking turns is important!",
+     "es": "Esperar puede ser difícil, Zibu. ¡Pero turnarse es importante!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! When we take turns, everyone gets to enjoy it!",
+     "es": "¡Sí! Cuando nos turnamos, ¡todos podemos disfrutarla!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Waiting your turn makes playing together super fun!",
+     "es": "¡Esperar tu turno hace que jugar juntos sea muy divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Really? How do I wait without getting restless?",
+     "es": "¿De verdad? ¿Cómo espero sin ponerme inquieto?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Take a deep breath! Breathe in... and breathe out...",
+     "es": "¡Toma una respiración profunda! Inhala... y exhala...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu took a big, deep breath.",
+     "es": "Zibu tomó una respiración grande y profunda."
+    },
+    {
+     "who": "zibu",
+     "en": "Ahhh... That feels better! I can wait calmly.",
+     "es": "¡Ahhh... eso se siente mejor! Puedo esperar con calma.",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for being patient, Zibu!",
+     "es": "¡Gracias por ser paciente, Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Waiting with a calm heart makes waiting much easier!",
+     "es": "¡Esperar con un corazón tranquilo hace que todo sea más fácil!"
+    }
+   ]
+  },
+  {
+   "id": "counting-flowers",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.1
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.45,
+     "y": 0.65,
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The three friends walk into the colorful forest.",
+     "es": "Los tres amigos caminan por el bosque lleno de colores.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      },
+      {
+       "who": "lila",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Look! A row of pretty flowers!",
+     "es": "¡Miren! ¡Una fila de florcitas bonitas!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's count them while we wait!",
+     "es": "¡Vamos a contarlas mientras esperamos!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I love counting! Let's start!",
+     "es": "¡Me encanta contar! ¡Empecemos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "One!",
+     "es": "¡Uno!",
+     "mood": "happy",
+     "show": {
+      "en": "1",
+      "es": "1",
+      "color": "#FF4081"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Two!",
+     "es": "¡Dos!",
+     "mood": "happy",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#7C4DFF"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Three!",
+     "es": "¡Tres!",
+     "mood": "happy",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#00BCD4"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Four!",
+     "es": "¡Cuatro!",
+     "mood": "happy",
+     "show": {
+      "en": "4",
+      "es": "4",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Five! Five bright flowers!",
+     "es": "¡Cinco! ¡Cinco flores brillantes!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#FFC107"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Counting together made waiting so much fun!",
+     "es": "¡Contar juntos hizo que esperar fuera muy divertido!"
+    },
+    {
+     "who": "guest",
+     "en": "You are very good at waiting, Zibu.",
+     "es": "Eres muy bueno esperando, Zibu.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Thank you, Gina! It is easy with friends!",
+     "es": "¡Gracias, Gina! ¡Es fácil con amigos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Now, where are they going next?",
+     "es": "Ahora, ¿a dónde irán?",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "garden-flower-turn",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.55,
+     "y": 0.55,
+     "at": 1,
+     "color": "#FF0000"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, they head down into the sunny garden.",
+     "es": "Luego, bajan al soleado jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at that grand red flower!",
+     "es": "¡Miren esa gran flor roja!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Oh! It looks so sweet!",
+     "es": "¡Oh! ¡Se ve tan dulce!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila wants to smell the big red flower.",
+     "es": "Lila quiere oler la gran flor roja."
+    },
+    {
+     "who": "lila",
+     "en": "Zibu... may I smell it first, please?",
+     "es": "Zibu... ¿puedo olerla primero, por favor?",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu wants a turn too, but he remembers to be patient.",
+     "es": "Zibu también quiere su turno, pero recuerda tener paciencia."
+    },
+    {
+     "who": "zibu",
+     "en": "Yes, Lila! You can go first!",
+     "es": "¡Sí, Lila! ¡Tú puedes ir primero!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu takes a happy step back.",
+     "es": "Zibu da un paso atrás muy contento.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.15
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Thank you, Zibu! That is so kind.",
+     "es": "¡Gracias, Zibu! Eso es muy amable.",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.48
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Sniff... sniff... Mmm, it smells amazing!",
+     "es": "Snif... snif... ¡Mmm, huele de maravilla!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Great job waiting for your turn, Zibu!",
+     "es": "¡Buen trabajo esperando tu turno, Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Waiting is easy when we share!",
+     "es": "¡Esperar es fácil cuando compartimos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu is learning that taking turns makes everyone happy.",
+     "es": "Zibu está aprendiendo que turnarse nos hace felices a todos.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "zibus-turn",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.75,
+     "y": 0.4,
+     "at": 0,
+     "color": "#FF4500"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Sunset painted the garden in beautiful orange light.",
+     "es": "El atardecer pintó el jardín con una hermosa luz naranja."
+    },
+    {
+     "who": "lila",
+     "en": "Mmm... this red flower smells so sweet!",
+     "es": "¡Mmm... esta flor roja huele muy dulce!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "I am finished now! It is your turn, Zibu!",
+     "es": "¡Ya terminé! ¡Es tu turno, Zibu!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      },
+      {
+       "who": "lila",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Is it really my turn now?",
+     "es": "¡Súper! ¿De verdad es mi turno ahora?",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Yes, Zibu! You waited so nicely!",
+     "es": "¡Sí, Zibu! ¡Esperaste muy bien!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Gina gently bent her long neck to lower the flower.",
+     "es": "Gina dobló su largo cuello para bajar la flor con cuidado."
+    },
+    {
+     "who": "guest",
+     "en": "Here you go, Zibu! Can you reach it now?",
+     "es": "¡Aquí tienes, Zibu! ¿Puedes alcanzarla ahora?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Sniff... sniff... Oh, it smells like sweet strawberries!",
+     "es": "Snif... snif... ¡Oh, huele a fresas dulces!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu felt so glad that he waited for his turn.",
+     "es": "Zibu se sintió muy feliz de haber esperado su turno."
+    },
+    {
+     "who": "zibu",
+     "en": "Waiting was worth it! I love this flower!",
+     "es": "¡Valió la pena esperar! ¡Me encanta esta flor!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "You were so patient, Zibu!",
+     "es": "¡Fuiste muy paciente, Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Taking turns makes everyone happy!",
+     "es": "¡Turnarse nos hace felices a todos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Waiting can be hard, but taking turns brings big smiles!",
+     "es": "Esperar puede ser difícil, ¡pero turnarse trae grandes sonrisas!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "night-blooming-flower",
+   "bg": "garden",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.55,
+     "y": 0.6,
+     "at": 0,
+     "color": "#9370DB"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Night came to the garden, and stars twinkled above.",
+     "es": "Llegó la noche al jardín y las estrellas brillaban arriba."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! A special night flower is opening!",
+     "es": "¡Miren! ¡Una flor nocturna especial se está abriendo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Wow! It glows like a tiny star!",
+     "es": "¡Guao! ¡Brilla como una estrellita!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Who will get the first turn to smell it?",
+     "es": "¿Quién tendrá el primer turno para olerla?"
+    },
+    {
+     "who": "zibu",
+     "en": "Lila, you can go first!",
+     "es": "¡Lila, tú puedes ir primero!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Thank you, Zibu! Sniff... sniff... It smells like lavender!",
+     "es": "¡Gracias, Zibu! Snif... snif... ¡Huele a lavanda!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Now it is Gina's turn!",
+     "es": "¡Ahora es el turno de Gina!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Lila! Sniff... sniff... Mmm, wonderful!",
+     "es": "¡Gracias, Lila! Snif... snif... ¡Mmm, maravilloso!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Now it is Zibu's turn!",
+     "es": "¡Ahora es el turno de Zibu!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "My turn! Sniff... sniff... Ah, so lovely!",
+     "es": "¡Mi turno! Snif... snif... ¡Ah, qué lindo!",
+     "mood": "happy",
+     "action": "spin",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone waited kindly and got a turn.",
+     "es": "Todos esperaron amablemente y tuvieron su turno."
+    },
+    {
+     "who": "lila",
+     "en": "Yay for taking turns!",
+     "es": "¡Viva turnarse!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay for sharing under the stars!",
+     "es": "¡Viva compartir bajo las estrellas!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "What a magical night of taking turns together.",
+     "es": "Qué noche tan mágica turnándose juntos.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "happy-lesson-room",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.5,
+     "y": 0.65,
+     "at": 0,
+     "color": "#FFCC00"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back in their cozy room, Zibu, Lila, and Gina are feeling super happy!",
+     "es": "De vuelta en su cómoda habitación, ¡Zibu, Lila y Gina se sienten súper felices!"
+    },
+    {
+     "who": "zibu",
+     "en": "That was such a fun day!",
+     "es": "¡Fue un día tan divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! We all smelled the wonderful flowers!",
+     "es": "¡Sí! ¡Todos olemos las flores maravillosas!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "And we all waited for our turn!",
+     "es": "¡Y todos esperamos nuestro turno!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "That's right! Waiting for your turn is a wonderful thing to do.",
+     "es": "¡Así es! Esperar tu turno es algo maravilloso."
+    },
+    {
+     "who": "zibu",
+     "en": "When we wait, everybody gets a turn!",
+     "es": "¡Cuando esperamos, todos tienen un turno!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "It makes playing together so much fun!",
+     "es": "¡Hace que jugar juntos sea muy divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Let me show you our happy turn dance!",
+     "es": "¡Déjenme enseñarles nuestro baile feliz del turno!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "It's time for a happy turn dance!",
+     "es": "¡Es hora del baile feliz del turno!"
+    },
+    {
+     "who": "zibu",
+     "en": "Dance with us! Wiggle, wiggle!",
+     "es": "¡Bailen con nosotros! ¡Meneito, meneito!",
+     "mood": "happy",
+     "action": "bigjump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Turn around and smile!",
+     "es": "¡Giren y sonrían!",
+     "mood": "happy",
+     "action": "spin",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Hooray for taking turns!",
+     "es": "¡Viva turnarse!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Remember... waiting your turn is kind and makes everyone happy!",
+     "es": "Recuerden... ¡esperar tu turno es amable y hace feliz a todos!",
+     "mood": "happy",
+     "show": {
+      "en": "Wait Your Turn!",
+      "es": "¡Espera tu turno!",
+      "color": "#FF9900"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "See you next time, friends! Bye-bye!",
+     "es": "¡Nos vemos la próxima vez, amigos! ¡Adiós!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.85,
+     "y": 0.5,
+     "at": 0,
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Waiting my turn with a happy smile,",
+     "es": "Espero mi turno con gran alegría,"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing together is full of style!",
+     "es": "¡jugar entre amigos me da simpatía!"
+    },
+    {
+     "who": "narrator",
+     "en": "I wait for you and you wait for me,",
+     "es": "Espero por ti, tú esperas por mí,"
+    },
+    {
+     "who": "narrator",
+     "en": "Happy and kind as we can be!",
+     "es": "¡muy felices jugamos aquí!"
+    },
+    {
+     "who": "zibu",
+     "en": "I take a deep breath and sit so still!",
+     "es": "¡Respiro profundo y me calmaré!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Count to five on the bright sunny hill!",
+     "es": "¡Contando hasta cinco feliz estaré!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Soon it is my turn to smell the rose!",
+     "es": "¡Pronto mi turno me va a tocar!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "A happy smile is how waiting goes!",
+     "es": "¡Con una sonrisa voy a esperar!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Waiting my turn with a happy smile,",
+     "es": "Espero mi turno con gran alegría,"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing together is full of style!",
+     "es": "¡jugar entre amigos me da simpatía!"
+    },
+    {
+     "who": "narrator",
+     "en": "I wait for you and you wait for me,",
+     "es": "Espero por ti, tú esperas por mí,"
+    },
+    {
+     "who": "narrator",
+     "en": "Happy and kind as we can be!",
+     "es": "¡muy felices jugamos aquí!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Waiting my turn with a happy smile,",
+     "es": "Espero mi turno con gran alegría,"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing together is full of style!",
+     "es": "¡jugar entre amigos me da simpatía!"
+    },
+    {
+     "who": "narrator",
+     "en": "I wait for you and you wait for me,",
+     "es": "Espero por ti, tú esperas por mí,"
+    },
+    {
+     "who": "narrator",
+     "en": "Happy and kind as we can be!",
+     "es": "¡muy felices jugamos aquí!"
+    },
+    {
+     "who": "zibu",
+     "en": "I take a deep breath and sit so still!",
+     "es": "¡Respiro profundo y me calmaré!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Count to five on the bright sunny hill!",
+     "es": "¡Contando hasta cinco feliz estaré!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Soon it is my turn to smell the rose!",
+     "es": "¡Pronto mi turno me va a tocar!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "A happy smile is how waiting goes!",
+     "es": "¡Con una sonrisa voy a esperar!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Waiting my turn with a happy smile,",
+     "es": "Espero mi turno con gran alegría,"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing together is full of style!",
+     "es": "¡jugar entre amigos me da simpatía!"
+    },
+    {
+     "who": "narrator",
+     "en": "I wait for you and you wait for me,",
+     "es": "Espero por ti, tú esperas por mí,"
+    },
+    {
+     "who": "narrator",
+     "en": "Happy and kind as we can be!",
+     "es": "¡muy felices jugamos aquí!"
+    },
+    {
+     "who": "guest",
+     "en": "Waiting together is so much fun!",
+     "es": "¡Esperar el turno es divertido para todos!",
+     "mood": "happy",
+     "action": "wave"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¡¿Les gustó la historia?! ¡Recordémosla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who was smelling the tall flower first?",
+     "es": "¿Quién estaba oliendo la flor alta primero?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Gina the Giraffe!",
+     "es": "¡Gina la Jirafa!",
+     "show": {
+      "en": "Gina",
+      "es": "Gina",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did Zibu do to wait calmly?",
+     "es": "¿Qué hizo Zibu para esperar con calma?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "He took a deep breath!",
+     "es": "¡Respiró profundo!",
+     "show": {
+      "en": "Breathe",
+      "es": "Respirar",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many flowers did they count in the forest?",
+     "es": "¿Cuántas flores contaron en el bosque?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Five flowers!",
+     "es": "¡Cinco flores!",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#7ED321"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What color was the big flower in the garden?",
+     "es": "¿De qué color era la flor grande del jardín?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "It was red!",
+     "es": "¡Era roja!",
+     "show": {
+      "en": "Red",
+      "es": "Roja",
+      "color": "#D0021B"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Which flower opened under the twinkling stars?",
+     "es": "¿Qué flor se abrió bajo las estrellas?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "The special night flower!",
+     "es": "¡La flor nocturna especial!",
+     "show": {
+      "en": "Night Flower",
+      "es": "Flor Nocturna",
+      "color": "#BD10E0"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's practice waiting together!",
+     "es": "¡Practiquemos esperar juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Breathe in... and breathe out!",
+     "es": "¡Inhalen... y exhalen!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Now jump three times while we wait!",
+     "es": "¡Ahora salten tres veces mientras esperamos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "One... two... three! Great job!",
+     "es": "¡Uno... dos... tres! ¡Buen trabajo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember: Be patient and wait for your turn.",
+     "es": "Recuerden: Ten paciencia y espera tu turno."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Taking turns makes us all dance with joy!",
+     "es": "¡Esperar el turno nos hace bailar de alegría!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Nos vemos la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep041-zibu-and-the-tall-flower"
+}
