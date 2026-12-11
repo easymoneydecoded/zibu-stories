@@ -45,7 +45,8 @@ def videos(yt) -> list[dict]:
             secs = int(m[1] or 0) * 3600 + int(m[2] or 0) * 60 + int(m[3] or 0)
             out.append({"id": v["id"], "title": v["snippet"]["title"], "date": v["snippet"]["publishedAt"][:10],
                         "secs": secs})
-    return [v for v in out if v["secs"] < 20 * 60]   # fuera los recopilatorios
+    # fuera los recopilatorios y los Shorts (10-dic: en pt, emparejado por fecha, la miniatura acabo en el Short)
+    return [v for v in out if 3 * 60 <= v["secs"] < 20 * 60]
 
 
 def emparejar(lang: str, eps: list[dict], vids: list[dict]) -> dict[str, str]:
