@@ -1,0 +1,1497 @@
+{
+ "slug": "zibu-and-the-kitten-drum",
+ "title": {
+  "en": "Zibu and the Kitten's Drum",
+  "es": "Zibu y el tambor de la gatita"
+ },
+ "lesson": {
+  "en": "Including everyone makes games much more fun.",
+  "es": "Incluir a todos hace que los juegos sean mucho más divertidos."
+ },
+ "guest": {
+  "species": "kitten",
+  "name": {
+   "en": "Mimi",
+   "es": "Mimi"
+  }
+ },
+ "thumb": {
+  "en": [
+   "MIMI WANTS TO",
+   "PLAY WITH US!"
+  ],
+  "es": [
+   "¡MIMI QUIERE",
+   "JUGAR TAMBIÉN!"
+  ],
+  "scene": 4
+ },
+ "youtube": {
+  "en": {
+   "title": "Learn Shapes with Zibu and Friends! 🥁 Inclusive Play for Kids",
+   "description": "Zibu and Lila are playing with a colorful toy drum in the garden! When Mimi the kitten arrives, they learn how to include everyone so everyone can play together. Kids also learn basic shapes: circle, square, and triangle! Perfect for toddlers and preschoolers aged 2-6. 🥁✨\n\n#ZibuAndFriends #LearnShapes #InclusivePlay #PreschoolLearning #KidsAnimation",
+   "tags": [
+    "zibu and friends",
+    "shapes for kids",
+    "learn shapes",
+    "inclusive play",
+    "toy drum",
+    "toddler learning",
+    "preschool cartoon",
+    "educational video",
+    "kids animation",
+    "sharing for kids"
+   ]
+  },
+  "es": {
+   "title": "¡Aprende las formas con Zibu! 🥁 Juego inclusivo para niños",
+   "description": "¡Zibu y Lila están jugando con un tambor de juguete! Cuando llega la gatita Mimi, aprenden a incluir a todos para divertirse juntos. ¡Los niños también aprenderán las formas: círculo, cuadrado y triángulo! Ideal para niños de 2 a 6 años. 🥁✨\n\n#ZibuYSusAmigos #AprenderFormas #JuegoInclusivo #EducacionPreescolar #VideosInfantiles",
+   "tags": [
+    "zibu y sus amigos",
+    "formas para niños",
+    "aprender formas",
+    "juego inclusivo",
+    "tambor de juguete",
+    "videos para niños",
+    "caritaturas educativas",
+    "preescolar",
+    "aprender a compartir",
+    "animacion infantil"
+   ]
+  }
+ },
+ "object": "drum",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Mimi wants to play the drum too!",
+     "es": "¡Mimi también quiere tocar el tambor!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us include everyone?",
+     "es": "Amigo, ¿nos ayudas a incluir a todos?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's play together!",
+     "es": "¡Vamos a jugar juntos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.4,
+     "y": 0.7
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Kitten's Drum!",
+     "es": "¡Zibu y el tambor de la gatita!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "id": "mimi-arrives",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.4,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a sunny day in the garden.",
+     "es": "Era un día soleado en el jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Boom! Boom! Tap! Tap!",
+     "es": "¡Bum! ¡Bum! ¡Tap! ¡Tap!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Listen to our shiny drum, Zibu!",
+     "es": "¡Sí! ¡Escucha nuestro brillante tambor, Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila loved making happy music together.",
+     "es": "A Zibu y a Lila les encantaba hacer música feliz juntos."
+    },
+    {
+     "who": "zibu",
+     "en": "Tap, tap, boom! Your turn, Lila!",
+     "es": "¡Tap, tap, bum! ¡Tu turno, Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Boom, boom, tap! It sounds so nice!",
+     "es": "¡Bum, bum, tap! ¡Suena tan bonito!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, a tiny kitten came trotting over.",
+     "es": "De repente, una gatita pequeña vino trotando.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Meow! Hello! I am Mimi!",
+     "es": "¡Miau! ¡Hola! ¡Soy Mimi!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, Mimi! Look at our drum!",
+     "es": "¡Hola, Mimi! ¡Mira nuestro tambor!",
+     "mood": "surprised",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Hi, Mimi! Listen... tap, tap, tap!",
+     "es": "¡Hola, Mimi! Escucha... ¡tap, tap, tap!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ooh! It is so bright and fun!",
+     "es": "¡Oh! ¡Es tan brillante y divertido!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Can I play too? Meow?",
+     "es": "¿Puedo jugar yo también? ¿Miau?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's march up to the hill first!",
+     "es": "¡Primero marchemos a la colina!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Follow us, Mimi! Boom boom boom!",
+     "es": "¡Síguenos, Mimi! ¡Bum bum bum!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 1.2
+      },
+      {
+       "who": "lila",
+       "to": 1.2
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Wait for me! Meow!",
+     "es": "¡Espérenme! ¡Miau!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "id": "drumming-on-the-hill",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.3,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila marched all the way up the hill.",
+     "es": "Zibu y Lila marcharon hasta la cima de la colina."
+    },
+    {
+     "who": "zibu",
+     "en": "Left, right! Boom, tap, boom!",
+     "es": "¡Izquierda, derecha! ¡Bum, tap, bum!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Faster, Zibu! Tap, tap, tap!",
+     "es": "¡Más rápido, Zibu! ¡Tap, tap, tap!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Mimi tried her best to keep up.",
+     "es": "Mimi intentó con todas sus fuerzas seguirles el ritmo.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Phew... You are going very fast!",
+     "es": "Uff... ¡Van muy rápido!",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Boom, boom, boom! Drumming is great!",
+     "es": "¡Bum, bum, bum! ¡Tocar el tambor es genial!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Pass it to me, Zibu! Tap, tap!",
+     "es": "¡Pásamelo, Zibu! ¡Tap, tap!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.3
+      },
+      {
+       "who": "zibu",
+       "to": 0.2
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu passed the drum to Lila, and Lila tapped it fast.",
+     "es": "Zibu le pasó el tambor a Lila, y Lila lo tocó rápido."
+    },
+    {
+     "who": "guest",
+     "en": "Can I have a turn now? Meow?",
+     "es": "¿Puedo tener un turno ahora? ¿Miau?",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! I can jump to the beat!",
+     "es": "¡Mira, Lila! ¡Puedo saltar al ritmo!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Boom, tap, boom! Watch me dance!",
+     "es": "¡Bum, tap, bum! ¡Mírame bailar!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila were having so much fun.",
+     "es": "Zibu y Lila se estaban divirtiendo muchísimo."
+    },
+    {
+     "who": "guest",
+     "en": "Oh... but there is only one drum...",
+     "es": "Oh... pero solo hay un tambor...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Mimi watched quietly. She couldn't take a turn.",
+     "es": "Mimi observaba en silencio. No podía tener un turno.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "mimi-feels-left-out",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.35,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu looked back and saw Mimi standing all alone.",
+     "es": "Zibu miró hacia atrás y vio a Mimi solita."
+    },
+    {
+     "who": "zibu",
+     "en": "Oh look, Lila... Mimi is not playing.",
+     "es": "Oh mira, Lila... Mimi no está jugando.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Oh no! Mimi looks sad...",
+     "es": "¡Oh, no! Mimi se ve triste...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Mimi lowered her little head. She wanted to play too.",
+     "es": "Mimi bajó su cabecita. Ella también quería jugar."
+    },
+    {
+     "who": "guest",
+     "en": "Meow... I wish I could drum too...",
+     "es": "Miau... yo también quisiera tocar el tambor...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Wait, Mimi! Here, take the drum!",
+     "es": "¡Espera, Mimi! ¡Ten, toma el tambor!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu handed the bright drum over to Mimi.",
+     "es": "Zibu le entregó el brillante tambor a Mimi."
+    },
+    {
+     "who": "guest",
+     "en": "Oh! For me? Thank you, Zibu!",
+     "es": "¡Oh! ¿Para mí? ¡Gracias, Zibu!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Mimi tapped the drum happily! Tap, tap, tap!",
+     "es": "¡Mimi tocó el tambor muy feliz! ¡Tap, tap, tap!"
+    },
+    {
+     "who": "guest",
+     "en": "Tap tap tap! This is so fun!",
+     "es": "¡Tap tap tap! ¡Esto es muy divertido!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "But... now Zibu and I cannot play...",
+     "es": "Pero... ahora Zibu y yo no podemos jugar...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Hmm... only one of us can play at a time.",
+     "es": "Mmm... solo uno de nosotros puede jugar a la vez.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila watched Mimi play. But playing alone was not as fun.",
+     "es": "Zibu y Lila veían jugar a Mimi. Pero jugar solo no era tan divertido."
+    },
+    {
+     "who": "guest",
+     "en": "Oh... I want us all to play together.",
+     "es": "Oh... quiero que todos juguemos juntos.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go inside the cozy room and find a way!",
+     "es": "¡Vamos a la habitación y encontremos una forma!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Together, they went inside to look at the drum.",
+     "es": "Juntos, fueron adentro a mirar el tambor.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "shapes-on-the-drum",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Inside the room, the friends sat around the drum.",
+     "es": "Dentro de la habitación, los amigos se sentaron alrededor del tambor."
+    },
+    {
+     "who": "lila",
+     "en": "Look! There are drawings on the sides of the drum!",
+     "es": "¡Miren! ¡Hay dibujos a los lados del tambor!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Shapes! Pretty, colorful shapes!",
+     "es": "¡Figuras! ¡Figuras bonitas y de colores!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu pointed at a round blue shape on top.",
+     "es": "Zibu señaló una figura redonda y azul en la parte superior."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! A Circle!",
+     "es": "¡Miren! ¡Un Círculo!",
+     "show": {
+      "en": "CIRCLE",
+      "es": "CÍRCULO",
+      "color": "#1E90FF"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "And here is a pink shape with four sides!",
+     "es": "¡Y aquí hay una figura rosada con cuatro lados!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "A Square!",
+     "es": "¡Un Cuadrado!",
+     "show": {
+      "en": "SQUARE",
+      "es": "CUADRADO",
+      "color": "#FF69B4"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Mimi stepped closer and pointed with her little paw.",
+     "es": "Mimi se acercó y señaló con su patita.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Meow! A yellow shape with three corners!",
+     "es": "¡Miau! ¡Una figura amarilla con tres esquinas!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "A Triangle!",
+     "es": "¡Un Triángulo!",
+     "show": {
+      "en": "TRIANGLE",
+      "es": "TRIÁNGULO",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu had a wonderful idea! His antenna glowed bright!",
+     "es": "¡A Zibu se le ocurrió una maravillosa idea! ¡Su antena brilló mucho!"
+    },
+    {
+     "who": "zibu",
+     "en": "I know! We can make a new shape game!",
+     "es": "¡Ya sé! ¡Podemos hacer un nuevo juego de figuras!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "A shape game? How do we play?",
+     "es": "¿Un juego de figuras? ¿Cómo se juega?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "We take turns tapping when our shape is called!",
+     "es": "¡Nos turnamos para tocar cuando llamemos a nuestra figura!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Yay! That means we can all play together!",
+     "es": "¡Sí! ¡Eso significa que todos podemos jugar juntos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone smiled. A brand new game was about to start!",
+     "es": "Todos sonrieron. ¡Un nuevo juego estaba por comenzar!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "the-shape-drum-game",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu pointed to the first shape on the drum.",
+     "es": "Zibu señaló la primera figura en el tambor."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! A circle! Tap... tap... tap!",
+     "es": "¡Miren! ¡Un círculo! ¡Tap... tap... tap!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "CIRCLE",
+      "es": "CÍRCULO"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Next, Lila found a pretty blue square.",
+     "es": "Luego, Lila encontró un lindo cuadrado azul."
+    },
+    {
+     "who": "lila",
+     "en": "My turn! I tap the square!",
+     "es": "¡Mi turno! ¡Toco el cuadrado!",
+     "mood": "happy",
+     "action": "wave",
+     "show": {
+      "en": "SQUARE",
+      "es": "CUADRADO"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "And Mimi spotted a bright yellow triangle!",
+     "es": "¡Y Mimi vio un triángulo amarillo brillante!"
+    },
+    {
+     "who": "guest",
+     "en": "Me too! Triangle tap!",
+     "es": "¡Yo también! ¡Toque de triángulo!",
+     "mood": "happy",
+     "action": "spin",
+     "show": {
+      "en": "TRIANGLE",
+      "es": "TRIÁNGULO"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "They began their wonderful new shape game.",
+     "es": "Comenzaron su maravilloso nuevo juego de figuras."
+    },
+    {
+     "who": "zibu",
+     "en": "Circle!",
+     "es": "¡Círculo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu tapped the drum rhythmically.",
+     "es": "Zibu tocó el tambor con ritmo."
+    },
+    {
+     "who": "lila",
+     "en": "Square!",
+     "es": "¡Cuadrado!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila tapped right after Zibu.",
+     "es": "Lila tocó justo después de Zibu."
+    },
+    {
+     "who": "guest",
+     "en": "Triangle!",
+     "es": "¡Triángulo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Mimi giggled and tapped her shape!",
+     "es": "¡Mimi se rio y tocó su figura!"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! We are taking turns!",
+     "es": "¡Sí! ¡Nos estamos turnando!",
+     "mood": "happy",
+     "action": "bigjump"
+    }
+   ]
+  },
+  {
+   "id": "playing-together",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They all went out to the garden at sunset.",
+     "es": "Todos salieron al jardín al atardecer."
+    },
+    {
+     "who": "lila",
+     "en": "The sunset is so beautiful!",
+     "es": "¡El atardecer es tan hermoso!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's play our drum game together!",
+     "es": "¡Juguemos a nuestro juego del tambor juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Meow! Yes, yes!",
+     "es": "¡Miau! ¡Sí, sí!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu tapped his shape first.",
+     "es": "Zibu tocó su figura primero."
+    },
+    {
+     "who": "zibu",
+     "en": "Circle tap! Tap... tap... boom!",
+     "es": "¡Toque de círculo! ¡Tap... tap... bum!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Lila took her turn.",
+     "es": "Luego Lila tomó su turno."
+    },
+    {
+     "who": "lila",
+     "en": "Square tap! Tap... tap... boom!",
+     "es": "¡Toque de cuadrado! ¡Tap... tap... bum!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "And Mimi tapped her shape with joy.",
+     "es": "Y Mimi tocó su figura con alegría."
+    },
+    {
+     "who": "guest",
+     "en": "Triangle tap! Tap... boom... tap!",
+     "es": "¡Toque de triángulo! ¡Tap... bum... tap!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "The three friends danced around the garden.",
+     "es": "Los tres amigos bailaron por el jardín.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.5
+      },
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "No one is left out!",
+     "es": "¡Nadie se queda afuera!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Everyone gets to play!",
+     "es": "¡Todos pueden jugar!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing together made the music much happier.",
+     "es": "Jugar juntos hizo que la música fuera mucho más feliz.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "happy-ending-lesson",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "What a wonderful day in the garden!",
+     "es": "¡Qué día tan maravilloso en el jardín!"
+    },
+    {
+     "who": "guest",
+     "en": "Meow! Playing the drum with you is so much fun!",
+     "es": "¡Miau! ¡Jugar al tambor con ustedes es muy divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Taking turns makes everyone happy!",
+     "es": "¡Sí! ¡Turnarse hace felices a todos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "And nobody feels left out!",
+     "es": "¡Y nadie se siente solo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for sharing with me!",
+     "es": "¡Gracias por compartir conmigo!",
+     "mood": "laugh",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "We are all great friends!",
+     "es": "¡Todos somos grandes amigos!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Group hug time!",
+     "es": "¡Hora del abrazo grupal!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Mimi shared a big, warm hug.",
+     "es": "Zibu, Lila y Mimi se dieron un gran y cálido abrazo.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      },
+      {
+       "who": "guest",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Big hug!",
+     "es": "¡Sí! ¡Gran abrazo!",
+     "mood": "laugh"
+    },
+    {
+     "who": "guest",
+     "en": "Purr... I love playing together!",
+     "es": "Rrr... ¡Me encanta jugar juntos!",
+     "mood": "laugh"
+    },
+    {
+     "who": "lila",
+     "en": "Me too!",
+     "es": "¡A mí también!",
+     "mood": "laugh"
+    },
+    {
+     "who": "narrator",
+     "en": "Including everyone makes games much more fun.",
+     "es": "Incluir a todos hace que los juegos sean mucho más divertidos."
+    },
+    {
+     "who": "zibu",
+     "en": "Bye-bye, friends!",
+     "es": "¡Adiós, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "See you next time!",
+     "es": "¡Hasta la próxima!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Meow! Bye-bye!",
+     "es": "¡Miau! ¡Chao, chao!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "See you next time, friends!",
+     "es": "¡Nos vemos la próxima vez, amigos!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tap the drum and play a song,",
+     "es": "Toca el tambor sin parar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone can join along!",
+     "es": "Todos juntos a jugar."
+    },
+    {
+     "who": "narrator",
+     "en": "Taking turns is super sweet,",
+     "es": "Compartir es muy genial,"
+    },
+    {
+     "who": "narrator",
+     "en": "We all dance to the happy beat!",
+     "es": "Con un ritmo especial."
+    },
+    {
+     "who": "zibu",
+     "en": "Circle, square, and triangle too!",
+     "es": "¡Un círculo y un cuadrado aquí!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Playing games is fun with you!",
+     "es": "¡Jugar contigo me hace feliz!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Tapping music hand in hand,",
+     "es": "Con la música a sonar,",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Best friends in the drum band!",
+     "es": "¡Todos juntos a cantar!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Tap the drum and play a song,",
+     "es": "Toca el tambor sin parar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone can join along!",
+     "es": "Todos juntos a jugar."
+    },
+    {
+     "who": "narrator",
+     "en": "Taking turns is super sweet,",
+     "es": "Compartir es muy genial,"
+    },
+    {
+     "who": "narrator",
+     "en": "We all dance to the happy beat!",
+     "es": "Con un ritmo especial."
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Tap the drum and play a song,",
+     "es": "Toca el tambor sin parar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone can join along!",
+     "es": "Todos juntos a jugar."
+    },
+    {
+     "who": "narrator",
+     "en": "Taking turns is super sweet,",
+     "es": "Compartir es muy genial,"
+    },
+    {
+     "who": "narrator",
+     "en": "We all dance to the happy beat!",
+     "es": "Con un ritmo especial."
+    },
+    {
+     "who": "zibu",
+     "en": "Circle, square, and triangle too!",
+     "es": "¡Un círculo y un cuadrado aquí!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Playing games is fun with you!",
+     "es": "¡Jugar contigo me hace feliz!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Tapping music hand in hand,",
+     "es": "Con la música a sonar,",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Best friends in the drum band!",
+     "es": "¡Todos juntos a cantar!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Tap the drum and play a song,",
+     "es": "Toca el tambor sin parar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone can join along!",
+     "es": "Todos juntos a jugar."
+    },
+    {
+     "who": "narrator",
+     "en": "Taking turns is super sweet,",
+     "es": "Compartir es muy genial,"
+    },
+    {
+     "who": "narrator",
+     "en": "We all dance to the happy beat!",
+     "es": "Con un ritmo especial."
+    },
+    {
+     "who": "guest",
+     "en": "Meow! Playing together is the best!",
+     "es": "¡Miau! ¡Jugar juntos es lo mejor!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "What shiny instrument did Zibu and Lila play?",
+     "es": "¿Qué instrumento brillante tocaron Zibu y Lila?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "The drum!",
+     "es": "¡El tambor!",
+     "show": {
+      "en": "Drum",
+      "es": "Tambor",
+      "color": "#FF8C00"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Who came to play with them?",
+     "es": "¿Quién vino a jugar con ellos?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Mimi the kitten!",
+     "es": "¡Mimi la gatita!",
+     "show": {
+      "en": "Mimi",
+      "es": "Mimi",
+      "color": "#FF69B4"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What shapes did they find on the drum?",
+     "es": "¿Qué figuras encontraron en el tambor?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Circle, square, and triangle!",
+     "es": "¡Círculo, cuadrado y triángulo!",
+     "show": {
+      "en": "Shapes!",
+      "es": "¡Figuras!",
+      "color": "#32CD32"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many friends played the drum together?",
+     "es": "¿Cuántos amigos tocaron el tambor juntos?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Three friends!",
+     "es": "¡Tres amigos!",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#1E90FF"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What makes playing games much more fun?",
+     "es": "¿Qué hace que los juegos sean mucho más divertidos?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Including everyone!",
+     "es": "¡Incluir a todos!",
+     "show": {
+      "en": "Include everyone!",
+      "es": "¡Incluir a todos!",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Can you tap your hands like a drum with us?",
+     "es": "¿Pueden golpear sus manos como un tambor con nosotros?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's tap three times!",
+     "es": "¡Vamos a dar tres toques!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "One!",
+     "es": "¡Uno!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "1",
+      "es": "1",
+      "color": "#FF4500"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Two!",
+     "es": "¡Dos!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#1E90FF"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Three!",
+     "es": "¡Tres!",
+     "mood": "happy",
+     "action": "bigjump",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#32CD32"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Great drumming!",
+     "es": "¡Súper! ¡Buen ritmo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Including everyone makes games much more fun.",
+     "es": "Incluir a todos hace que los juegos sean mucho más divertidos."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Meow! Keep dancing to the beat!",
+     "es": "¡Miau! ¡Sigan bailando al ritmo!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep042-zibu-and-the-kitten-drum"
+}
