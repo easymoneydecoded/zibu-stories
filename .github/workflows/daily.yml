@@ -186,6 +186,9 @@ jobs:
             npx remotion still $THUMB "out/$EP-${{ matrix.lang }}.png" --props="{\"episode\":\"$EP\",\"lang\":\"${{ matrix.lang }}\"}" --log=error
           fi
       - name: Short gancho vertical (si falla, se sube solo el episodio)
+        # 13-dic: sin Shorts en pt como prueba (el canal se quedo sin recomendaciones horas despues del primero;
+        # es y en sirven para comparar). Revisar el 20-dic; para volver a tenerlos, borrar este if.
+        if: matrix.lang != 'pt'
         continue-on-error: true
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
