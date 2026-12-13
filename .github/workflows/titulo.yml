@@ -1,0 +1,43 @@
+name: Zibu - corregir un titulo
+
+# Cambia una palabra del titulo de un video publicado (scripts/corregir_titulo.py). Solo a mano.
+on:
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: 'Idioma del canal (es, pt, en)'
+        required: true
+      video:
+        description: 'Id del video'
+        required: true
+      buscar:
+        description: 'Palabra a cambiar'
+        required: true
+      poner:
+        description: 'Palabra correcta'
+        required: true
+      aplicar:
+        description: 'Aplicar el cambio (sin marcar, solo lo ensena)'
+        type: boolean
+        default: false
+
+jobs:
+  titulo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install google-api-python-client google-auth requests
+      - env:
+          YT_CLIENT_ID:     ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_EN:    ${{ secrets.YT_REFRESH_EN }}
+          YT_REFRESH_ES:    ${{ secrets.YT_REFRESH_ES }}
+          YT_REFRESH_PT:    ${{ secrets.YT_REFRESH_PT }}
+          IDIOMA: ${{ inputs.lang }}
+          VIDEO:  ${{ inputs.video }}
+          BUSCAR: ${{ inputs.buscar }}
+          PONER:  ${{ inputs.poner }}
+        run: python scripts/corregir_titulo.py "$IDIOMA" "$VIDEO" "$BUSCAR" "$PONER" ${{ inputs.aplicar && '--aplicar' || '' }}
