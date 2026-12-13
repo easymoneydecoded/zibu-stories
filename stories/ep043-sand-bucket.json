@@ -1511,5 +1511,172 @@
    ]
   }
  ],
- "id": "ep043-sand-bucket"
+ "id": "ep043-sand-bucket",
+ "short": {
+  "title": {
+   "en": "Oh no! Kiko's bucket is rolling away! 🪣",
+   "es": "¡Oh no! ¡La cubeta de Kiko rueda! 🪣"
+  },
+  "question": {
+   "en": "Will Kiko get his bucket back?",
+   "es": "¿Recuperará Kiko su cubeta?"
+  },
+  "scenes": [
+   {
+    "id": "short-0",
+    "bg": "hill",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "guest",
+      "x": 0.5
+     },
+     {
+      "who": "lila",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "bucket",
+      "x": 0.5,
+      "y": 0.4,
+      "at": 0,
+      "color": "#3B82F6",
+      "anim": "bounce"
+     }
+    ],
+    "lines": [
+     {
+      "who": "guest",
+      "mood": "scared",
+      "action": "shake",
+      "en": "Oh no! My favorite blue bucket is rolling down!",
+      "es": "¡Oh no! ¡Mi cubeta azul favorita se va rodando!"
+     },
+     {
+      "who": "zibu",
+      "mood": "surprised",
+      "action": "bigjump",
+      "en": "Look! It is bouncing all the way down!",
+      "es": "¡Miren! ¡Va rebotando hasta abajo de todo!"
+     },
+     {
+      "who": "lila",
+      "mood": "happy",
+      "action": "wave",
+      "en": "Can you help us catch Kiko's bucket?",
+      "es": "¿Nos ayudas a atrapar la cubeta de Kiko?"
+     }
+    ]
+   },
+   {
+    "id": "short-1",
+    "bg": "hill",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "guest",
+      "x": 0.5
+     },
+     {
+      "who": "lila",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "bucket",
+      "x": 0.5,
+      "y": 0.4,
+      "at": 0,
+      "color": "#3B82F6",
+      "anim": "bounce"
+     }
+    ],
+    "lines": [
+     {
+      "who": "guest",
+      "mood": "happy",
+      "action": "bigjump",
+      "en": "I will hop super high to grab it!",
+      "es": "¡Voy a saltar muy alto para atraparla!"
+     },
+     {
+      "who": "narrator",
+      "mood": "laugh",
+      "en": "Kiko hopped so high that he tumbled into grass!",
+      "es": "¡Kiko saltó tan alto que se tropezó en el pasto!"
+     },
+     {
+      "who": "zibu",
+      "mood": "laugh",
+      "action": "spin",
+      "en": "Whoops! Kiko landed right on his belly!",
+      "es": "¡Ups! ¡Kiko cayó de pancita en la hierba!"
+     },
+     {
+      "who": "lila",
+      "mood": "laugh",
+      "action": "jump",
+      "en": "Now Kiko has green grass on his nose!",
+      "es": "¡Ahora Kiko tiene pasto verde en la nariz!"
+     }
+    ]
+   },
+   {
+    "id": "short-2",
+    "bg": "hill",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "guest",
+      "x": 0.5
+     },
+     {
+      "who": "lila",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "bucket",
+      "x": 0.5,
+      "y": 0.4,
+      "at": 0,
+      "color": "#3B82F6",
+      "anim": "float"
+     }
+    ],
+    "lines": [
+     {
+      "who": "guest",
+      "mood": "sad",
+      "action": "shake",
+      "en": "Oh no! The bucket is still down there!",
+      "es": "¡Oh no! ¡La cubeta sigue allá abajo!"
+     },
+     {
+      "who": "zibu",
+      "mood": "surprised",
+      "action": "bigjump",
+      "en": "Wait! How can we reach it now?",
+      "es": "¡Espera! ¿Cómo llegaremos hasta allá ahora?"
+     }
+    ]
+   }
+  ]
+ }
 }
