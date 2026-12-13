@@ -1,0 +1,1515 @@
+{
+ "slug": "sand-bucket",
+ "title": {
+  "en": "Zibu and the Sand Bucket",
+  "es": "Zibu y la cubeta de arena"
+ },
+ "lesson": {
+  "en": "When something goes wrong, do not give up—take a breath and try again!",
+  "es": "Cuando algo sale mal, no te rindas: ¡respira hondo e inténtalo otra vez!"
+ },
+ "guest": {
+  "species": "frog",
+  "name": {
+   "en": "Kiko",
+   "es": "Kiko"
+  }
+ },
+ "thumb": {
+  "en": [
+   "IT FELL DOWN!",
+   "TRY AGAIN, KIKO!"
+  ],
+  "es": [
+   "¡SE CAYÓ TODO!",
+   "¡INTÉNTALO, KIKO!"
+  ],
+  "scene": 2
+ },
+ "youtube": {
+  "en": {
+   "title": "Try Again After Mistakes! 🏖️ Learn Colors with Zibu & Friends",
+   "description": "Kiko the frog wants to build the perfect sand tower, but it keeps falling down! 🏖️ With help from Zibu and Lila, Kiko discovers that mistakes are okay and trying again makes you better. Toddlers and preschoolers will practice resilience and learn the colors RED, BLUE, YELLOW, and GREEN! Perfect for ages 2 to 6. 🌟\n\n#ZibuAndFriends #LearnColors #TryAgain #PreschoolLearning #ToddlerCartoons",
+   "tags": [
+    "zibu and friends",
+    "try again for kids",
+    "learn colors",
+    "colors for toddlers",
+    "sand bucket",
+    "educational cartoons",
+    "perseverance for kids",
+    "frog cartoon",
+    "preschool lesson",
+    "gentle cartoons for kids",
+    "kids social emotional learning",
+    "toddler life lessons"
+   ]
+  },
+  "es": {
+   "title": "¡Inténtalo otra vez! 🏖️ Aprende los colores con Zibu y sus amigos",
+   "description": "¡El sapito Kiko quiere construir una torre de arena pero se cae al suelo! 🏖️ Junto a Zibu y Lila, Kiko descubre que equivocarse está bien y que lo divertido es volver a intentarlo. Niños y niñas aprenderán sobre la perseverancia y repasarán los colores ROJO, AZUL, AMARILLO y VERDE. Ideal para pequeños de 2 a 6 años. 🌟\n\n#ZibuYAmigos #AprendeLosColores #PerseveranciaParaNiños #CaricaturasEducativas #VideosParaNiños",
+   "tags": [
+    "zibu y sus amigos",
+    "intentar otra vez",
+    "aprende los colores",
+    "colores para niños",
+    "cubeta de playa",
+    "caricaturas educativas",
+    "perseverancia para niños",
+    "sapito kiko",
+    "videos para preescolar",
+    "dibujos animados amables",
+    "inteligencia emocional niños",
+    "historias infantiles"
+   ]
+  }
+ },
+ "object": "bucket",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Crash! Kiko's sand tower just crumbled down!",
+     "es": "¡Pum! ¡La torre de arena se cayó!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help Kiko try again?",
+     "es": "¿Nos ayudas a intentar otra vez?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go build together!",
+     "es": "¡Vamos a construir juntos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.72,
+     "y": 0.8,
+     "color": "#E63946"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Sand Bucket!",
+     "es": "¡Zibu y la cubeta de arena!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "oops-at-the-beach",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.42
+    },
+    {
+     "who": "guest",
+     "x": 1.2
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.72,
+     "y": 0.8,
+     "at": 4,
+     "color": "#E63946"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a bright, sunny day at the beach!",
+     "es": "¡Era un día brillante y soleado en la playa!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look at the soft sand! What a lovely day!",
+     "es": "¡Mira la arena suavecita! ¡Qué lindo día!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Here comes our friend Kiko! Hop, hop, hop!",
+     "es": "¡Ahí viene nuestro amigo Kiko! ¡Saltando, saltando!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko the frog hopped over with his bucket!",
+     "es": "¡Kiko la ranita se acercó dando saltitos con su cubeta!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.72
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Hello, friends! Look at my red bucket!",
+     "es": "¡Croac! ¡Hola, amigos! ¡Miren mi cubeta roja!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, Kiko! What are you making today?",
+     "es": "¡Hola, Kiko! ¿Qué estás haciendo hoy?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "A giant sand tower! Watch this!",
+     "es": "¡Una torre de arena gigante! ¡Miren esto!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko turned his bucket upside down... very fast!",
+     "es": "¡Kiko volteó su cubeta boca abajo... muy rápido!"
+    },
+    {
+     "who": "guest",
+     "en": "Ta-da! Now I lift the bucket!",
+     "es": "¡Tachán! ¡Ahora levanto la cubeta!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! The sand collapsed into a flat little pile!",
+     "es": "¡Plaf! ¡La arena se cayó y quedó planita!"
+    },
+    {
+     "who": "guest",
+     "en": "Oh no! My tower tumbled down!",
+     "es": "¡Oh, no! ¡Mi torre se derrumbó!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Oh dear... it squished flat.",
+     "es": "¡Ay, no!... se aplastó.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Everything went wrong. I want to go home...",
+     "es": "Todo salió mal. Me quiero ir a casa...",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.8
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Poor Kiko felt sad. Will he give up so soon?",
+     "es": "El pobre Kiko estaba triste. ¿Se rendirá tan pronto?",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-colors",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.42
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.22,
+     "y": 0.8,
+     "at": 6,
+     "color": "#FF4D4D"
+    },
+    {
+     "what": "bucket",
+     "x": 0.36,
+     "y": 0.8,
+     "at": 6,
+     "color": "#4D79FF"
+    },
+    {
+     "what": "bucket",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 6,
+     "color": "#FFD23F"
+    },
+    {
+     "what": "bucket",
+     "x": 0.64,
+     "y": 0.8,
+     "at": 6,
+     "color": "#06D6A0"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Wait, Kiko! Do not go away!",
+     "es": "¡Espera, Kiko! ¡No te vayas!",
+     "mood": "surprised",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Mistakes happen to everyone, Kiko. It is okay!",
+     "es": "Los errores le pasan a cualquiera, Kiko. ¡Está bien!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Take a deep, slow breath... in and out.",
+     "es": "Respira hondo y despacio... adentro y afuera."
+    },
+    {
+     "who": "guest",
+     "en": "Like this? In... and out...",
+     "es": "¿Así? Inhalo... y exhalo...",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.72
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! And it is so much fun to try again!",
+     "es": "¡Sí! ¡Y es muy divertido intentarlo otra vez!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Look! I have colorful buckets for us!",
+     "es": "¡Miren! ¡Tengo cubetas de colores para nosotros!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila lined up four buckets on the warm sand.",
+     "es": "Lila alineó cuatro cubetas en la arena tibia."
+    },
+    {
+     "who": "zibu",
+     "en": "This bucket is red!",
+     "es": "¡Esta cubeta es roja!",
+     "mood": "happy",
+     "show": {
+      "en": "RED",
+      "es": "ROJO",
+      "color": "#FF4D4D"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "And this bucket is blue, like the ocean!",
+     "es": "¡Y esta cubeta es azul, como el mar!",
+     "mood": "happy",
+     "show": {
+      "en": "BLUE",
+      "es": "AZUL",
+      "color": "#4D79FF"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! That bucket is yellow, like the sun!",
+     "es": "¡Croac! ¡Esa cubeta es amarilla, como el sol!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "YELLOW",
+      "es": "AMARILLO",
+      "color": "#FFD23F"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "And here is a green bucket, just like you, Kiko!",
+     "es": "¡Y aquí hay una cubeta verde, como tú, Kiko!",
+     "mood": "happy",
+     "show": {
+      "en": "GREEN",
+      "es": "VERDE",
+      "color": "#06D6A0"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Red, blue, yellow, and green! Beautiful colors!",
+     "es": "¡Rojo, azul, amarillo y verde! ¡Hermosos colores!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! I feel ready to build again!",
+     "es": "¡Croac! ¡Ya me siento listo para construir otra vez!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko smiled brightly. Trying again is always fun!",
+     "es": "Kiko sonrió con alegría. ¡Intentarlo otra vez siempre es divertido!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "building-patiently",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.65,
+     "y": 0.75,
+     "at": 0,
+     "color": "#1E90FF"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Kiko looked at the buckets. Which one would he choose?",
+     "es": "Kiko miró las cubetas. ¿Cuál iba a elegir?"
+    },
+    {
+     "who": "guest",
+     "en": "I choose the blue bucket! Ribbit!",
+     "es": "¡Elijo la cubeta azul! ¡Croac!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.68
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Take your time, Kiko! Fill it up!",
+     "es": "¡Tómate tu tiempo, Kiko! ¡Llénala!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko scooped wet sand into the bucket... pat, pat, pat!",
+     "es": "Kiko puso arena húmeda en la cubeta... ¡palmadita, palmadita!"
+    },
+    {
+     "who": "guest",
+     "en": "Press it down gently... like this!",
+     "es": "La aplasto despacito... ¡así!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Good job! Now turn it over slowly.",
+     "es": "¡Buen trabajo! Ahora voltéala despacio.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "One... two... three... lift!",
+     "es": "Uno... dos... tres... ¡arriba!",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly, very slowly, Kiko lifted the blue bucket.",
+     "es": "Despacio, muy despacio, Kiko levantó la cubeta azul."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! Look at that!",
+     "es": "¡Miren! ¡Miren eso!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "A sand tower! It stayed up!",
+     "es": "¡Una torre de arena! ¡No se cayó!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! I did it! It worked!",
+     "es": "¡Croac! ¡Lo logré! ¡Funcionó!",
+     "mood": "laugh",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay, Kiko! You tried again and did it!",
+     "es": "¡Sí, Kiko! ¡Lo intentaste otra vez y lo lograste!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Patience made a beautiful sand tower!",
+     "es": "¡La paciencia hizo una torre hermosa!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko was so happy! Trying again was worth it!",
+     "es": "¡Kiko estaba muy feliz! ¡Valió la pena intentar otra vez!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "tumble-on-the-hill",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.38
+    },
+    {
+     "who": "guest",
+     "x": 0.58
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.58,
+     "y": 0.55,
+     "at": 0,
+     "until": 8,
+     "color": "#1E90FF"
+    },
+    {
+     "what": "bucket",
+     "x": 0.88,
+     "y": 0.82,
+     "at": 8,
+     "anim": "bounce",
+     "color": "#1E90FF"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The three friends walked up the grassy green hill.",
+     "es": "Los tres amigos subieron la colina verde y llena de pasto."
+    },
+    {
+     "who": "zibu",
+     "en": "Let's carry our buckets to the top!",
+     "es": "¡Llevemos nuestras cubetas hasta arriba!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.48
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "The view from up here will be lovely!",
+     "es": "¡La vista desde aquí arriba será hermosa!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Look at me! Ribbit! Look at me!",
+     "es": "¡Mírenme! ¡Croac! ¡Mírenme!",
+     "mood": "laugh",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko placed his blue bucket right on his head!",
+     "es": "¡Kiko se puso su cubeta azul justo sobre la cabeza!"
+    },
+    {
+     "who": "zibu",
+     "en": "Whoa, Kiko! Be careful!",
+     "es": "¡Uy, Kiko! ¡Ten cuidado!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "I am balancing! Hop, hop, hop!",
+     "es": "¡Hago equilibrio! ¡Salto, salto, salto!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Uh-oh! Kiko hopped too high, and the bucket slipped!",
+     "es": "¡Oh, oh! ¡Kiko saltó muy alto y la cubeta se resbaló!"
+    },
+    {
+     "who": "guest",
+     "en": "Oh no! My bucket!",
+     "es": "¡Oh, no! ¡Mi cubeta!",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "It is rolling down the hill!",
+     "es": "¡Está rodando colina abajo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Roll, roll, roll... the bucket bounced all the way down.",
+     "es": "Rueda que rueda... la cubeta rebotó hasta abajo."
+    },
+    {
+     "who": "zibu",
+     "en": "Are you okay, Kiko?",
+     "es": "¿Estás bien, Kiko?",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit... my bucket rolled away.",
+     "es": "Croac... mi cubeta se fue rodando.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Will Kiko feel sad again, or will he try once more?",
+     "es": "¿Se pondrá triste Kiko otra vez o lo intentará de nuevo?",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "kiko-tries-again",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.45
+    },
+    {
+     "who": "lila",
+     "x": 0.25
+    },
+    {
+     "who": "guest",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.85,
+     "y": 0.75,
+     "at": 0,
+     "until": 7,
+     "color": "#3399FF"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Kiko took a big, calm breath.",
+     "es": "Kiko respiró hondo y con calma."
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! That was silly!",
+     "es": "¡Croac! ¡Eso fue gracioso!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Look at it sitting at the bottom!",
+     "es": "¡Mírala allá abajo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "You can get it, Kiko! Try again!",
+     "es": "¡Tú puedes recogerla, Kiko! ¡Inténtalo otra vez!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko hopped down the grassy hill.",
+     "es": "Kiko bajó saltando por la colina de pasto.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.82
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Found it! My blue bucket is safe!",
+     "es": "¡La encontré! ¡Mi cubeta azul está a salvo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "He held the handle with both hands.",
+     "es": "Sostuvo la manija con las dos manos."
+    },
+    {
+     "who": "guest",
+     "en": "Two hands this time! One... two!",
+     "es": "¡Con dos manos esta vez! ¡Una... dos!",
+     "mood": "happy",
+     "show": {
+      "en": "TWO HANDS",
+      "es": "DOS MANOS",
+      "color": "#3399FF"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Nice and steady! You can do it!",
+     "es": "¡Despacio y con cuidado! ¡Tú puedes!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Step by step, Kiko walked back up to his friends.",
+     "es": "Paso a pasito, Kiko subió de regreso con sus amigos.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Hooray! You reached the top!",
+     "es": "¡Hurra! ¡Llegaste arriba!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! I did not drop it!",
+     "es": "¡Croac! ¡No la dejé caer!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "You tried again and did great!",
+     "es": "¡Lo intentaste otra vez y lo hiciste genial!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Now, the friends were ready for fun in the garden!",
+     "es": "¡Ahora, los amigos estaban listos para divertirse en el jardín!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "stacking-in-the-garden",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.55,
+     "y": 0.78,
+     "at": 2,
+     "color": "#FF4444"
+    },
+    {
+     "what": "bucket",
+     "x": 0.55,
+     "y": 0.72,
+     "at": 3,
+     "color": "#44DD44"
+    },
+    {
+     "what": "bucket",
+     "x": 0.55,
+     "y": 0.66,
+     "at": 3,
+     "color": "#3399FF"
+    },
+    {
+     "what": "bucket",
+     "x": 0.55,
+     "y": 0.6,
+     "at": 11,
+     "color": "#FFDD00"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the sunny garden, the friends brought their buckets.",
+     "es": "En el soleado jardín, los amigos llevaron sus cubetas."
+    },
+    {
+     "who": "lila",
+     "en": "Let's stack them into a tall tower!",
+     "es": "¡Vamos a apilarlas en una torre alta!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Here goes the big red bucket first!",
+     "es": "¡Aquí va la cubeta roja grande primero!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Red on the bottom, then green, and blue!",
+     "es": "¡Roja abajo, luego verde y azul!"
+    },
+    {
+     "who": "guest",
+     "en": "I have the yellow bucket for the top! Ribbit!",
+     "es": "¡Yo tengo la cubeta amarilla para la punta! ¡Croac!",
+     "mood": "happy",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko reached high... but bump! It slipped!",
+     "es": "Kiko se estiró alto... ¡pero pum! ¡Se resbaló!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Oh! The yellow bucket fell off!",
+     "es": "¡Ay! ¡Se cayó la cubeta amarilla!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Are you sad, Kiko?",
+     "es": "¿Estás triste, Kiko?",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "No! I just take a breath. Ribbit!",
+     "es": "¡No! Solo respiro hondo. ¡Croac!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko picked up the bucket, calm and smiling.",
+     "es": "Kiko recogió la cubeta, tranquilo y sonriente."
+    },
+    {
+     "who": "guest",
+     "en": "Slow and gentle... right on top!",
+     "es": "¡Despacito y con cuidado... justo arriba!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Click! The yellow bucket stayed in place!",
+     "es": "¡Clic! ¡La cubeta amarilla se quedó en su lugar!"
+    },
+    {
+     "who": "lila",
+     "en": "Look at our colorful tower!",
+     "es": "¡Miren nuestra torre de colores!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "You didn't give up! Yay, Kiko!",
+     "es": "¡No te rendiste! ¡Bravo, Kiko!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "When you try again, wonderful things can happen!",
+     "es": "¡Cuando lo intentas otra vez, pasan cosas maravillosas!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sunset-celebration",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.42
+    },
+    {
+     "who": "guest",
+     "x": 0.62
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.8,
+     "y": 0.78,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The warm sun was setting softly over the garden.",
+     "es": "El cálido sol se ocultaba suavemente sobre el jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Look at our colorful buckets! They stayed up!",
+     "es": "¡Miren nuestras cubetas de colores! ¡Se quedaron de pie!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "You did it, Kiko! You were so patient!",
+     "es": "¡Lo lograste, Kiko! ¡Fuiste muy paciente!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "At first... my sand tower fell down.",
+     "es": "Al principio... mi torre de arena se cayó.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "But you took a deep breath!",
+     "es": "¡Pero respiraste hondo!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! Ribbit! I tried again and again!",
+     "es": "¡Sí! ¡Croac! ¡Lo intenté una y otra vez!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko learned that making mistakes is okay.",
+     "es": "Kiko aprendió que equivocarse está bien."
+    },
+    {
+     "who": "lila",
+     "en": "We are so proud of you, Kiko!",
+     "es": "¡Estamos muy orgullosos de ti, Kiko!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.48
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, friends! I love you all!",
+     "es": "¡Gracias, amigos! ¡Los quiero mucho!",
+     "mood": "happy",
+     "action": "spin",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.58
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Big hug for our brave little frog!",
+     "es": "¡Gran abrazo para nuestra ranita valiente!",
+     "mood": "happy",
+     "action": "bigjump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.38
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "When something goes wrong, take a breath.",
+     "es": "Cuando algo sale mal, respira hondo."
+    },
+    {
+     "who": "guest",
+     "en": "And try again with a happy smile!",
+     "es": "¡Y vuelve a intentarlo con una sonrisa!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "TRY AGAIN",
+      "es": "INTÉNTALO OTRA VEZ"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Goodbye, beautiful garden! Bye-bye!",
+     "es": "¡Adiós, hermoso jardín! ¡Adiós!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Bye-bye, friends! See you soon!",
+     "es": "¡Adiós, amigos! ¡Hasta pronto!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Always keep trying... and have a wonderful day!",
+     "es": "¡Sigue intentándolo siempre... y que tengas un lindo día!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    },
+    {
+     "who": "lila",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.5,
+     "y": 0.82,
+     "at": 0,
+     "color": "#2196F3"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Take a deep breath, do not frown,",
+     "es": "Respira hondo sin dudar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Even if the tower tumbles down!",
+     "es": "¡si la torre se va a derrumbar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Smile so bright and count to ten,",
+     "es": "Sonríe mucho y cuenta hasta diez,"
+    },
+    {
+     "who": "narrator",
+     "en": "It is time to try, try again!",
+     "es": "¡vamos a intentarlo otra vez!"
+    },
+    {
+     "who": "zibu",
+     "en": "Grab your bucket, fill it slow,",
+     "es": "Toma la cubeta con ilusión,",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Watch your tower start to grow!",
+     "es": "¡verás crecer la construcción!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "If it falls, it is okay,",
+     "es": "Si se cae, no pasa nada hoy,",
+     "mood": "laugh"
+    },
+    {
+     "who": "lila",
+     "en": "We can build and play all day!",
+     "es": "¡jugando alegre y contento estoy!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a deep breath, do not frown,",
+     "es": "Respira hondo sin dudar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Even if the tower tumbles down!",
+     "es": "¡si la torre se va a derrumbar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Smile so bright and count to ten,",
+     "es": "Sonríe mucho y cuenta hasta diez,"
+    },
+    {
+     "who": "narrator",
+     "en": "It is time to try, try again!",
+     "es": "¡vamos a intentarlo otra vez!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a deep breath, do not frown,",
+     "es": "Respira hondo sin dudar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Even if the tower tumbles down!",
+     "es": "¡si la torre se va a derrumbar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Smile so bright and count to ten,",
+     "es": "Sonríe mucho y cuenta hasta diez,"
+    },
+    {
+     "who": "narrator",
+     "en": "It is time to try, try again!",
+     "es": "¡vamos a intentarlo otra vez!"
+    },
+    {
+     "who": "zibu",
+     "en": "Grab your bucket, fill it slow,",
+     "es": "Toma la cubeta con ilusión,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Watch your tower start to grow!",
+     "es": "¡verás crecer la construcción!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "If it falls, it is okay,",
+     "es": "Si se cae, no pasa nada hoy,",
+     "mood": "laugh"
+    },
+    {
+     "who": "lila",
+     "en": "We can build and play all day!",
+     "es": "¡jugando alegre y contento estoy!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a deep breath, do not frown,",
+     "es": "Respira hondo sin dudar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Even if the tower tumbles down!",
+     "es": "¡si la torre se va a derrumbar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Smile so bright and count to ten,",
+     "es": "Sonríe mucho y cuenta hasta diez,"
+    },
+    {
+     "who": "narrator",
+     "en": "It is time to try, try again!",
+     "es": "¡vamos a intentarlo otra vez!"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Trying again makes me so happy!",
+     "es": "¡Croac! ¡Intentarlo otra vez me hace muy feliz!",
+     "mood": "laugh",
+     "action": "bigjump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "What did Kiko build first at the beach?",
+     "es": "¿Qué construyó Kiko primero en la playa?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "A sand tower!",
+     "es": "¡Una torre de arena!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "Sand Tower",
+      "es": "Torre de arena",
+      "color": "#E5A93C"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many colorful buckets did Lila bring?",
+     "es": "¿Cuántas cubetas de colores trajo Lila?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Four buckets!",
+     "es": "¡Cuatro cubetas!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "4",
+      "es": "4",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Which bucket did Kiko choose to build his tower?",
+     "es": "¿Cuál cubeta eligió Kiko para construir su torre?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "The blue bucket!",
+     "es": "¡La cubeta azul!",
+     "mood": "happy",
+     "show": {
+      "en": "Blue",
+      "es": "Azul",
+      "color": "#2196F3"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did Kiko do when his bucket rolled down the hill?",
+     "es": "¿Qué hizo Kiko cuando su cubeta rodó colina abajo?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "He took a calm breath!",
+     "es": "¡Respiró hondo y con calma!",
+     "mood": "happy",
+     "show": {
+      "en": "Breathe",
+      "es": "Respirar",
+      "color": "#9C27B0"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Which bucket went on top of the tower in the garden?",
+     "es": "¿Qué cubeta fue arriba de la torre en el jardín?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "The yellow bucket!",
+     "es": "¡La cubeta amarilla!",
+     "mood": "laugh",
+     "action": "spin",
+     "show": {
+      "en": "Yellow",
+      "es": "Amarillo",
+      "color": "#FFC107"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Now, let's take a calm breath together!",
+     "es": "¡Ahora respiremos hondo y con calma juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Breathe in slowly... one, two, three!",
+     "es": "Inhalen despacito... ¡uno, dos, tres!",
+     "action": "glow",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "And breathe out gently... whoosh!",
+     "es": "Y exhalen suavemente... ¡fiuuu!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Great job! That feels so wonderful!",
+     "es": "¡Muy bien! ¡Se siente maravilloso!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "When something goes wrong, do not give up—take a breath and try again!",
+     "es": "Cuando algo sale mal, no te rindas: ¡respira hondo e inténtalo otra vez!"
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    },
+    {
+     "who": "lila",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.5,
+     "y": 0.85,
+     "at": 0,
+     "color": "#FFC107"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Hop and wiggle your feet! Ribbit!",
+     "es": "¡Croac! ¡Salten y muevan los pies! ¡Croac!",
+     "mood": "laugh",
+     "action": "bigjump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep043-sand-bucket"
+}
