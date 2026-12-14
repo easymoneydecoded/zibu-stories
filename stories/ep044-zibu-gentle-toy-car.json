@@ -1,0 +1,1428 @@
+{
+ "slug": "zibu-gentle-toy-car",
+ "title": {
+  "en": "Zibu and the Gentle Toy Car",
+  "es": "Zibu y el autito suave"
+ },
+ "lesson": {
+  "en": "Being gentle and careful around small animals.",
+  "es": "Ser suaves y cuidadosos con los animales pequeños."
+ },
+ "guest": {
+  "species": "duckling",
+  "name": {
+   "en": "Pip",
+   "es": "Pip"
+  }
+ },
+ "thumb": {
+  "en": [
+   "PIP IS",
+   "SCARED!"
+  ],
+  "es": [
+   "¡PIP SE",
+   "ASUSTÓ!"
+  ],
+  "scene": 3
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu's Gentle Toy Car 🚗 Be Gentle with Animals & Learn Opposites!",
+   "description": "Zibu is excited to zoom his toy car, but the loud zooms scare baby duckling Pip! 🐥 With Lila's help, Zibu learns that baby animals need gentle hands and quiet play. Watch them roll the toy car softly and explore opposites like UP and DOWN, IN and OUT! 🚗✨ Perfect for toddlers and preschoolers aged 2-6 to learn empathy, gentle touches, and preschool opposites. #ZibuAndFriends #BeGentle #OppositesForKids #PreschoolCartoons",
+   "tags": [
+    "zibu and friends",
+    "be gentle with animals",
+    "duckling cartoon",
+    "opposites for kids",
+    "up and down",
+    "in and out",
+    "gentle hands for toddlers",
+    "toy car cartoon",
+    "toddler life skills",
+    "preschool learning",
+    "kindness to pets",
+    "social emotional learning"
+   ]
+  },
+  "es": {
+   "title": "El autito suave de Zibu 🚗 ¡Cuidar animales y aprender opuestos!",
+   "description": "¡Zibu rueda su autito muy rápido y asusta al patito Pip! 🐥 Con la ayuda de Lila, Zibu aprende que los animalitos necesitan caricias suaves y calma. Juntos juegan despacito y aprenden divertidos opuestos: ARRIBA y ABAJO, ADENTRO y AFUERA. 🚗✨ Un episodio tierno para niños de 2 a 6 años sobre empatía y cuidado animal. #ZibuYSusAmigos #CuidarAnimales #OpuestosParaNiños #CaricaturasInfantiles",
+   "tags": [
+    "zibu y sus amigos",
+    "cuidar a los animales",
+    "patito dibujo animado",
+    "opuestos para niños",
+    "arriba y abajo",
+    "adentro y afuera",
+    "manos suaves niños",
+    "autito de juguete",
+    "valores para niños",
+    "preescolar educativo",
+    "empatia infantil",
+    "videos para niños pequeños"
+   ]
+  }
+ },
+ "object": "toycar",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Watch out! That car is too fast!",
+     "es": "¡Cuidado! ¡Ese autito va muy rápido!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help Pip feel safe?",
+     "es": "¿Amigo, ayudas a que Pip esté tranquilo?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's learn together!",
+     "es": "¡Vamos a aprender juntos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.32,
+     "y": 0.8
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Gentle Toy Car!",
+     "es": "¡Zibu y el autito suave!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "zooming-too-fast",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.55
+    },
+    {
+     "who": "guest",
+     "x": 1.1
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.32,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On a sunny day in the garden, Zibu had a bright red toy car!",
+     "es": "¡En un día soleado en el jardín, Zibu tenía un autito rojo de juguete!"
+    },
+    {
+     "who": "zibu",
+     "en": "Vroom, vroom! Look at it go, Lila!",
+     "es": "¡Rum, rum! ¡Mira cómo corre, Lila!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Wow, Zibu! It rolls so fast across the grass!",
+     "es": "¡Guau, Zibu! ¡Rueda muy rápido por el pasto!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Zoom, zoom! Beep beep! Get ready, car!",
+     "es": "¡Zuum, zuum! ¡Pip pip! ¡Prepárate, autito!",
+     "mood": "laugh"
+    },
+    {
+     "who": "narrator",
+     "en": "Just then, a tiny yellow duckling waddled into the garden.",
+     "es": "En ese momento, un patito amarillo caminó hacia el jardín.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.85
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Quack, quack! Hello, friends!",
+     "es": "¡Cuac, cuac! ¡Hola, amigos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Oh! Hello, little one!",
+     "es": "¡Oh! ¡Hola, pequeñito!",
+     "mood": "surprised",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Hi there! I am Zibu!",
+     "es": "¡Hola! ¡Yo soy Zibu!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Quack! I am Pip! Look at your nice toy car!",
+     "es": "¡Cuac! ¡Soy Pip! ¡Qué lindo tu autito!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Welcome, Pip! You are so sweet and tiny!",
+     "es": "¡Bienvenido, Pip! ¡Eres tan dulce y chiquito!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Watch this, Pip! Watch how fast my car can go!",
+     "es": "¡Mira esto, Pip! ¡Mira qué rápido va mi autito!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Quack? Fast?",
+     "es": "¿Cuac? ¿Rápido?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu was very excited to show off his speedy car!",
+     "es": "¡Zibu estaba muy emocionado por mostrar su veloz autito!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "pip-gets-startled",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.55
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.32,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu pushed the toy car with a loud roar!",
+     "es": "¡Zibu empujó el autito con un gran rugido!"
+    },
+    {
+     "who": "zibu",
+     "en": "ROOOAR! Zoom, zoom, zoooom!",
+     "es": "¡ROOOAR! ¡Zuum, zuum, zuuuum!",
+     "mood": "laugh",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Whoosh! The car zoomed right past little Pip!",
+     "es": "¡Fiuuu! ¡El autito pasó zumbando junto al pequeño Pip!"
+    },
+    {
+     "who": "guest",
+     "en": "Eep! Quack!",
+     "es": "¡Uy! ¡Cuac!",
+     "mood": "scared",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Frightened by the loud noise, Pip ran behind Lila to hide.",
+     "es": "Asustado por el ruido fuerte, ¡Pip corrió detrás de Lila para esconderse!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Peep... peep...",
+     "es": "Pío... pío...",
+     "mood": "scared",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh! Where did Pip go?",
+     "es": "¡Oh! ¿A dónde se fue Pip?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Shh, little Pip... You are safe with me.",
+     "es": "Shh, pequeño Pip... Estás a salvo conmigo.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Zibu, Pip is hiding. The fast car scared him.",
+     "es": "Zibu, Pip se está escondiendo. El autito veloz lo asustó.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "He is scared? But... I was just playing...",
+     "es": "¿Tiene miedo? Pero... yo solo estaba jugando...",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Little animals are very small, Zibu. Loud, fast things are scary for them.",
+     "es": "Los animalitos son muy pequeños, Zibu. Las cosas ruidosas y rápidas les dan miedo.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh no... I am so sorry, Pip.",
+     "es": "Oh, no... Lo siento mucho, Pip.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "How can I play gently with you?",
+     "es": "¿Cómo puedo jugar suavemente contigo?",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "We can be soft and slow, Zibu. Just like this.",
+     "es": "Podemos ser suaves y lentos, Zibu. Así nada más.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu wanted to show Pip that he could be gentle.",
+     "es": "¡Zibu quería demostrarle a Pip que podía ser muy suave!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "opposites-up-and-down",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.25,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and his friends went to the grassy hill.",
+     "es": "Zibu y sus amigos fueron a la colina de pasto."
+    },
+    {
+     "who": "zibu",
+     "en": "I am sorry, Pip... I will push very slowly now.",
+     "es": "Lo siento, Pip... Ahora empujaré muy despacito.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Quack quack!",
+     "es": "¡Cua, cua!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Pip was happy! Zibu pushed the toy car gently.",
+     "es": "¡Pip estaba feliz! Zibu empujó el autito suavemente.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Look! The car is going... UP!",
+     "es": "¡Mira! El autito va... ¡ARRIBA!",
+     "mood": "happy",
+     "show": {
+      "en": "UP",
+      "es": "ARRIBA",
+      "color": "#FF5722"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "UP, UP, UP to the top of the hill!",
+     "es": "¡ARRIBA, ARRIBA, ARRIBA hasta la cima de la colina!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Wow! You are being so gentle, Zibu!",
+     "es": "¡Vaya! ¡Estás siendo muy suave, Zibu!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Now the toy car goes... DOWN!",
+     "es": "¡Ahora el autito va... ¡ABAJO!",
+     "mood": "happy",
+     "show": {
+      "en": "DOWN",
+      "es": "ABAJO",
+      "color": "#3F51B5"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly... DOWN the hill it rolls!",
+     "es": "¡Despacito... cae ABAJO por la colina!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Quack! Quack! Quack!",
+     "es": "¡Cua! ¡Cua! ¡Cua!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Great job! Up and down, nice and slow.",
+     "es": "¡Gran trabajo! Arriba y abajo, suave y lento.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Being gentle is fun!",
+     "es": "¡Ser suave es divertido!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Pip loved watching the gentle toy car.",
+     "es": "A Pip le encantó ver el autito suave.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "opposites-in-and-out",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.4
+    },
+    {
+     "who": "lila",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The soft toy car stopped at the bottom of the hill.",
+     "es": "El autito suave se detuvo al pie de la colina."
+    },
+    {
+     "who": "lila",
+     "en": "Look, Pip wants to try riding!",
+     "es": "¡Mira, Pip quiere probar a pasear!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Hop IN, little Pip!",
+     "es": "¡Súbete DENTRO, pequeñito Pip!",
+     "mood": "happy",
+     "show": {
+      "en": "IN",
+      "es": "DENTRO",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Little Pip hopped right IN the car!",
+     "es": "¡El pequeño Pip se metió DENTRO del autito!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Quack!",
+     "es": "¡Cua!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Here we go... super gentle!",
+     "es": "¡Aquí vamos... súper suave!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu pushed the car very softly around the grass.",
+     "es": "Zibu empujó el autito muy suavemente por el pasto.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Pip is having a wonderful ride!",
+     "es": "¡Pip está teniendo un paseo maravilloso!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Then the car stopped smoothly.",
+     "es": "Luego, el autito se detuvo suavemente."
+    },
+    {
+     "who": "zibu",
+     "en": "Time to hop OUT!",
+     "es": "¡Hora de salir FUERA!",
+     "mood": "happy",
+     "show": {
+      "en": "OUT",
+      "es": "FUERA",
+      "color": "#E91E63"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Pip hopped OUT onto the soft grass.",
+     "es": "Pip saltó FUERA al pasto suave.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Quack quack quack!",
+     "es": "¡Cua cua cua!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "You did it, Pip! IN and OUT!",
+     "es": "¡Lo hiciste, Pip! ¡DENTRO y FUERA!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay for gentle friends!",
+     "es": "¡Que vivan los amigos suaves!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Pip felt safe and happy playing with Zibu.",
+     "es": "Pip se sintió seguro y feliz jugando con Zibu.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "gentle-walk-by-the-river",
+   "bg": "river",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.25,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Pip walked down to the beautiful river.",
+     "es": "Zibu, Lila y Pip caminaron hacia el hermoso río."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at the calm water!",
+     "es": "¡Miren el agua tan tranquila!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "It's so quiet and lovely here.",
+     "es": "Es muy tranquilo y lindo aquí.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Watch, Pip! I will roll my car... very slowly.",
+     "es": "¡Mira, Pip! Voy a rodar mi autito... muy despacito.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu gently pushed the toy car across the ground.",
+     "es": "Zibu empujó el autito suavemente por el suelo.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Quack! Quack!",
+     "es": "¡Cua! ¡Cua!",
+     "mood": "happy",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Pip is waddling right next to the car!",
+     "es": "¡Pip está caminando justo al lado del autito!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "See? I am not driving too fast anymore!",
+     "es": "¿Ves? ¡Ya no voy demasiado rápido!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Pip felt so safe. He didn't have to run at all!",
+     "es": "Pip se sintió muy seguro. ¡No tuvo que correr para nada!"
+    },
+    {
+     "who": "guest",
+     "en": "Quack quack!",
+     "es": "¡Cua cua!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Being gentle is wonderful, Zibu.",
+     "es": "Ser suave es maravilloso, Zibu.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Slow and gentle is so much fun!",
+     "es": "¡Sí! ¡Despacio y suave es muy divertido!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Pip flapped his tiny wings with joy.",
+     "es": "Pip aleteó sus pequeñas alas de alegría.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sunset-cuddle",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.6
+    },
+    {
+     "who": "guest",
+     "x": 0.38
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.35,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, the sky turned warm and orange over the garden.",
+     "es": "Más tarde, el cielo se puso cálido y naranja sobre el jardín."
+    },
+    {
+     "who": "lila",
+     "en": "What a lovely sunset!",
+     "es": "¡Qué atardecer tan lindo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Little Pip felt tired and cozy. He sat right next to the quiet toy car.",
+     "es": "El pequeño Pip se sintió cansado y cómodo. Se sentó junto al autito en silencio."
+    },
+    {
+     "who": "guest",
+     "en": "Quack...",
+     "es": "Cua...",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Aww... Pip is resting against my car!",
+     "es": "¡Ayy... Pip está descansando junto a mi autito!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "He trusts you, Zibu, because you were so gentle.",
+     "es": "Confía en ti, Zibu, porque fuiste muy suave.",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "When we are gentle with animals, they feel safe!",
+     "es": "¡Cuando somos suaves con los animales, se sienten seguros!",
+     "mood": "happy",
+     "show": {
+      "en": "GENTLE",
+      "es": "SUAVE",
+      "color": "#FF8800"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "That's right! And then we make sweet friends.",
+     "es": "¡Así es! Y así hacemos amigos muy dulces.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Quack quack!",
+     "es": "¡Cua cua!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "I love being a gentle friend!",
+     "es": "¡Me encanta ser un amigo suave!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila gently patted Zibu's head.",
+     "es": "Lila le dio una palmadita suave a Zibu."
+    },
+    {
+     "who": "lila",
+     "en": "You have such a caring heart, Zibu.",
+     "es": "Tienes un corazón muy bondadoso, Zibu.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The toy car rested, and all three friends felt so warm and happy together.",
+     "es": "El autito descansó, y los tres amigos se sintieron muy felices juntos.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "gentle-friends-farewell",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.55
+    },
+    {
+     "who": "guest",
+     "x": 0.42
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.38,
+     "y": 0.82,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The golden sun was setting softly over the garden.",
+     "es": "El sol dorado se ponía suavemente sobre el jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Quack, quack!",
+     "es": "¡Cuac, cuac!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "It is time for Pip to go home now.",
+     "es": "Ya es hora de que Pip regrese a casa.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Thank you for playing with us, Pip!",
+     "es": "¡Gracias por jugar con nosotros, Pip!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila leaned close to the toy car.",
+     "es": "Zibu y Lila se acercaron al autito.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.34
+      },
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Soft quack!",
+     "es": "¡Cuac suave!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.42
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Little Pip gave them a warm, gentle goodbye cuddle.",
+     "es": "El pequeño Pip les dio un abrazo de despedida muy suave."
+    },
+    {
+     "who": "zibu",
+     "en": "We love being gentle with you, Pip!",
+     "es": "¡Nos encanta ser suaves contigo, Pip!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Goodbye, sweet little friend!",
+     "es": "¡Adiós, dulce amiguito!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Quack, quack! Goodbye!",
+     "es": "¡Cuac, cuac! ¡Adiós!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Pip waddled happily toward home.",
+     "es": "Pip se alejó contoneándose feliz hacia su casa.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 1.2
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Bye-bye, Pip! See you soon!",
+     "es": "¡Adiós, Pip! ¡Hasta pronto!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "What a wonderful, gentle day!",
+     "es": "¡Qué día tan maravilloso y suave!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Under the warm sunset, the two friends smiled with happy hearts.",
+     "es": "Bajo el cálido atardecer, los dos amigos sonrieron con el corazón feliz.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Gentle hands and moving slow,",
+     "es": "Manos suaves sin apuro,"
+    },
+    {
+     "who": "narrator",
+     "en": "Watch the little toy car go!",
+     "es": "el autito va seguro."
+    },
+    {
+     "who": "narrator",
+     "en": "Small and sweet, our friendly crew,",
+     "es": "A los peques a cuidar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Being gentle is good for you!",
+     "es": "¡con cariño hay que jugar!"
+    },
+    {
+     "who": "zibu",
+     "en": "Roll the car with gentle care,",
+     "es": "Ruedo el auto despacito,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Show your kindness everywhere!",
+     "es": "con amor a mi amiguito.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "No loud noise and no big fright,",
+     "es": "Sin sorpresas al andar,",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Keeping baby duck in sight!",
+     "es": "¡juntos vamos a cantar!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Gentle hands and moving slow,",
+     "es": "Manos suaves sin apuro,"
+    },
+    {
+     "who": "narrator",
+     "en": "Watch the little toy car go!",
+     "es": "el autito va seguro."
+    },
+    {
+     "who": "narrator",
+     "en": "Small and sweet, our friendly crew,",
+     "es": "A los peques a cuidar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Being gentle is good for you!",
+     "es": "¡con cariño hay que jugar!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "spin",
+     "mood": "laugh"
+    },
+    {
+     "who": "narrator",
+     "en": "Gentle hands and moving slow,",
+     "es": "Manos suaves sin apuro,"
+    },
+    {
+     "who": "narrator",
+     "en": "Watch the little toy car go!",
+     "es": "el autito va seguro."
+    },
+    {
+     "who": "narrator",
+     "en": "Small and sweet, our friendly crew,",
+     "es": "A los peques a cuidar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Being gentle is good for you!",
+     "es": "¡con cariño hay que jugar!"
+    },
+    {
+     "who": "zibu",
+     "en": "Roll the car with gentle care,",
+     "es": "Ruedo el auto despacito,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Show your kindness everywhere!",
+     "es": "con amor a mi amiguito.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "No loud noise and no big fright,",
+     "es": "Sin sorpresas al andar,",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Keeping baby duck in sight!",
+     "es": "¡juntos vamos a cantar!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Gentle hands and moving slow,",
+     "es": "Manos suaves sin apuro,"
+    },
+    {
+     "who": "narrator",
+     "en": "Watch the little toy car go!",
+     "es": "el autito va seguro."
+    },
+    {
+     "who": "narrator",
+     "en": "Small and sweet, our friendly crew,",
+     "es": "A los peques a cuidar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Being gentle is good for you!",
+     "es": "¡con cariño hay que jugar!"
+    },
+    {
+     "who": "guest",
+     "en": "Quack, quack! Gentle friends are the best!",
+     "es": "¡Cuac, cuac! ¡Los amigos suaves son los mejores!",
+     "action": "jump",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who visited Zibu and Lila in the garden?",
+     "es": "¿Quién visitó a Zibu y Lila en el jardín?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Pip the duckling!",
+     "es": "¡El patito Pip!",
+     "show": {
+      "en": "Pip",
+      "es": "Pip",
+      "color": "#FAD02C"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What toy was Zibu playing with?",
+     "es": "¿Con qué juguete estaba jugando Zibu?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "A bright red toy car!",
+     "es": "¡Un autito de juguete!",
+     "show": {
+      "en": "Toy Car",
+      "es": "Autito",
+      "color": "#E53935"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Let's be gentle! Tap your hands very softly.",
+     "es": "¡Seamos suaves! Den palmaditas muy suaves.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "One gentle tap...",
+     "es": "Una palmadita suave...",
+     "show": {
+      "en": "1",
+      "es": "1",
+      "color": "#4FC3F7"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Two gentle taps...",
+     "es": "Dos palmaditas suaves...",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#4FC3F7"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Three gentle taps! So soft and quiet!",
+     "es": "¡Tres palmaditas suaves! ¡Muy suave y tranquilo!",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#F06292"
+     },
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Did the fast car scare little Pip at first?",
+     "es": "¿El auto rápido asustó al pequeño Pip al principio?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Yes! Fast noises can be scary for small animals.",
+     "es": "¡Sí! Los ruidos rápidos asustan a los animalitos.",
+     "show": {
+      "en": "Yes",
+      "es": "Sí",
+      "color": "#FFB74D"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did Zibu roll the car up and down?",
+     "es": "¿En dónde subió y bajó el autito Zibu?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "On the grassy hill!",
+     "es": "¡En la colina de pasto!",
+     "show": {
+      "en": "Hill",
+      "es": "Colina",
+      "color": "#81C784"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How did Zibu push the toy car to make Pip happy?",
+     "es": "¿Cómo empujó Zibu el autito para que Pip fuera feliz?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Slowly and gently!",
+     "es": "¡Lento y con suavidad!",
+     "show": {
+      "en": "Gentle",
+      "es": "Suave",
+      "color": "#BA68C8"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Remember: being gentle and careful keeps small animals safe and happy!",
+     "es": "Recuerden: ser suaves y cuidadosos hace que los animales pequeños se sientan seguros y felices."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    },
+    {
+     "who": "lila",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.5,
+     "y": 0.85,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "laugh",
+     "action": "jump",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Quack, quack! Waddle and flap your wings!",
+     "es": "¡Cuac, cuac! ¡A mover el cuerpo y batir las alitas!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós!",
+     "action": "wave",
+     "mood": "happy",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep044-zibu-gentle-toy-car"
+}
