@@ -1424,5 +1424,132 @@
    ]
   }
  ],
- "id": "ep044-zibu-gentle-toy-car"
+ "id": "ep044-zibu-gentle-toy-car",
+ "short": {
+  "title": {
+   "en": "Oh no! Little Pip is scared! 🚗",
+   "es": "¡Oh no! ¡El pequeño Pip tiene miedo! 🚗"
+  },
+  "question": {
+   "en": "Can Zibu make friends with little Pip?",
+   "es": "¿Podrá Zibu ser amigo del pequeño Pip?"
+  },
+  "scenes": [
+   {
+    "id": "short-0",
+    "bg": "garden",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "lila",
+      "x": 0.5
+     },
+     {
+      "who": "guest",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "toycar",
+      "x": 0.35,
+      "y": 0.35,
+      "at": 0,
+      "anim": "bounce"
+     }
+    ],
+    "lines": [
+     {
+      "who": "zibu",
+      "mood": "surprised",
+      "action": "bigjump",
+      "en": "Oh no! Pip is hiding from my fast car!",
+      "es": "¡Oh no! ¡Pip se esconde de mi auto veloz!"
+     },
+     {
+      "who": "lila",
+      "mood": "sad",
+      "en": "Pip is so tiny, Zibu! Loud zoom-zooms scare him!",
+      "es": "¡Pip es pequeñito, Zibu! ¡Los ruidos fuertes lo asustan!"
+     },
+     {
+      "who": "zibu",
+      "mood": "sad",
+      "action": "wave",
+      "en": "Look! Can you help us show Pip we are gentle?",
+      "es": "¡Mira! ¿Nos ayudas a mostrarle a Pip que somos suaves?"
+     },
+     {
+      "who": "guest",
+      "mood": "scared",
+      "action": "shake",
+      "en": "Peep peep! Car too fast! Quack!",
+      "es": "¡Pío pío! ¡Auto muy rápido! ¡Cuac!"
+     }
+    ]
+   },
+   {
+    "id": "short-1",
+    "bg": "hill",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "lila",
+      "x": 0.5
+     },
+     {
+      "who": "guest",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "toycar",
+      "x": 0.4,
+      "y": 0.35,
+      "at": 0,
+      "anim": "bounce"
+     }
+    ],
+    "lines": [
+     {
+      "who": "zibu",
+      "mood": "happy",
+      "action": "jump",
+      "en": "I know! I will push it super softly up the hill!",
+      "es": "¡Ya sé! ¡Empujaré súper despacito por la colina!"
+     },
+     {
+      "who": "zibu",
+      "mood": "surprised",
+      "action": "spin",
+      "en": "Oops! It rolled backwards right onto my big foot!",
+      "es": "¡Ups! ¡Rodó hacia atrás directo a mi pie!"
+     },
+     {
+      "who": "lila",
+      "mood": "laugh",
+      "action": "jump",
+      "en": "Silly Zibu! Now the car is upside down!",
+      "es": "¡Zibu gracioso! ¡Ahora el autito está al revés!"
+     },
+     {
+      "who": "guest",
+      "mood": "surprised",
+      "action": "shake",
+      "en": "Quack quack! Silly car!",
+      "es": "¡Cuac cuac! ¡Autito travieso!"
+     }
+    ]
+   }
+  ]
+ }
 }
