@@ -1,0 +1,1381 @@
+{
+ "slug": "puppy-balloon-thanks",
+ "title": {
+  "en": "Zibu and the Puppy's Balloon",
+  "es": "Zibu y el globo del perrito"
+ },
+ "lesson": {
+  "en": "Remember to say thank you when someone helps you.",
+  "es": "Recuerda decir gracias cuando alguien te ayuda."
+ },
+ "guest": {
+  "species": "puppy",
+  "name": {
+   "en": "Toby",
+   "es": "Toby"
+  }
+ },
+ "thumb": {
+  "en": [
+   "CATCH THE",
+   "FLYING BALLOON!"
+  ],
+  "es": [
+   "¡ATRAPA EL",
+   "GLOBO VOLADOR!"
+  ],
+  "scene": 4
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu Learns to Say Thank You! 🎈 Big & Small Opposites for Kids",
+   "description": "Oh no! Toby the puppy loses his balloon in the garden! 🐶🎈 Zibu and Lila help Toby chase the balloon up the hill and bring it back safely. Along the way, children learn about BIG and SMALL opposites and why saying 'Thank You' brings joy to everyone! Perfect for toddlers and preschoolers aged 2-6.\n\n#ZibuAndFriends #SayThankYou #OppositesForKids #PreschoolLearning #KidsAnimation",
+   "tags": [
+    "zibu and friends",
+    "saying thank you",
+    "manners for kids",
+    "big and small opposites",
+    "puppy cartoon",
+    "balloon story for toddlers",
+    "educational video 2-6",
+    "social emotional learning",
+    "preschool lesson",
+    "kindness for toddlers"
+   ]
+  },
+  "es": {
+   "title": "¡Zibu aprende a decir Gracias! 🎈 Opuestos Grande y Pequeño para Niños",
+   "description": "¡El perrito Toby perdió su globo en el jardín! 🐶🎈 Zibu y Lila ayudan a Toby a seguir el globo por la colina hasta recuperarlo. ¡Acompaña a nuestros amigos mientras aprenden sobre los opuestos GRANDE y PEQUEÑO, y descubren la magia de decir 'Gracias'! Ideal para niños de 2 a 6 años.\n\n#ZibuYSusAmigos #DecirGracias #OpuestosParaNiños #EducaciónPreescolar #CaricaturasParaNiños",
+   "tags": [
+    "zibu y sus amigos",
+    "decir gracias",
+    "buenos modales niños",
+    "grande y pequeño opuestos",
+    "perrito animado",
+    "historias de globos",
+    "videos educativos 2 a 6 años",
+    "aprendizaje preescolar",
+    "amabilidad para niños"
+   ]
+  }
+ },
+ "object": "balloon",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Look! Toby's balloon is floating away!",
+     "es": "¡Mira! ¡El globo de Toby se vuela!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help us catch it?",
+     "es": "¿Nos ayudas a atraparlo?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's run together!",
+     "es": "¡Corramos juntos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "color": "#4A90E2",
+     "x": 0.75,
+     "y": 0.45,
+     "anim": "float"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Puppy's Balloon!",
+     "es": "¡Zibu y el globo del perrito!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "balloon-flies-away",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "color": "#4A90E2",
+     "x": 0.75,
+     "y": 0.45,
+     "at": 1,
+     "until": 13,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a bright, sunny day in the garden.",
+     "es": "Era un día brillante y soleado en el jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Woof! Woof! Look at my blue balloon!",
+     "es": "¡Guau! ¡Guau! ¡Miren mi globo azul!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Wow, Toby! It's so pretty and round!",
+     "es": "¡Wao, Toby! ¡Es tan lindo y redondito!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "It floats so gently in the air!",
+     "es": "¡Flota tan suavemente en el aire!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Toby loved playing with his beautiful balloon.",
+     "es": "A Toby le encantaba jugar con su hermoso globo."
+    },
+    {
+     "who": "guest",
+     "en": "I love my balloon so much!",
+     "es": "¡Me gusta mucho mi globo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "But suddenly... a gentle breeze started to blow! Whoosh!",
+     "es": "Pero de repente... ¡empezó a soplar una suave brisa! ¡Fiuuu!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh! Hold on tight, Toby!",
+     "es": "¡Oh! ¡Sujétalo bien, Toby!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh no! The breeze carried the balloon up into the sky!",
+     "es": "¡Oh, no! ¡La brisa se llevó el globo hacia el cielo!"
+    },
+    {
+     "who": "guest",
+     "en": "Woof... my balloon! Come back!",
+     "es": "Guau... ¡mi globo! ¡Vuelve!",
+     "mood": "sad",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't worry, Toby! We promise to help you!",
+     "es": "¡No te preocupes, Toby! ¡Te prometemos ayudarte!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! We will get your balloon back!",
+     "es": "¡Sí! ¡Recuperaremos tu globo!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Woof! Let's go follow it!",
+     "es": "¡Guau! ¡Vamos a seguirlo!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.85
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "And together, the three friends ran after the blue balloon!",
+     "es": "Y juntos, ¡los tres amigos corrieron tras el globo azul!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "chasing-up-the-hill",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.1
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": -0.3
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "color": "#4A90E2",
+     "x": 0.75,
+     "y": 0.25,
+     "at": 1,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They ran all the way up the green grassy hill.",
+     "es": "Corrieron por toda la verde colina de hierba.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      },
+      {
+       "who": "lila",
+       "to": 0.4
+      },
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Look! There it is! Floating over there!",
+     "es": "¡Miren! ¡Ahí está! ¡Flotando por allá!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "It's still high in the air!",
+     "es": "¡Todavía está muy alto en el aire!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Woof! I can reach it! Watch me jump!",
+     "es": "¡Guau! ¡Yo puedo alcanzarlo! ¡Mírenme saltar!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Toby got ready... and jumped high!",
+     "es": "Toby se preparó... ¡y saltó bien alto!",
+     "action": "bigjump"
+    },
+    {
+     "who": "guest",
+     "en": "Boing! Oh... I missed it!",
+     "es": "¡Boing! Oh... ¡no lo alcancé!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Try again, Toby! You can do it!",
+     "es": "¡Inténtalo otra vez, Toby! ¡Tú puedes!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "One... two... three... jump!",
+     "es": "Uno... dos... tres... ¡salto!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Toby jumped up as high as his puppy legs could take him!",
+     "es": "¡Toby saltó tan alto como sus patitas de perrito se lo permitieron!"
+    },
+    {
+     "who": "guest",
+     "en": "Aww... it's just a little too high for me.",
+     "es": "Oh... está un poquito alto para mí.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't give up, Toby! I have an idea!",
+     "es": "¡No te rindas, Toby! ¡Tengo una idea!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Ooh, what is your idea, Zibu?",
+     "es": "¡Ooh! ¿Cuál es tu idea, Zibu?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I can stretch my antenna way up high!",
+     "es": "¡Puedo estirar mi antena muy, muy alto!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "narrator",
+     "en": "Can Zibu stretch high enough to save the balloon?",
+     "es": "¿Podrá Zibu estirarse lo suficiente para salvar el globo?",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "zibu-antenna-reach",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.4,
+     "y": 0.2,
+     "at": 0,
+     "color": "#1E90FF",
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu took a deep breath and stretched as high as he could!",
+     "es": "¡Zibu tomó aire y se estiró lo más alto que pudo!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! My antenna is stretching... up, up, up!",
+     "es": "¡Miren! Mi antena se está estirando... ¡arriba, arriba, arriba!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "You can do it, Zibu! You are almost there!",
+     "es": "¡Tú puedes, Zibu! ¡Casi lo logras!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Woof! Go, Zibu, go!",
+     "es": "¡Guao! ¡Vamos, Zibu, vamos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu reached out... higher and higher!",
+     "es": "Zibu se estiró... ¡más y más alto!"
+    },
+    {
+     "who": "zibu",
+     "en": "I've almost got the string...",
+     "es": "Casi alcanzo el hilo...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "But suddenly... whoosh! A big breeze blew!",
+     "es": "Pero de repente... ¡fiuuu! ¡Sopló un gran viento!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh no! The wind is pushing the balloon away!",
+     "es": "¡Oh, no! ¡El viento se está llevando el globo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Oh dear! My blue balloon!",
+     "es": "¡Ay, no! ¡Mi globo azul!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "The blue balloon floated down the hill toward the quiet river grass.",
+     "es": "El globo azul flotó colina abajo hacia el pastito del río."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! It's floating down by the riverbank!",
+     "es": "¡Miren! ¡Está flotando cerca del río!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Come on, friends! Let me lead the way!",
+     "es": "¡Vamos, amigos! ¡Síganme!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.9
+      },
+      {
+       "who": "zibu",
+       "to": 0.8
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Wait for me! Woof!",
+     "es": "¡Espérenme! ¡Guao!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.95
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "And off they ran to the river grass!",
+     "es": "¡Y salieron corriendo hacia el pastito del río!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "lila-rescues-balloon",
+   "bg": "river",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.5,
+     "y": 0.45,
+     "at": 0,
+     "color": "#1E90FF",
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Down by the quiet riverbank, the blue balloon caught on soft grass.",
+     "es": "Cerca del tranquilo río, el globo azul se atoró en un pastito suave."
+    },
+    {
+     "who": "zibu",
+     "en": "There it is! Shh... let's be very gentle.",
+     "es": "¡Ahí está! Shh... vamos a acercarnos muy despacito.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "My balloon! Please don't fly away!",
+     "es": "¡Mi globo! ¡Por favor no te vueles!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Don't worry, Toby. Bunny ears, help me hop!",
+     "es": "No te preocupes, Toby. ¡Orejitas de conejo, ayúdenme a saltar!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila took a soft, gentle step toward the river grass.",
+     "es": "Lila dio un paso muy suave hacia el pastito del río.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.48
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "I got it! I caught the string!",
+     "es": "¡Lo tengo! ¡Atrapé el hilo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Hooray! Yay for Lila!",
+     "es": "¡Viva! ¡Bien hecho, Lila!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Woof! You saved my balloon!",
+     "es": "¡Guao! ¡Salvaste mi globo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila gently handed the blue balloon back to Toby.",
+     "es": "Lila le entregó el globo azul a Toby con mucho cuidado.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Here you go, Toby! Safe and sound!",
+     "es": "¡Aquí tienes, Toby! ¡Sano y salvo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yay! My balloon is back!",
+     "es": "¡Sí! ¡Tengo mi globo de vuelta!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Look how happy Toby is!",
+     "es": "¡Miren qué feliz está Toby!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Toby held his balloon string tightly and smiled so big!",
+     "es": "¡Toby sostuvo su hilo con fuerza y sonrió muy contento!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "big-and-small-learning",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "color": "blue",
+     "x": 0.75,
+     "y": 0.4,
+     "at": 0,
+     "anim": "float"
+    },
+    {
+     "what": "balloon",
+     "color": "yellow",
+     "x": 0.25,
+     "y": 0.3,
+     "at": 1,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back in the garden, Zibu brought out a big surprise!",
+     "es": "¡De vuelta en el jardín, Zibu trajo una gran sorpresa!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! I brought a giant yellow balloon!",
+     "es": "¡Miren! ¡Traje un globo amarillo gigante!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Wow, Zibu! That balloon is huge!",
+     "es": "¡Vaya, Zibu! ¡Ese globo es enorme!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Woof! It is so big!",
+     "es": "¡Guau! ¡Es tan grande!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Let's compare the two balloons together!",
+     "es": "¡Vamos a comparar los dos globos juntos!"
+    },
+    {
+     "who": "lila",
+     "en": "Toby's blue balloon is smaller!",
+     "es": "¡El globo azul de Toby es más pequeño!"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Toby's balloon is... SMALL!",
+     "es": "¡Sí! El globo de Toby es... ¡PEQUEÑO!",
+     "mood": "happy",
+     "show": {
+      "en": "SMALL",
+      "es": "PEQUEÑO",
+      "color": "#3498DB"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Small blue balloon!",
+     "es": "¡Globo azul pequeño!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "And Zibu's yellow balloon is... BIG!",
+     "es": "Y el globo amarillo de Zibu es... ¡GRANDE!",
+     "mood": "happy",
+     "show": {
+      "en": "BIG",
+      "es": "GRANDE",
+      "color": "#F1C40F"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Big! So big!",
+     "es": "¡Grande! ¡Muy grande!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "guest",
+     "en": "Big yellow balloon, small blue balloon!",
+     "es": "¡Globo amarillo grande, globo azul pequeño!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "They float so nicely side by side!",
+     "es": "¡Flotan muy bonito uno al lado del otro!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Learning big and small with friends is so much fun!",
+     "es": "¡Aprender grande y pequeño con amigos es muy divertido!"
+    }
+   ]
+  },
+  {
+   "id": "saying-thank-you",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "color": "blue",
+     "x": 0.7,
+     "y": 0.4,
+     "at": 0,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "As the sun set, the garden filled with warm colors.",
+     "es": "Al atardecer, el jardín se llenó de colores cálidos."
+    },
+    {
+     "who": "guest",
+     "en": "Zibu... Lila... thank you!",
+     "es": "Zibu... Lila... ¡gracias!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "You are so welcome, Toby!",
+     "es": "¡De nada, Toby!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Saying thank you is a wonderful thing to do!",
+     "es": "¡Decir gracias es algo maravilloso!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Toby felt so happy that his friends helped him.",
+     "es": "Toby se sintió muy feliz de que sus amigos lo ayudaran."
+    },
+    {
+     "who": "guest",
+     "en": "You helped me get my balloon back!",
+     "es": "¡Ustedes me ayudaron a recuperar mi globo!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Helping friends always makes us happy!",
+     "es": "¡Ayudar a los amigos siempre nos hace felices!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "When you say thank you, your heart feels warm inside!",
+     "es": "¡Cuando dices gracias, tu corazón se siente calientito!",
+     "action": "glow"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, thank you, thank you!",
+     "es": "¡Gracias, gracias, gracias!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Saying thank you makes everyone smile!",
+     "es": "¡Decir gracias hace sonreír a todos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "A simple thank you can brighten anyone's day.",
+     "es": "Un simple gracias puede alegrar el día de cualquiera."
+    },
+    {
+     "who": "zibu",
+     "en": "Remember to always say thank you when someone helps you!",
+     "es": "¡Recuerden decir siempre gracias cuando alguien les ayude!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Woof! Thank you, my good friends!",
+     "es": "¡Guau! ¡Gracias, mis buenos amigos!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "cozy-room-ending",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.15,
+     "y": 0.5,
+     "at": 0,
+     "anim": "float",
+     "color": "#4A90E2"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "What a wonderful, happy day with Toby!",
+     "es": "¡Qué día tan maravilloso y feliz con Toby!"
+    },
+    {
+     "who": "zibu",
+     "en": "I love helping our friends!",
+     "es": "¡Me encanta ayudar a nuestros amigos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And saying thank you feels so nice!",
+     "es": "¡Y decir gracias se siente tan bonito!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Saying thank you shows kindness to everyone.",
+     "es": "Decir gracias demuestra amabilidad a todos."
+    },
+    {
+     "who": "zibu",
+     "en": "It makes hearts happy and full of joy!",
+     "es": "¡Hace que los corazones se llenen de alegría!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Did you say thank you today, friends?",
+     "es": "¿Dijeron gracias hoy, amigos?",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Kind words always bring big, bright smiles.",
+     "es": "Las palabras amables siempre traen grandes sonrisas."
+    },
+    {
+     "who": "zibu",
+     "en": "Thank you for playing with us today!",
+     "es": "¡Gracias por jugar con nosotros hoy!",
+     "mood": "happy",
+     "show": {
+      "en": "THANK YOU",
+      "es": "GRACIAS",
+      "color": "#FFD166"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Thank you, wonderful friends!",
+     "es": "¡Sí! ¡Gracias, amigos maravillosos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Now it is time to say goodbye.",
+     "es": "Ahora es momento de decir adiós."
+    },
+    {
+     "who": "zibu",
+     "en": "Goodbye, friends! See you very soon!",
+     "es": "¡Adiós, amigos! ¡Hasta muy pronto!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye! Have a happy day!",
+     "es": "¡Chao, chao! ¡Que tengan un día feliz!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Bye-bye! See you next time!",
+     "es": "¡Chao! ¡Nos vemos la próxima vez!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.8,
+     "y": 0.3,
+     "at": 0,
+     "anim": "float",
+     "color": "#1e90ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Say thank you to your friends today!",
+     "es": "¡Di gracias a tu amigo hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "When someone helps you on your way!",
+     "es": "¡Cuando te ayude a ser feliz!"
+    },
+    {
+     "who": "narrator",
+     "en": "A happy smile, a friendly phrase,",
+     "es": "Una sonrisa y amor también,"
+    },
+    {
+     "who": "narrator",
+     "en": "Makes such a bright and sunny day!",
+     "es": "¡Nos hace a todos sonreír!"
+    },
+    {
+     "who": "zibu",
+     "mood": "surprised",
+     "action": "jump",
+     "en": "Toby lost his blue balloon!",
+     "es": "¡Toby su globo perdió!"
+    },
+    {
+     "who": "lila",
+     "mood": "happy",
+     "action": "wave",
+     "en": "We helped him get it very soon!",
+     "es": "¡Lila el globo le devolvió!"
+    },
+    {
+     "who": "zibu",
+     "mood": "happy",
+     "en": "He said thank you with a smile!",
+     "es": "¡Él dijo gracias con amor!"
+    },
+    {
+     "who": "lila",
+     "mood": "happy",
+     "action": "spin",
+     "en": "And we all danced for a while!",
+     "es": "¡Y bailamos con calor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Say thank you to your friends today!",
+     "es": "¡Di gracias a tu amigo hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "When someone helps you on your way!",
+     "es": "¡Cuando te ayude a ser feliz!"
+    },
+    {
+     "who": "narrator",
+     "en": "A happy smile, a friendly phrase,",
+     "es": "Una sonrisa y amor también,"
+    },
+    {
+     "who": "narrator",
+     "en": "Makes such a bright and sunny day!",
+     "es": "¡Nos hace a todos sonreír!"
+    },
+    {
+     "who": "zibu",
+     "mood": "happy",
+     "action": "bigjump",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canta con nosotros!"
+    },
+    {
+     "who": "narrator",
+     "en": "Say thank you to your friends today!",
+     "es": "¡Di gracias a tu amigo hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "When someone helps you on your way!",
+     "es": "¡Cuando te ayude a ser feliz!"
+    },
+    {
+     "who": "narrator",
+     "en": "A happy smile, a friendly phrase,",
+     "es": "Una sonrisa y amor también,"
+    },
+    {
+     "who": "narrator",
+     "en": "Makes such a bright and sunny day!",
+     "es": "¡Nos hace a todos sonreír!"
+    },
+    {
+     "who": "zibu",
+     "mood": "happy",
+     "action": "glow",
+     "en": "Kindness makes our hearts feel bright!",
+     "es": "¡La bondad nos hace brillar!"
+    },
+    {
+     "who": "lila",
+     "mood": "happy",
+     "action": "jump",
+     "en": "Helping friends is pure delight!",
+     "es": "¡A los amigos hay que cuidar!"
+    },
+    {
+     "who": "zibu",
+     "mood": "happy",
+     "en": "Big or small, we share the fun!",
+     "es": "¡Grande o pequeño, a compartir!"
+    },
+    {
+     "who": "lila",
+     "mood": "happy",
+     "action": "spin",
+     "en": "Say thank you to everyone!",
+     "es": "¡Di gracias antes de ir!"
+    },
+    {
+     "who": "narrator",
+     "en": "Say thank you to your friends today!",
+     "es": "¡Di gracias a tu amigo hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "When someone helps you on your way!",
+     "es": "¡Cuando te ayude a ser feliz!"
+    },
+    {
+     "who": "narrator",
+     "en": "A happy smile, a friendly phrase,",
+     "es": "Una sonrisa y amor también,"
+    },
+    {
+     "who": "narrator",
+     "en": "Makes such a bright and sunny day!",
+     "es": "¡Nos hace a todos sonreír!"
+    },
+    {
+     "who": "guest",
+     "mood": "happy",
+     "action": "jump",
+     "en": "Woof! Thank you for the happy song!",
+     "es": "¡Guau! ¡Gracias por la canción!"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Te gustó la historia? ¡Recordémosla juntos!"
+    },
+    {
+     "who": "narrator",
+     "pause": 2.5,
+     "en": "Who lost a blue balloon in the garden?",
+     "es": "¿Quién perdió un globo azul en el jardín?"
+    },
+    {
+     "who": "lila",
+     "mood": "happy",
+     "action": "wave",
+     "show": {
+      "en": "Toby",
+      "es": "Toby"
+     },
+     "en": "Toby the puppy!",
+     "es": "¡Toby el perrito!"
+    },
+    {
+     "who": "narrator",
+     "pause": 2.5,
+     "en": "What blew the balloon up into the sky?",
+     "es": "¿Qué llevó el globo hacia el cielo?"
+    },
+    {
+     "who": "zibu",
+     "mood": "surprised",
+     "action": "shake",
+     "show": {
+      "en": "Breeze",
+      "es": "Brisa"
+     },
+     "en": "A gentle breeze!",
+     "es": "¡Una suave brisa!"
+    },
+    {
+     "who": "narrator",
+     "pause": 2.5,
+     "en": "Who caught the balloon string by the river grass?",
+     "es": "¿Quién atrapó el hilo del globo en el pasto?"
+    },
+    {
+     "who": "lila",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "Lila",
+      "es": "Lila"
+     },
+     "en": "I did! Soft bunny hops helped!",
+     "es": "¡Yo! ¡Mis saltitos ayudaron!"
+    },
+    {
+     "who": "narrator",
+     "pause": 2.5,
+     "en": "Which balloon was bigger, Zibu's or Toby's?",
+     "es": "¿Qué globo era más grande, el de Zibu o el de Toby?"
+    },
+    {
+     "who": "zibu",
+     "mood": "happy",
+     "action": "bigjump",
+     "show": {
+      "en": "BIG",
+      "es": "GRANDE"
+     },
+     "en": "My yellow balloon was big!",
+     "es": "¡Mi globo amarillo era grande!"
+    },
+    {
+     "who": "narrator",
+     "pause": 2.5,
+     "en": "What kind words did Toby say when his friends helped him?",
+     "es": "¿Qué palabras dijo Toby cuando sus amigos lo ayudaron?"
+    },
+    {
+     "who": "lila",
+     "mood": "happy",
+     "action": "spin",
+     "show": {
+      "en": "THANK YOU",
+      "es": "GRACIAS"
+     },
+     "en": "Thank you!",
+     "es": "¡Muchas gracias!"
+    },
+    {
+     "who": "zibu",
+     "mood": "happy",
+     "action": "jump",
+     "en": "Let's jump like happy puppies together!",
+     "es": "¡Saltemos juntos como perritos felices!"
+    },
+    {
+     "who": "lila",
+     "mood": "happy",
+     "action": "jump",
+     "en": "Jump up high! One, two, three!",
+     "es": "¡Salta alto! ¡Uno, dos, tres!"
+    },
+    {
+     "who": "zibu",
+     "mood": "happy",
+     "action": "bigjump",
+     "en": "Boing! Boing! You jump so high!",
+     "es": "¡Boing! ¡Boing! ¡Saltan muy alto!"
+    },
+    {
+     "who": "lila",
+     "mood": "happy",
+     "action": "spin",
+     "en": "That was so much fun!",
+     "es": "¡Eso fue muy divertido!"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember to say thank you when someone helps you.",
+     "es": "Recuerda decir gracias cuando alguien te ayuda."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.8,
+     "y": 0.3,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#1e90ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14,
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!"
+    },
+    {
+     "who": "guest",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 10,
+     "en": "Woof! Bounce with your balloon!",
+     "es": "¡Guau! ¡Salta con tu globo!"
+    },
+    {
+     "who": "zibu",
+     "mood": "happy",
+     "action": "wave",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!"
+    },
+    {
+     "who": "lila",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3,
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!"
+    }
+   ]
+  }
+ ],
+ "id": "ep045-puppy-balloon-thanks"
+}
