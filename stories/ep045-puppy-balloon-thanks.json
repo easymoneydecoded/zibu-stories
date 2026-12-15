@@ -1377,5 +1377,133 @@
    ]
   }
  ],
- "id": "ep045-puppy-balloon-thanks"
+ "id": "ep045-puppy-balloon-thanks",
+ "short": {
+  "title": {
+   "en": "Oh no! Toby lost his blue balloon! 🎈",
+   "es": "¡Oh no! ¡El globo de Toby se vuela! 🎈"
+  },
+  "question": {
+   "en": "Can Zibu and friends catch the runaway balloon?",
+   "es": "¿Podrán Zibu y sus amigos atrapar el globo?"
+  },
+  "scenes": [
+   {
+    "id": "short-0",
+    "bg": "garden",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "lila",
+      "x": 0.5
+     },
+     {
+      "who": "guest",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "balloon",
+      "x": 0.7,
+      "y": 0.2,
+      "at": 0,
+      "color": "#1E90FF",
+      "anim": "float"
+     }
+    ],
+    "lines": [
+     {
+      "who": "guest",
+      "mood": "scared",
+      "action": "bigjump",
+      "en": "Oh no! My blue balloon is flying away!",
+      "es": "¡Oh no! ¡Mi globo azul se vuela!"
+     },
+     {
+      "who": "zibu",
+      "mood": "surprised",
+      "en": "Look! The wind is blowing it higher and higher!",
+      "es": "¡Miren! ¡El viento lo lleva más y más alto!"
+     },
+     {
+      "who": "lila",
+      "mood": "happy",
+      "action": "wave",
+      "en": "Can you help us catch Toby's balloon?",
+      "es": "¿Nos ayudas a atrapar el globo de Toby?"
+     },
+     {
+      "who": "guest",
+      "mood": "happy",
+      "action": "jump",
+      "en": "I will jump super high to grab it!",
+      "es": "¡Saltaré muy alto para atraparlo!"
+     }
+    ]
+   },
+   {
+    "id": "short-1",
+    "bg": "hill",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "lila",
+      "x": 0.5
+     },
+     {
+      "who": "guest",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "balloon",
+      "x": 0.5,
+      "y": 0.2,
+      "at": 0,
+      "color": "#1E90FF",
+      "anim": "float"
+     }
+    ],
+    "lines": [
+     {
+      "who": "narrator",
+      "mood": "surprised",
+      "en": "Toby jumped up as high as he could!",
+      "es": "¡Toby saltó tan alto como pudo!"
+     },
+     {
+      "who": "guest",
+      "mood": "sad",
+      "action": "shake",
+      "en": "Boing! Oh no, I missed it!",
+      "es": "¡Boing! ¡Oh no, no lo alcancé!"
+     },
+     {
+      "who": "zibu",
+      "mood": "happy",
+      "action": "glow",
+      "en": "Don't worry! I can stretch my antenna up!",
+      "es": "¡No te preocupes! ¡Puedo estirar mi antena!"
+     },
+     {
+      "who": "lila",
+      "mood": "surprised",
+      "action": "jump",
+      "en": "Look out! The wind blew it again!",
+      "es": "¡Cuidado! ¡El viento se lo llevó otra vez!"
+     }
+    ]
+   }
+  ]
+ }
 }
