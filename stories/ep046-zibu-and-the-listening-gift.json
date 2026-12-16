@@ -1,0 +1,1264 @@
+{
+ "slug": "zibu-and-the-listening-gift",
+ "title": {
+  "en": "Zibu and the Listening Gift",
+  "es": "Zibu y el regalo para escuchar"
+ },
+ "lesson": {
+  "en": "Listening to others helps us understand each other and solve problems together.",
+  "es": "Escuchar a los demás nos ayuda a entendernos y resolver problemas juntos."
+ },
+ "guest": {
+  "species": "elephant",
+  "name": {
+   "en": "Elliot",
+   "es": "Elio"
+  }
+ },
+ "thumb": {
+  "en": [
+   "WHAT IS IN",
+   "THE BIG GIFT?"
+  ],
+  "es": [
+   "¡QUÉ HAY EN",
+   "EL REGALO!"
+  ],
+  "scene": 5
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu Learns to Listen to Friends! 🎁 Count 1 to 5 | Cartoons for Kids",
+   "description": "Elliot the elephant brings five shiny gift boxes, but Zibu is too excited to listen! 🎁 Will Zibu learn to stop and listen to his friends? Watch as Zibu, Lila, and Elliot count from 1 to 5 and open a wonderful surprise together! Perfect for toddlers and preschoolers aged 2-6.\n\n#ZibuAndFriends #ListeningToOthers #CountTo5 #ToddlerCartoons #PreschoolLearning",
+   "tags": [
+    "zibu and friends",
+    "cartoons for kids",
+    "learning to listen",
+    "counting 1 to 5",
+    "toddler videos",
+    "preschool shows",
+    "elephant cartoon",
+    "gift box story",
+    "social emotional learning",
+    "kids educational video",
+    "kindness for kids",
+    "gentle cartoons"
+   ]
+  },
+  "es": {
+   "title": "¡Zibu aprende a escuchar a sus amigos! 🎁 Contar del 1 al 5 | Dibujos para niños",
+   "description": "¡Elio el elefante trae cinco hermosas cajas de regalo, pero Zibu está demasiado emocionado para escuchar! 🎁 ¿Aprenderá Zibu a detenerse y escuchar a sus amigos? ¡Acompaña a Zibu, Lila y Elio a contar del 1 al 5 y abrir una hermosa sorpresa juntos! Ideal para niños de 2 a 6 años.\n\n#ZibuYSusAmigos #AprenderAEscuchar #ContarDel1Al5 #DibujosInfantiles #EducacionPreescolar",
+   "tags": [
+    "zibu y sus amigos",
+    "dibujos para niños",
+    "aprender a escuchar",
+    "contar del 1 al 5",
+    "videos para niños pequeños",
+    "caricaturas infantiles",
+    "elefante animado",
+    "caja de regalo",
+    "aprendizaje socioemocional",
+    "videos educativos infantiles",
+    "valores para niños",
+    "dibujos animados preescolar"
+   ]
+  }
+ },
+ "object": "gift",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Elliot's gift box is shaking!",
+     "es": "¡El regalo de Elio tiembla!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us?",
+     "es": "Amigo, ¿puedes ayudarnos?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's listen together!",
+     "es": "¡Escuchemos juntos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "x": 0.35,
+     "y": 0.7
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Listening Gift!",
+     "es": "¡Zibu y el regalo para escuchar!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "elliot-arrives-with-gifts",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "x": 0.75,
+     "y": 0.65,
+     "at": 4
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a bright and sunny day in the garden!",
+     "es": "¡Era un día brillante y soleado en el jardín!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! The flowers are blooming!",
+     "es": "¡Mira, Lila! ¡Las flores están floreciendo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yes, Zibu! It's such a happy morning!",
+     "es": "¡Sí, Zibu! ¡Es una mañana muy feliz!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Look! Someone big and friendly is coming...",
+     "es": "¡Miren! Alguien grande y amigable viene..."
+    },
+    {
+     "who": "guest",
+     "en": "Hello, everyone! Toot-toot!",
+     "es": "¡Hola a todos! ¡Tút-tút!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Elliot the elephant! Yay! You came!",
+     "es": "¡Elio el elefante! ¡Sí! ¡Viniste!",
+     "mood": "surprised",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Hello, Elliot! What is that big box?",
+     "es": "¡Hola, Elio! ¿Qué es esa caja grande?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I brought a special gift box for us!",
+     "es": "¡Traje una caja de regalo especial para nosotros!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "A gift! Wow! A gift! A gift!",
+     "es": "¡Un regalo! ¡Vaya! ¡Un regalo! ¡Un regalo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Wait, Zibu... this gift has a special secret...",
+     "es": "Espera, Zibu... este regalo tiene un secreto especial...",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Hooray! I love surprises! Let's open it right now!",
+     "es": "¡Viva! ¡Me encantan las sorpresas! ¡Vamos a abrirlo ahora mismo!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "guest",
+     "en": "But Zibu... listen... first you need to...",
+     "es": "Pero Zibu... escucha... primero tienes que...",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh dear! Zibu is cheering so loudly, he cannot hear what Elliot is saying!",
+     "es": "¡Uy! Zibu está festejando tan fuerte que no puede escuchar lo que dice Elio!"
+    }
+   ]
+  },
+  {
+   "id": "first-attempt-wrong-way",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.15
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "x": 0.55,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu ran right up to the big gift box.",
+     "es": "Zibu corrió directo hacia la gran caja de regalo."
+    },
+    {
+     "who": "zibu",
+     "en": "I'll pull this big pretty ribbon off! Pull... pull!",
+     "es": "¡Voy a jalar este lindo listón grande! ¡Jalo... jalo!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu pulled with all his strength, but the box stayed closed!",
+     "es": "¡Zibu jaló con todas sus fuerzas, pero la caja se quedó cerrada!"
+    },
+    {
+     "who": "zibu",
+     "en": "Ouch... it's stuck! Why won't it open?",
+     "es": "Ay... ¡está atascada! ¿Por qué no abre?",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "guest",
+     "en": "Zibu, there is a secret button on top...",
+     "es": "Zibu, hay un botón secreto arriba...",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Maybe if I push it super hard! Push... push!",
+     "es": "¡Tal vez si la empujo muy fuerte! ¡Empujo... empujo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Be careful, Zibu! It won't move...",
+     "es": "¡Ten cuidado, Zibu! No se mueve...",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Toot! Zibu... please listen... you just need to...",
+     "es": "¡Tút! Zibu... por favor escucha... solo necesitas...",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Huff... puff... opening boxes is hard work!",
+     "es": "Uf... puf... ¡abrir cajas es un trabajo difícil!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Elliot tried to explain gently, but Zibu was making too much noise!",
+     "es": "¡Elio trató de explicarle suavemente, pero Zibu estaba haciendo mucho ruido!"
+    },
+    {
+     "who": "lila",
+     "en": "Zibu... Elliot is trying to tell us something.",
+     "es": "Zibu... Elio nos está tratando de decir algo.",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "What? Is he? I can't hear over my own bouncing!",
+     "es": "¿Qué? ¿De verdad? ¡No escucho nada con mis saltos!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu was trying so hard, but he forgot to listen!",
+     "es": "¡Zibu se estaba esforzando mucho, pero olvidó escuchar!"
+    }
+   ]
+  },
+  {
+   "id": "second-attempt-on-the-hill",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "x": 0.35,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu ran up to the sunny hill with the big gift box!",
+     "es": "¡Zibu corrió hacia la colina soleada con la gran caja de regalo!"
+    },
+    {
+     "who": "zibu",
+     "en": "Maybe if I roll it... it will pop open!",
+     "es": "Quizás si la ruedo... ¡se abrirá de golpe!",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu pushed the gift box and rolled it round and round!",
+     "es": "¡Zibu empujó la caja de regalo y la hizo rodar y rodar!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh! Zibu, stop! Be careful with the box!",
+     "es": "¡Oh! Zibu, ¡detente! ¡Ten cuidado con la caja!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Woah! It didn't open! Why is this box so tricky?",
+     "es": "¡Uf! ¡No se abrió! ¿Por qué es tan difícil esta caja?",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Toot-toot! Listen... I can explain!",
+     "es": "¡Tut-tut! Escucha... ¡puedo explicarte!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Elliot waved his trunk and tried to speak again.",
+     "es": "Elio movió su trompa e intentó hablar de nuevo."
+    },
+    {
+     "who": "zibu",
+     "en": "Wait! Maybe if I shake it really fast like this!",
+     "es": "¡Espera! ¡Tal vez si la sacudo muy rápido así!",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "Zibu... listen to Elliot! He is trying to help!",
+     "es": "Zibu... ¡escucha a Elio! ¡Él intenta ayudar!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh dear... it's still closed! What are we doing wrong?",
+     "es": "Ay, no... ¡sigue cerrada! ¿Qué estamos haciendo mal?",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Toot! Zibu... stop moving for just one minute!",
+     "es": "¡Tut! Zibu... ¡detente solo un minuto!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Poor Zibu was running around so fast, he didn't hear Elliot at all!",
+     "es": "¡Pobre Zibu corría tan rápido que no escuchaba a Elio para nada!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "listening-and-counting",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They walked into the quiet forest to take a deep breath.",
+     "es": "Caminaron hacia el bosque tranquilo para respirar hondo."
+    },
+    {
+     "who": "lila",
+     "en": "Zibu, stop... Put your hands on your cheeks and listen.",
+     "es": "Zibu, detente... Pon tus manos en tus mejillas y escucha.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.3
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Okay... I am quiet now. What is it, Elliot?",
+     "es": "De acuerdo... Ya estoy tranquilo. ¿Qué pasa, Elio?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you! Inside this box, there are five little gifts!",
+     "es": "¡Gracias! Dentro de esta caja, ¡hay cinco regalitos!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "We must tap each one in order... from one to five!",
+     "es": "¡Debemos tocar cada uno en orden... del uno al cinco!"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu listened carefully with big, open ears!",
+     "es": "¡Zibu escuchó con atención y con sus grandes orejas muy abiertas!"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh! Five gifts? Let's count them together!",
+     "es": "¡Oh! ¿Cinco regalos? ¡Vamos a contarlos juntos!",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Tap box number one!",
+     "es": "¡Toca la caja número uno!",
+     "show": {
+      "en": "1",
+      "es": "1",
+      "color": "#FF5733"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "One! And here comes number two!",
+     "es": "¡Uno! ¡Y aquí viene el número dos!",
+     "mood": "happy",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#FFC300"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Two... and three!",
+     "es": "¡Dos... y tres!",
+     "mood": "happy",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#2ECC71"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Now four... and five!",
+     "es": "¡Ahora cuatro... y cinco!",
+     "mood": "happy",
+     "show": {
+      "en": "4",
+      "es": "4",
+      "color": "#3498DB"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Five! We counted all five boxes by listening!",
+     "es": "¡Cinco! ¡Contamos las cinco cajas por haber escuchado!",
+     "action": "bigjump",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#9B59B6"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Listening carefully made everything easy and fun!",
+     "es": "¡Escuchar con atención hizo que todo fuera fácil y divertido!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "opening-the-gifts",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.48
+    },
+    {
+     "who": "guest",
+     "x": 0.72
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#FF5733"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now that Zibu listened carefully, it was time to open the boxes!",
+     "es": "¡Ahora que Zibu escuchó con atención, era el momento de abrir las cajas!"
+    },
+    {
+     "who": "zibu",
+     "en": "I am ready! Tap box number one...",
+     "es": "¡Estoy listo! Toco la caja número uno...",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Pop! The first box opened smoothly!",
+     "es": "¡Plop! ¡La primera caja se abrió suavemente!"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Now box number two!",
+     "es": "¡Yupi! ¡Ahora la caja número dos!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Tap, tap... and number three!",
+     "es": "¡Toque, toque... y la número tres!",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Number four is coming right up!",
+     "es": "¡La número cuatro ya casi llega!",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "And finally, box number five!",
+     "es": "¡Y finalmente, la caja número cinco!"
+    },
+    {
+     "who": "guest",
+     "en": "Watch this, friends!",
+     "es": "¡Miren esto, amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Pop, pop, pop! All five boxes opened just like Elliot explained.",
+     "es": "¡Plop, plop, plop! Las cinco cajas se abrieron tal como Elio explicó."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at that! It worked!",
+     "es": "¡Miren eso! ¡Funcionó!",
+     "mood": "surprised",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, a wonderful sparkly light show burst out from inside!",
+     "es": "¡De repente, un hermoso espectáculo de luces brillantes salió desde adentro!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh, it is so magical and beautiful!",
+     "es": "¡Ay, es muy mágico y hermoso!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The sparkling lights danced all around them in the air.",
+     "es": "Las luces brillantes bailaban alrededor de ellos en el aire."
+    },
+    {
+     "who": "zibu",
+     "en": "Hooray! Thank you for teaching us, Elliot!",
+     "es": "¡Hurra! ¡Gracias por enseñarnos, Elio!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone cheered together under the bright sparkling show.",
+     "es": "Todos celebraron juntos bajo el brillante espectáculo de luces.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "the-lesson-in-the-sunset",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.32
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun began to set, painting the garden in warm orange and pink.",
+     "es": "El sol comenzó a ponerse, pintando el jardín de naranja y rosa cálidos."
+    },
+    {
+     "who": "zibu",
+     "en": "Thank you, Elliot, for sharing your wonderful surprise with us.",
+     "es": "Gracias, Elio, por compartir tu hermosa sorpresa con nosotros.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "You are very welcome, my friends!",
+     "es": "¡De nada, amigos mío!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Elliot smiled gently with his big friendly trunk.",
+     "es": "Elio sonrió tiernamente con su gran trompa amigable."
+    },
+    {
+     "who": "lila",
+     "en": "We had so much fun opening the boxes together.",
+     "es": "Nos divertimos mucho abriendo las cajas juntos.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The Narrator highlights the lesson clearly for everyone.",
+     "es": "El Narrador destaca la lección claramente para todos."
+    },
+    {
+     "who": "narrator",
+     "en": "Listening to our friends with a calm heart...",
+     "es": "Escuchar a nuestros amigos con un corazón tranquilo..."
+    },
+    {
+     "who": "narrator",
+     "en": "...helps everyone solve problems and enjoy special moments together.",
+     "es": "...ayuda a todos a resolver problemas y disfrutar momentos especiales juntos."
+    },
+    {
+     "who": "zibu",
+     "en": "Listening is a super power!",
+     "es": "¡Escuchar es un superpoder!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! When we listen, we understand each other better.",
+     "es": "¡Sí! Cuando escuchamos, nos entendemos mejor.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "And every day is an adventure!",
+     "es": "¡Y todos los días son una aventura!",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "The sky grew a little darker as the stars started to peek out.",
+     "es": "El cielo se puso un poco más oscuro mientras las estrellas comenzaban a asomarse."
+    },
+    {
+     "who": "zibu",
+     "en": "What a wonderful day in the garden!",
+     "es": "¡Qué día tan maravilloso en el jardín!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Let's remember to listen every single day.",
+     "es": "Recordemos escuchar todos los días.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The friends rested happily in the cozy evening breeze.",
+     "es": "Los amigos descansaron felices con la brisa cálida de la tarde.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "warm-goodbye",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "x": 0.58,
+     "y": 0.72,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was time to put everything away neatly.",
+     "es": "Era hora de ordenar todo con mucho cuidado."
+    },
+    {
+     "who": "guest",
+     "en": "Let's stack our boxes together, one by one!",
+     "es": "¡Vamos a apilar nuestras cajas juntas, una a una!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I can help! One, two, three, four, five!",
+     "es": "¡Yo ayudo! ¡Uno, dos, tres, cuatro, cinco!",
+     "mood": "happy",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "The little gift boxes made a lovely, neat tower.",
+     "es": "Las cajitas de regalo formaron una torre hermosa y ordenada."
+    },
+    {
+     "who": "lila",
+     "en": "Look how pretty they look together!",
+     "es": "¡Miren qué bonitas se ven juntas!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for listening so well, friends.",
+     "es": "Gracias por escuchar tan bien, amigos.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Listening to friends is super fun!",
+     "es": "¡Escuchar a los amigos es súper divertido!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "And now it is time to say goodbye.",
+     "es": "Y ahora es hora de decir adiós.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Can you wave goodbye with Zibu and his friends?",
+     "es": "¿Pueden decir adiós con la mano con Zibu y sus amigos?"
+    },
+    {
+     "who": "zibu",
+     "en": "Goodbye, everyone! Remember to listen with your ears!",
+     "es": "¡Adiós a todos! ¡Recuerden escuchar con sus orejitas!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "And with your warm hearts too! Bye-bye!",
+     "es": "¡Y con su lindo corazón también! ¡Adiós!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Goodbye, little friends! See you soon!",
+     "es": "¡Adiós, amiguitos! ¡Hasta pronto!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Goodbye, friends! See you on our next sunny adventure!",
+     "es": "¡Adiós, amigos! ¡Nos vemos en nuestra próxima aventura soleada!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Listen with your heart, listen with your ear!",
+     "es": "¡Escucha con el corazón, escucha con atención!"
+    },
+    {
+     "who": "narrator",
+     "en": "When our friends are talking, magic will appear!",
+     "es": "¡Cuando un amigo nos habla, surge la ilusión!"
+    },
+    {
+     "who": "narrator",
+     "en": "Listen, listen, happy day!",
+     "es": "¡Escucha, escucha, qué gran día!"
+    },
+    {
+     "who": "narrator",
+     "en": "Now we know the better way!",
+     "es": "¡Ya sabemos qué alegría!"
+    },
+    {
+     "who": "zibu",
+     "en": "I was jumping high and loud!",
+     "es": "¡Yo saltaba muy feliz!"
+    },
+    {
+     "who": "lila",
+     "en": "Elliot spoke and made us proud!",
+     "es": "¡Elio nos habló al fin!"
+    },
+    {
+     "who": "zibu",
+     "en": "Then we stopped and heard his word!",
+     "es": "¡Y su consejo escuché!"
+    },
+    {
+     "who": "lila",
+     "en": "Best surprise we ever heard!",
+     "es": "¡Qué sorpresa tan genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Listen with your heart, listen with your ear!",
+     "es": "¡Escucha con el corazón, escucha con atención!"
+    },
+    {
+     "who": "narrator",
+     "en": "When our friends are talking, magic will appear!",
+     "es": "¡Cuando un amigo nos habla, surge la ilusión!"
+    },
+    {
+     "who": "narrator",
+     "en": "Listen, listen, happy day!",
+     "es": "¡Escucha, escucha, qué gran día!"
+    },
+    {
+     "who": "narrator",
+     "en": "Now we know the better way!",
+     "es": "¡Ya sabemos qué alegría!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Otra vez! ¡Canten con nosotros!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Listen with your heart, listen with your ear!",
+     "es": "¡Escucha con el corazón, escucha con atención!"
+    },
+    {
+     "who": "narrator",
+     "en": "When our friends are talking, magic will appear!",
+     "es": "¡Cuando un amigo nos habla, surge la ilusión!"
+    },
+    {
+     "who": "narrator",
+     "en": "Listen, listen, happy day!",
+     "es": "¡Escucha, escucha, qué gran día!"
+    },
+    {
+     "who": "narrator",
+     "en": "Now we know the better way!",
+     "es": "¡Ya sabemos qué alegría!"
+    },
+    {
+     "who": "zibu",
+     "en": "I was jumping high and loud!",
+     "es": "¡Yo saltaba muy feliz!"
+    },
+    {
+     "who": "lila",
+     "en": "Elliot spoke and made us proud!",
+     "es": "¡Elio nos habló al fin!"
+    },
+    {
+     "who": "zibu",
+     "en": "Then we stopped and heard his word!",
+     "es": "¡Y su consejo escuché!"
+    },
+    {
+     "who": "lila",
+     "en": "Best surprise we ever heard!",
+     "es": "¡Qué sorpresa tan genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Listen with your heart, listen with your ear!",
+     "es": "¡Escucha con el corazón, escucha con atención!"
+    },
+    {
+     "who": "narrator",
+     "en": "When our friends are talking, magic will appear!",
+     "es": "¡Cuando un amigo nos habla, surge la ilusión!"
+    },
+    {
+     "who": "narrator",
+     "en": "Listen, listen, happy day!",
+     "es": "¡Escucha, escucha, qué gran día!"
+    },
+    {
+     "who": "narrator",
+     "en": "Now we know the better way!",
+     "es": "¡Ya sabemos qué alegría!"
+    },
+    {
+     "who": "guest",
+     "en": "Toot-toot! Singing is so much fun!",
+     "es": "¡Toot-toot! ¡Cantar es muy divertido!",
+     "mood": "happy",
+     "action": "glow"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó el cuento? ¡Vamos a recordarlo juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Question one: Who brought the big gift box?",
+     "es": "Pregunta uno: ¿Quién trajo la caja de regalo?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Elliot the elephant!",
+     "es": "¡El elefante Elio!",
+     "show": {
+      "en": "Elliot",
+      "es": "Elio"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question two: Was Zibu listening at first?",
+     "es": "Pregunta dos: ¿Zibu escuchaba al principio?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "No, he was making too much noise!",
+     "es": "¡No, hacía mucho ruido!",
+     "show": {
+      "en": "No",
+      "es": "No"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question three: How many little gifts were inside?",
+     "es": "Pregunta tres: ¿Cuántos regalitos había dentro?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Five gifts!",
+     "es": "¡Cinco regalos!",
+     "show": {
+      "en": "5",
+      "es": "5"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question four: Where did they go to be quiet?",
+     "es": "Pregunta cuatro: ¿A dónde fueron para calmarse?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "To the quiet forest!",
+     "es": "¡Al bosque tranquilo!",
+     "show": {
+      "en": "Forest",
+      "es": "Bosque"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Question five: What is our super power?",
+     "es": "Pregunta cinco: ¿Cuál es nuestro superpoder?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Listening!",
+     "es": "¡Escuchar!",
+     "show": {
+      "en": "Listen",
+      "es": "Escuchar"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's tap our knees five times with me!",
+     "es": "¡Toquemos nuestras rodillas cinco veces conmigo!"
+    },
+    {
+     "who": "lila",
+     "en": "One, two, three, four, five!",
+     "es": "¡Uno, dos, tres, cuatro, cinco!"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! You are so good at listening!",
+     "es": "¡Genial! ¡Son muy buenos escuchando!"
+    },
+    {
+     "who": "narrator",
+     "en": "Listening to others helps us understand each other and solve problems together.",
+     "es": "Escuchar a los demás nos ayuda a entendernos y resolver problemas juntos."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Toot-toot! Move your trunk and dance along!",
+     "es": "¡Toot-toot! ¡Mueve tu trompa y baila también!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep046-zibu-and-the-listening-gift"
+}
