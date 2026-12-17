@@ -1400,5 +1400,119 @@
    ]
   }
  ],
- "id": "ep047-kiko-the-brave-frog"
+ "id": "ep047-kiko-the-brave-frog",
+ "short": {
+  "title": {
+   "en": "Oh no! Kiko is too scared to play! 🐸",
+   "es": "¡Ay no! ¡Kiko tiene miedo de jugar! 🐸"
+  },
+  "question": {
+   "en": "Will Kiko be brave and try?",
+   "es": "¿Será Kiko valiente para intentar?"
+  },
+  "scenes": [
+   {
+    "id": "short-0",
+    "bg": "beach",
+    "time": "day",
+    "cast": [
+     {
+      "who": "guest",
+      "x": 0.18
+     },
+     {
+      "who": "zibu",
+      "x": 0.5
+     },
+     {
+      "who": "lila",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "bucket",
+      "x": 0.5,
+      "y": 0.3,
+      "at": 0,
+      "anim": "bounce"
+     }
+    ],
+    "lines": [
+     {
+      "who": "guest",
+      "mood": "scared",
+      "action": "shake",
+      "en": "Ribbit! What is that big round thing?",
+      "es": "¡Croac! ¿Qué es esa cosa tan grande?"
+     },
+     {
+      "who": "zibu",
+      "mood": "surprised",
+      "action": "bigjump",
+      "en": "Look, Kiko! It is a fun bucket!",
+      "es": "¡Mira, Kiko! ¡Es una cubeta divertida!"
+     },
+     {
+      "who": "lila",
+      "mood": "happy",
+      "action": "wave",
+      "en": "Can you help him touch it?",
+      "es": "¿Nos ayudas a que la toque?"
+     }
+    ]
+   },
+   {
+    "id": "short-1",
+    "bg": "river",
+    "time": "day",
+    "cast": [
+     {
+      "who": "guest",
+      "x": 0.18
+     },
+     {
+      "who": "zibu",
+      "x": 0.5
+     },
+     {
+      "who": "lila",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "bucket",
+      "x": 0.2,
+      "y": 0.4,
+      "at": 0,
+      "anim": "float"
+     }
+    ],
+    "lines": [
+     {
+      "who": "guest",
+      "mood": "laugh",
+      "action": "jump",
+      "en": "I will try to scoop some sand!",
+      "es": "¡Intentaré tomar un poco de arena!"
+     },
+     {
+      "who": "zibu",
+      "mood": "surprised",
+      "action": "spin",
+      "en": "Oh no! It fell on my foot!",
+      "es": "¡Ay no! ¡Se cayó en mi pie!"
+     },
+     {
+      "who": "lila",
+      "mood": "happy",
+      "action": "wave",
+      "en": "Oops! Let us try again!",
+      "es": "¡Ups! ¡Intentemos otra vez!"
+     }
+    ]
+   }
+  ]
+ }
 }
