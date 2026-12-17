@@ -1,0 +1,1404 @@
+{
+ "slug": "kiko-the-brave-frog",
+ "title": {
+  "en": "Zibu and the Brave Little Frog",
+  "es": "Zibu y la ranita valiente"
+ },
+ "lesson": {
+  "en": "Being brave when trying something new",
+  "es": "Ser valiente al intentar algo nuevo"
+ },
+ "guest": {
+  "species": "frog",
+  "name": {
+   "en": "Kiko",
+   "es": "Kiko"
+  }
+ },
+ "thumb": {
+  "en": [
+   "KIKO IS SO",
+   "SCARED TO TRY!"
+  ],
+  "es": [
+   "¡KIKO TIENE",
+   "MUCHO MIEDO!"
+  ],
+  "scene": 5
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Brave Little Frog 🐸 Learn to Try New Things & Emotions!",
+   "description": "Kiko the frog sees a bucket and spade for the very first time! 🐸\nAt first, trying something unfamiliar feels a little scary.\nWith gentle encouragement from Zibu and Lila, Kiko learns to be brave! 🌟\nChildren will discover how to recognize emotions: happy, sad, and surprised! 😊😢😲\nPerfect for toddlers and preschoolers aged 2 to 6.\n#ZibuAndFriends #LearnEmotions #BeBrave #KidsCartoons #ToddlerLearning",
+   "tags": [
+    "Zibu and Friends",
+    "kids cartoon",
+    "learn emotions",
+    "being brave",
+    "frog cartoon",
+    "bucket and spade",
+    "preschool learning",
+    "toddler video",
+    "happy sad surprised",
+    "social emotional learning",
+    "educational series",
+    "kindness for kids"
+   ]
+  },
+  "es": {
+   "title": "Zibu y la Ranita Valiente 🐸 ¡Aprende a Probar Cosas Nuevas y Emociones!",
+   "description": "¡La ranita Kiko ve una cubeta y una pala por primera vez! 🐸\nAl principio, probar algo desconocido da un poquito de miedo.\n¡Con el cariño de Zibu y Lila, Kiko aprende a ser muy valiente! 🌟\nLos niños aprenderán a reconocer emociones: feliz, triste y sorprendido. 😊😢😲\nIdeal para niños pequeños y de edad preescolar de 2 a 6 años.\n#ZibuYSusAmigos #AprenderEmociones #SerValiente #CaricaturasInfantiles #EducacionPreescolar",
+   "tags": [
+    "Zibu y sus amigos",
+    "caricaturas para niños",
+    "aprender emociones",
+    "ser valiente",
+    "ranita infantil",
+    "cubeta y pala",
+    "videos educativos",
+    "preescolar",
+    "feliz triste sorprendido",
+    "aprendizaje socioemocional",
+    "dibujos animados",
+    "valores para niños"
+   ]
+  }
+ },
+ "object": "bucket",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Look! Kiko the frog hops away!",
+     "es": "¡Miren! ¡La ranita Kiko salta lejos!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "He is nervous to try!",
+     "es": "¡Tiene miedo de intentar!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help him be brave?",
+     "es": "¿Nos ayudas a darle valor?",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.48,
+     "y": 0.75,
+     "color": "#FFD13B"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Brave Little Frog!",
+     "es": "¡Zibu y la ranita valiente!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "kiko-sees-the-bucket",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 1.15
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.35,
+     "y": 0.75,
+     "at": 0,
+     "color": "#FFD13B"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a bright, sunny day at the warm beach.",
+     "es": "Era un día brillante y soleado en la cálida playa."
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila were having fun playing in the sand.",
+     "es": "Zibu y Lila se divertían jugando en la arena."
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! My sandcastle is getting bigger and bigger!",
+     "es": "¡Mira, Lila! ¡Mi castillo de arena se hace más y más grande!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "It looks wonderful, Zibu! The bucket helps so much!",
+     "es": "¡Se ve maravilloso, Zibu! ¡La cubeta ayuda mucho!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Hop... hop... hop! Someone was coming over the sand!",
+     "es": "¡Hop... hop... hop! ¡Alguien venía por la arena!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.8
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! What a big, sunny beach!",
+     "es": "¡Croac! ¡Qué playa tan grande y soleada!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "It was Kiko the little frog! Then, he stopped.",
+     "es": "¡Era Kiko la ranita! De pronto, se detuvo."
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit? What is that bright round thing?",
+     "es": "¿Croac? ¿Qué es esa cosa redonda y brillante?",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko stopped abruptly. His big eyes grew wide!",
+     "es": "¡Kiko se detuvo en seco! ¡Sus grandes ojos se abrieron mucho!"
+    },
+    {
+     "who": "lila",
+     "en": "Look, Zibu! A cute little frog is watching us!",
+     "es": "¡Mira, Zibu! ¡Una linda ranita nos está mirando!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Hello! I am Zibu, and this is Lila!",
+     "es": "¡Hola! ¡Yo soy Zibu, y ella es Lila!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Come play with us! It is very fun!",
+     "es": "¡Ven a jugar con nosotros! ¡Es muy divertido!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit... play? But... what is that thing?",
+     "es": "Croac... ¿jugar? Pero... ¿qué es esa cosa?",
+     "mood": "scared"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko wanted to play, but he felt very hesitant.",
+     "es": "Kiko quería jugar, pero se sentía muy indeciso.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "kiko-feels-nervous",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.48,
+     "y": 0.75,
+     "at": 0,
+     "color": "#FFD13B"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu gently pushed the bucket forward for Kiko to see.",
+     "es": "Zibu empujó suavemente la cubeta para que Kiko la viera.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "It is a bucket! It makes pretty sand shapes!",
+     "es": "¡Es una cubeta! ¡Hace figuras lindas de arena!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit... oh dear!",
+     "es": "Croac... ¡ay, no!",
+     "mood": "scared",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.88
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko shrank back. He croaked softly with worry.",
+     "es": "Kiko retrocedió. Dio un croac bajito y preocupado."
+    },
+    {
+     "who": "guest",
+     "en": "I... I have never used tools before.",
+     "es": "Yo... nunca he usado herramientas antes.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "That is okay, Kiko. New things can feel scary.",
+     "es": "Está bien, Kiko. Las cosas nuevas pueden dar miedo.",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! We can be unsure together!",
+     "es": "¡Sí! ¡Podemos tener dudas juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "My hands are just little webbed feet...",
+     "es": "Mis manos son solo patitas de rana...",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "And your little hands are wonderful!",
+     "es": "¡Y tus patitas son maravillosas!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila smiled warmly to help Kiko feel safe.",
+     "es": "Lila sonrió con ternura para que Kiko se sintiera seguro."
+    },
+    {
+     "who": "zibu",
+     "en": "You do not have to touch it right now.",
+     "es": "No tienes que tocarla ahora mismo.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit... really? You are not upset?",
+     "es": "Croac... ¿de verdad? ¿No están enojados?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Not at all, Kiko! We are your friends.",
+     "es": "¡Para nada, Kiko! Somos tus amigos.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko took a tiny breath. His heart felt a little braver.",
+     "es": "Kiko respiró hondo. Su corazón se sintió un poquito más valiente.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "taking-the-first-step",
+   "bg": "river",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.55,
+     "y": 0.8,
+     "at": 0,
+     "color": "#FFCC00"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The friends walked to the riverbank. The sand here was soft and quiet.",
+     "es": "Los amigos fueron a la orilla del río. La arena allí era suave y tranquila."
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Kiko! Wet sand is so fun to scoop!",
+     "es": "¡Mira, Kiko! ¡La arena mojada es muy divertida!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Here is the little spade, Kiko. You can hold it!",
+     "es": "Aquí está la pequeña pala, Kiko. ¡Tú puedes tomarla!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit... it feels cold and smooth.",
+     "es": "Croac... se siente fría y suave.",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko took a big, deep breath.",
+     "es": "Kiko respiró hondo, muy hondo."
+    },
+    {
+     "who": "guest",
+     "en": "I am ready. I will be brave!",
+     "es": "Estoy listo. ¡Seré valiente!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "With his green hand, Kiko scooped up the wet sand!",
+     "es": "¡Con su manita verde, Kiko levantó la arena mojada!"
+    },
+    {
+     "who": "guest",
+     "en": "Plop! Right into the yellow bucket!",
+     "es": "¡Plop! ¡Directo a la cubeta amarilla!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Hooray! You did it, Kiko!",
+     "es": "¡Hurra! ¡Lo hiciste, Kiko!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "You were so brave! Look at that scoop!",
+     "es": "¡Fuiste muy valiente! ¡Mira cuánta arena!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Can I scoop some more?",
+     "es": "¡Croac! ¿Puedo poner un poco más?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Let's fill the whole bucket together!",
+     "es": "¡Sí! ¡Vamos a llenar toda la cubeta juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Scoop by scoop, the bucket became full to the top!",
+     "es": "¡Palada tras palada, la cubeta se llenó hasta el tope!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-emotions",
+   "bg": "river",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.68
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.58,
+     "y": 0.78,
+     "at": 0,
+     "color": "#FFCC00"
+    }
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "en": "One, two, three... flip!",
+     "es": "Uno, dos, tres... ¡la vuelta!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko lifted the bucket. A perfect sand castle appeared!",
+     "es": "Kiko levantó la cubeta. ¡Apareció un castillo de arena perfecto!"
+    },
+    {
+     "who": "guest",
+     "en": "Whoa! It made a castle! Ribbit!",
+     "es": "¡Guau! ¡Hizo un castillo! ¡Croac!",
+     "mood": "surprised",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "At first, Kiko felt a little scared and SAD.",
+     "es": "Al principio, Kiko tuvo miedo y se sintió TRISTE.",
+     "show": {
+      "en": "SAD",
+      "es": "TRISTE",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "I was nervous because it was new to me.",
+     "es": "Estaba nervioso porque era nuevo para mí.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, Kiko felt very SURPRISED!",
+     "es": "¡Luego, Kiko se sintió muy SORPRENDIDO!",
+     "show": {
+      "en": "SURPRISED",
+      "es": "SORPRENDIDO",
+      "color": "#F5A623"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "The castle was so round and pretty!",
+     "es": "¡El castillo quedó tan redondo y lindo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "And now, Kiko feels so HAPPY!",
+     "es": "¡Y ahora, Kiko se siente muy FELIZ!",
+     "show": {
+      "en": "HAPPY",
+      "es": "FELIZ",
+      "color": "#7ED321"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "I tried something new! I am brave!",
+     "es": "¡Intenté algo nuevo! ¡Soy valiente!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "You are very brave, Kiko!",
+     "es": "¡Eres muy valiente, Kiko!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Trying new things is wonderful!",
+     "es": "¡Intentar cosas nuevas es maravilloso!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Let's make an even bigger castle!",
+     "es": "¡Croac! ¡Hagamos un castillo todavía más grande!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko hopped with joy. Being brave felt so good!",
+     "es": "Kiko saltó de alegría. ¡Ser valiente se sentía muy bien!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "building-with-confidence",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.65,
+     "y": 0.75,
+     "at": 0,
+     "color": "bright-blue"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Full of confidence, Kiko carried the bucket and spade to the garden.",
+     "es": "Lleno de confianza, Kiko llevó el balde y la pala al jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Look! I can carry it all by myself!",
+     "es": "¡Miren! ¡Puedo llevarlo yo solito!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "That is wonderful, Kiko! You are so strong!",
+     "es": "¡Qué maravilla, Kiko! ¡Eres muy fuerte!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko scooped earth and filled the bucket without any fear at all.",
+     "es": "Kiko cavó la tierra y llenó el balde sin ningún miedo."
+    },
+    {
+     "who": "guest",
+     "en": "Scoop, scoop, scoop! Into the bucket it goes!",
+     "es": "¡Pala, pala, pala! ¡Adentro del balde va!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's make a big sand tower together!",
+     "es": "¡Hagamos una gran torre de arena juntos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila rushed over to help their brave little friend.",
+     "es": "Zibu y Lila se apresuraron a ayudar a su valiente amiguito.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      },
+      {
+       "who": "lila",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "I will help you pat the top nice and smooth.",
+     "es": "Te ayudaré a alisar la parte de arriba muy bonita.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Lila! Teamwork is so much fun!",
+     "es": "¡Gracias, Lila! ¡Trabajar en equipo es muy divertido!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "They laughed and patted the earth together as a happy team.",
+     "es": "Se rieron y palmearon la tierra juntos como un equipo feliz.",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Pat, pat, pat! Almost done!",
+     "es": "¡Palma, palma, palma! ¡Casi listo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "We did it! Look at our tower!",
+     "es": "¡Lo logramos! ¡Miren nuestra torre!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko felt so proud of his wonderful new skills.",
+     "es": "Kiko se sentía muy orgulloso de sus nuevas y maravillosas habilidades.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sharing-the-brave-joy",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0,
+     "until": 6,
+     "color": "bright-blue"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Together, the three friends lifted the bucket up high...",
+     "es": "Juntos, los tres amigos levantaron el balde muy alto..."
+    },
+    {
+     "who": "zibu",
+     "en": "Ready... set... lift!",
+     "es": "Listos... fuera... ¡arriba!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "...to reveal their biggest creation yet!",
+     "es": "...para revelar su creación más grande hasta ahora."
+    },
+    {
+     "who": "guest",
+     "en": "Oh! It's a majestic sand castle!",
+     "es": "¡Oh! ¡Es un castillo de arena majestuoso!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "It is the prettiest castle in the whole garden!",
+     "es": "¡Es el castillo más bonito de todo el jardín!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko raised his spade like a little victory flag.",
+     "es": "Kiko levantó su pala como una pequeña bandera de victoria.",
+     "action": "glow"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Thank you, my dear friends, for helping me try!",
+     "es": "¡Croac! ¡Gracias, queridos amigos, por ayudarme a intentar!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "You were so brave today, Kiko!",
+     "es": "¡Fuiste muy valiente hoy, Kiko!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "They celebrated how wonderful it feels to grow and learn.",
+     "es": "Celebraron lo maravilloso que se siente crecer y aprender."
+    },
+    {
+     "who": "lila",
+     "en": "Being brave is easier when friends are with you.",
+     "es": "Ser valiente es más fácil cuando los amigos están contigo.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! I am so glad I played today!",
+     "es": "¡Sí! ¡Qué alegría que jugué hoy!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "The garden echoed with happy cheers and joyful frog hops.",
+     "es": "El jardín resonó con alegres vivas y saltos felices de rana.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sunset-friendship",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.28
+    },
+    {
+     "who": "lila",
+     "x": 0.48
+    },
+    {
+     "who": "guest",
+     "x": 0.72
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.6,
+     "y": 0.75,
+     "at": 0,
+     "color": "#FFCC00"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sky turned warm and golden over the quiet garden.",
+     "es": "El cielo se puso cálido y dorado sobre el tranquilo jardín."
+    },
+    {
+     "who": "lila",
+     "en": "Look at the pretty sunset! What a wonderful day.",
+     "es": "¡Miren el lindo atardecer! Qué día tan maravilloso.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Croak... I am a little tired now.",
+     "es": "Croac... ahora estoy un poquito cansado.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "You worked so hard with the bucket, Kiko!",
+     "es": "¡Trabajaste muy duro con la cubeta, Kiko!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Kiko sat down softly beside the bright yellow bucket.",
+     "es": "Kiko se sentó suavemente junto a la brillante cubeta amarilla.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.68
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "At first... I was so nervous to try.",
+     "es": "Al principio... me daba muchos nervios intentar.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "It is okay! Brand new things can feel tricky.",
+     "es": "¡Está bien! Las cosas nuevecitas pueden dar miedo.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! But you were brave, Kiko!",
+     "es": "¡Sí! ¡Pero fuiste muy valiente, Kiko!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Being brave opens the door to big, happy adventures.",
+     "es": "Ser valiente abre la puerta a grandes aventuras felices.",
+     "show": {
+      "en": "BRAVE",
+      "es": "VALIENTE",
+      "color": "#FFA500"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, friends! I love you so much!",
+     "es": "¡Gracias, amigos! ¡Los quiero mucho!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.38
+      }
+     ],
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Aw, big hugs for our brave froggy friend!",
+     "es": "¡Aww, un gran abrazo para nuestra ranita valiente!",
+     "mood": "laugh"
+    },
+    {
+     "who": "zibu",
+     "en": "Will you play with the bucket again tomorrow?",
+     "es": "¿Jugarás con la cubeta otra vez mañana?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes, ribbit! We can build even bigger towers!",
+     "es": "¡Sí, croac! ¡Podemos construir torres todavía más grandes!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Good night, brave little frog. Good night, happy friends.",
+     "es": "Buenas noches, ranita valiente. Buenas noches, amigos felices.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    },
+    {
+     "who": "lila",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.5,
+     "y": 0.75,
+     "at": 0,
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Take a breath and try something new!",
+     "es": "¡Toma aire e intenta algo nuevo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "There is so much that you can do!",
+     "es": "¡Hay tanto que tú puedes hacer!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a step and do not fear,",
+     "es": "Da un paso y no tengas temor,",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Your good friends are always near!",
+     "es": "¡Tus amigos te dan su calor!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Hold the bucket, fill it high!",
+     "es": "Toma el balde y llénalo ya,",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Reach your hands up to the sky!",
+     "es": "¡Hasta el cielo tu risa irá!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Brave little froggy, hop and play!",
+     "es": "Ranita valiente, ponte a jugar,",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "We can learn a lot today!",
+     "es": "¡Mucho hoy vamos a celebrar!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a breath and try something new!",
+     "es": "¡Toma aire e intenta algo nuevo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "There is so much that you can do!",
+     "es": "¡Hay tanto que tú puedes hacer!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a step and do not fear,",
+     "es": "Da un paso y no tengas temor,",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Your good friends are always near!",
+     "es": "¡Tus amigos te dan su calor!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a breath and try something new!",
+     "es": "¡Toma aire e intenta algo nuevo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "There is so much that you can do!",
+     "es": "¡Hay tanto que tú puedes hacer!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a step and do not fear,",
+     "es": "Da un paso y no tengas temor,",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Your good friends are always near!",
+     "es": "¡Tus amigos te dan su calor!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Hold the bucket, fill it high!",
+     "es": "Toma el balde y llénalo ya,",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Reach your hands up to the sky!",
+     "es": "¡Hasta el cielo tu risa irá!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Brave little froggy, hop and play!",
+     "es": "Ranita valiente, ponte a jugar,",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "We can learn a lot today!",
+     "es": "¡Mucho hoy vamos a celebrar!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a breath and try something new!",
+     "es": "¡Toma aire e intenta algo nuevo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "There is so much that you can do!",
+     "es": "¡Hay tanto que tú puedes hacer!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a step and do not fear,",
+     "es": "Da un paso y no tengas temor,",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Your good friends are always near!",
+     "es": "¡Tus amigos te dan su calor!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! I was brave and tried!",
+     "es": "¡Croac! ¡Fui muy valiente y lo intenté!",
+     "mood": "happy",
+     "action": "bigjump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.5,
+     "y": 0.75,
+     "at": 0,
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Recordémosla juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Who came hopping onto the warm beach?",
+     "es": "¿Quién vino saltando a la playa?",
+     "mood": "happy",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Kiko the little frog!",
+     "es": "¡Kiko la ranita!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "Kiko",
+      "es": "Kiko",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What yellow toy did Kiko feel nervous to touch?",
+     "es": "¿Qué juguete amarillo le daba miedo tocar a Kiko?",
+     "mood": "happy",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "The sand bucket!",
+     "es": "¡El balde de arena!",
+     "mood": "happy",
+     "action": "wave",
+     "show": {
+      "en": "Bucket",
+      "es": "Balde",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did Kiko scoop into the bucket first?",
+     "es": "¿Qué recogió Kiko en el balde primero?",
+     "mood": "happy",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Wet sand!",
+     "es": "¡Arena mojada!",
+     "mood": "happy",
+     "action": "spin",
+     "show": {
+      "en": "Wet Sand",
+      "es": "Arena mojada",
+      "color": "#E0A96D"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did they build together at the river?",
+     "es": "¿Qué construyeron juntos en el río?",
+     "mood": "happy",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "A pretty castle!",
+     "es": "¡Un lindo castillo!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "Castle",
+      "es": "Castillo",
+      "color": "#81D4FA"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's hop like brave little frogs! Ready?",
+     "es": "¡Saltemos como ranitas valientes! ¿Listos?",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Hop one! Hop two! Hop three!",
+     "es": "¡Un salto! ¡Dos saltos! ¡Tres saltos!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#FF69B4"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Ribbit! Big hops, everyone!",
+     "es": "¡Croac! ¡Saltos grandes para todos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "How many friends built the big sand tower?",
+     "es": "¿Cuántos amigos construyeron la gran torre?",
+     "mood": "happy",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Three brave friends!",
+     "es": "¡Tres amigos valientes!",
+     "mood": "happy",
+     "action": "wave",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Being brave when trying something new brings so much fun!",
+     "es": "¡Ser valiente al intentar algo nuevo trae mucha diversión!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    },
+    {
+     "who": "lila",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 0,
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "bigjump",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Ribbit! Hop, wiggle, and shake your feet!",
+     "es": "¡Croac! ¡Salten y muevan los pies al compás!",
+     "mood": "happy",
+     "action": "shake",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep047-kiko-the-brave-frog"
+}
