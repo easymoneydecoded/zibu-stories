@@ -29,7 +29,8 @@ MODELS = [os.getenv("GEMINI_MODEL")] if os.getenv("GEMINI_MODEL") else [
 
 # Estilo nuevo (2026-11-25): solo lo que tiene dibujo hecho con IA en public/v2 (aprobado). Cada episodio lleva un
 # invitado y un objeto que no han salido desde que empezo el estilo nuevo; cuando se gastan todos, al azar.
-SPECIES = ["puppy", "kitten", "bear", "duckling", "frog", "piglet", "owl", "mouse", "elephant", "giraffe"]
+SPECIES = ["puppy", "kitten", "bear", "duckling", "frog", "piglet", "owl", "mouse", "elephant", "giraffe",
+           "panda", "penguin", "lion", "fox", "turtle", "hedgehog", "unicorn", "hippo", "monkey", "dinosaur"]
 OBJETOS = {   # nombre en ingles para Gemini
     "ball": "beach ball", "balloon": "balloon", "kite": "kite", "gift": "gift box", "apple": "apple",
     "cookie": "cookie", "cupcake": "cupcake", "flower": "flower", "butterfly": "butterfly", "umbrella": "umbrella",

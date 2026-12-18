@@ -100,7 +100,8 @@ const FONDOS_V2 = ["garden-day", "garden-sunset", "garden-night", "forest-day", 
   "room-day"];
 export const fondo = (bg: string, time: string) =>
   [`${bg}-${time}`, `${bg}-day`, `garden-${time}`].find((x) => FONDOS_V2.includes(x)) ?? "garden-day";
-export const INVITADOS_V2 = ["puppy", "kitten", "bear", "duckling", "frog", "piglet", "owl", "mouse", "elephant", "giraffe"];
+export const INVITADOS_V2 = ["puppy", "kitten", "bear", "duckling", "frog", "piglet", "owl", "mouse", "elephant", "giraffe",
+  "panda", "penguin", "lion", "fox", "turtle", "hedgehog", "unicorn", "hippo", "monkey", "dinosaur"];
 
 const GROUND = 1010; // linea del suelo (px) donde apoyan los pies
 const ease = Easing.inOut(Easing.cubic);

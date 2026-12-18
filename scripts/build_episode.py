@@ -52,11 +52,22 @@ GUEST_VOICES = {
     "mouse": {"en": ("af_sky", 1.08, 7), "es": ("ef_dora", 1.1, 10)},
     "elephant": {"en": ("am_michael", 0.97, 2), "es": ("em_alex", 0.97, 2)},
     "giraffe": {"en": ("af_nicole", 1.02, 5), "es": ("ef_dora", 1.02, 6)},
+    "panda": {"en": ("am_michael", 1.0, 3), "es": ("em_alex", 1.0, 3)},
+    "penguin": {"en": ("af_jessica", 1.06, 7), "es": ("ef_dora", 1.06, 8)},
+    "lion": {"en": ("am_fenrir", 0.96, 1), "es": ("em_alex", 0.96, 1)},
+    "fox": {"en": ("af_kore", 1.04, 5), "es": ("ef_dora", 1.04, 5)},
+    "turtle": {"en": ("bm_george", 0.9, 2), "es": ("em_alex", 0.9, 2)},
+    "hedgehog": {"en": ("af_sky", 1.06, 8), "es": ("ef_dora", 1.08, 9)},
+    "unicorn": {"en": ("af_nicole", 1.04, 7), "es": ("ef_dora", 1.04, 8)},
+    "hippo": {"en": ("am_michael", 0.94, 0), "es": ("em_alex", 0.94, 0)},
+    "monkey": {"en": ("am_echo", 1.08, 6), "es": ("em_alex", 1.08, 6)},
+    "dinosaur": {"en": ("am_fenrir", 1.02, 4), "es": ("em_alex", 1.02, 4)},
 }
 GUEST_PT = {"puppy": ("pm_alex", 1.02, 5), "bear": ("pm_santa", 0.95, 1), "frog": ("pm_alex", 1.0, 4),
             "owl": ("pm_santa", 0.92, 0), "star": ("pf_dora", 1.0, 8), "kitten": ("pf_dora", 1.04, 7),
             "duckling": ("pf_dora", 1.06, 9), "piglet": ("pf_dora", 1.0, 6), "mouse": ("pf_dora", 1.1, 10),
-            "elephant": ("pm_santa", 0.97, 2), "giraffe": ("pf_dora", 1.02, 6)}
+            "elephant": ("pm_santa", 0.97, 2), "giraffe": ("pf_dora", 1.02, 6),
+            "panda": ("pm_alex", 1.0, 3), "penguin": ("pf_dora", 1.06, 8), "lion": ("pm_santa", 0.96, 1), "fox": ("pf_dora", 1.04, 5), "turtle": ("pm_santa", 0.9, 2), "hedgehog": ("pf_dora", 1.08, 9), "unicorn": ("pf_dora", 1.04, 8), "hippo": ("pm_santa", 0.94, 0), "monkey": ("pm_alex", 1.08, 6), "dinosaur": ("pm_alex", 1.02, 4)}
 for _esp, _voz in GUEST_PT.items():
     GUEST_VOICES[_esp]["pt"] = _voz
 LANG_CODE = {"en": "en-us", "es": "es", "pt": "pt-br"}
