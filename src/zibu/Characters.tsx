@@ -100,12 +100,15 @@ export const SPECIES = {
   piglet: { body: "#ffb3c7", belly: "#ffd6e1", accent: "#ff8aa8", ears: "pointy", snout: "pig" },
   owl: { body: "#9b7653", belly: "#e8d3b0", accent: "#6b4f35", ears: "tufts", snout: "beak" },
   mouse: { body: "#b8b8c8", belly: "#e8e8f0", accent: "#ff9fb8", ears: "big", snout: "whiskers" },
+  elephant: { body: "#a9bfd6", belly: "#dce7f2", accent: "#7f97b3", ears: "big", snout: "none" },
+  giraffe: { body: "#ffcf5a", belly: "#fff0b8", accent: "#d98a2b", ears: "round", snout: "muzzle" },
 } as const;
 export type Species = keyof typeof SPECIES | "star";
 
 export const Critter: React.FC<{ s: CharState; species: keyof typeof SPECIES; size?: number }> = ({ s, species, size = 260 }) => {
   const { dy, rot, dx, wave, frame } = useMotion(s, 5);
-  const sp = SPECIES[species];
+  // un animal que este dibujo antiguo no conoce (los nuevos solo existen en public/v2) usa el osito en vez de romper el render
+  const sp = SPECIES[species] ?? SPECIES.bear;
   const arm = wave ? -12 - Math.sin(frame / 4) * 22 : s.dancing ? -20 - Math.sin(frame / 5) * 30 : -55 - Math.sin(frame / 12) * 6;
   const beak = sp.snout === "beak";
   const open = s.talk ? 6 + Math.abs(Math.sin(frame / 2.3)) * 14 : 2;
