@@ -1,0 +1,1414 @@
+{
+ "slug": "zibu-and-the-beach-shell",
+ "title": {
+  "en": "Zibu and the Special Shell",
+  "es": "Zibu y la caracolita especial"
+ },
+ "lesson": {
+  "en": "Sharing with friends makes playing together much more fun.",
+  "es": "Compartir con los amigos hace que jugar juntos sea mucho más divertido."
+ },
+ "guest": {
+  "species": "bear",
+  "name": {
+   "en": "Berto",
+   "es": "Berto"
+  }
+ },
+ "thumb": {
+  "en": [
+   "BERTO WANTS",
+   "THE SHELL!"
+  ],
+  "es": [
+   "¡BERTO QUIERE",
+   "LA CARACOLA!"
+  ],
+  "scene": 3
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu Learns to Share a Shell! 🐚 Learn Opposites Up & Down | Zibu and Friends",
+   "description": "Zibu, Lila, and Berto the Bear find a wonderful seashell at the beach! 🐚\nBerto wants to keep the shell all to himself at first.\nCan Zibu and Lila show Berto how fun it is to share?\nIn this episode, children learn about sharing with friends.\nPlus, kids learn opposites like UP and DOWN, IN and OUT! ⬆️⬇️\nPerfect for toddlers and preschoolers aged 2 to 6.\n#ZibuAndFriends #LearnSharing #OppositesForKids #PreschoolLearning",
+   "tags": [
+    "zibu and friends",
+    "cartoons for toddlers",
+    "learning sharing",
+    "opposites for kids",
+    "up and down",
+    "in and out",
+    "bear cartoon",
+    "preschool videos",
+    "character building",
+    "kids safe shows",
+    "social emotional learning",
+    "beach stories for kids"
+   ]
+  },
+  "es": {
+   "title": "¡Zibu aprende a compartir una caracola! 🐚 Opuestos arriba y abajo | Zibu y sus amigos",
+   "description": "¡Zibu, Lila y Berto el oso encuentran una hermosa caracola en la playa! 🐚\nAl principio, Berto quiere guardar la caracola solo para él.\n¿Podrán Zibu y Lila enseñarle lo divertido que es compartir?\nEn este episodio, los niños aprenden la importancia de compartir.\n¡También aprenden opuestos como ARRIBA y ABAJO, ADENTRO y AFUERA! ⬆️⬇️\nIdeal para niños de 2 a 6 años.\n#ZibuYSusAmigos #AprenderACompartir #OpuestosParaNinos #EducacionPreescolar",
+   "tags": [
+    "zibu y sus amigos",
+    "caricaturas para ninos",
+    "aprender a compartir",
+    "concepto opuestos",
+    "arriba y abajo",
+    "adentro y afuera",
+    "oso dibujo animado",
+    "videos preescolares",
+    "valores para ninos",
+    "contenido seguro",
+    "desarrollo infantil"
+   ]
+  }
+ },
+ "object": "shell",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Look! Berto and Zibu",
+     "es": "¡Mira! Berto y Zibu",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "both want the shell!",
+     "es": "¡quieren la caracola!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us?",
+     "es": "Amigo, ¿nos ayudas?",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.6,
+     "y": 0.65
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Special Shell!",
+     "es": "¡Zibu y la caracolita especial!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "finding-the-shell",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.6,
+     "y": 0.65,
+     "at": 2,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a bright, sunny day at the beach.",
+     "es": "Era un día brillante y soleado en la playa."
+    },
+    {
+     "who": "guest",
+     "en": "Ooh! What is this on the sand?",
+     "es": "¡Oh! ¿Qué es esto en la arena?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Berto the bear found a big, shiny seashell!",
+     "es": "¡El oso Berto encontró una caracolita grande y brillante!"
+    },
+    {
+     "who": "guest",
+     "en": "Wow! Look at it sparkle!",
+     "es": "¡Guao! ¡Miren cómo brilla!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! Berto found something special!",
+     "es": "¡Mira, Lila! ¡Berto encontró algo especial!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Oh! Let's go see!",
+     "es": "¡Oh! ¡Vamos a ver!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila ran over happily.",
+     "es": "Zibu y Lila corrieron muy alegres."
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, Berto! That shell is beautiful!",
+     "es": "¡Hola, Berto! ¡Esa caracolita es hermosa!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "It shines so brightly in the sun!",
+     "es": "¡Brilla mucho bajo el sol!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Berto looked at his shiny shell... and pulled it close to his chest.",
+     "es": "Berto miró su caracolita brillante... y la abrazó fuerte contra su pecho."
+    },
+    {
+     "who": "guest",
+     "en": "It's mine! My special shell!",
+     "es": "¡Es mía! ¡Mi caracolita especial!",
+     "mood": "happy",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Can we see it up close?",
+     "es": "¿Podemos verla de cerca?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Um... no, no...",
+     "es": "Mmm... no, no...",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "id": "berto-hides-the-shell",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.35
+    },
+    {
+     "who": "guest",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.6,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu stepped a little closer with a gentle smile.",
+     "es": "Zibu se acercó un poco con una bonita sonrisa.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Berto, can I hold the shell to listen to the ocean?",
+     "es": "Berto, ¿puedo sostener la caracolita para escuchar el mar?",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Me too! Seashells make soft ocean sounds!",
+     "es": "¡Yo también! ¡Las caracolitas hacen suaves sonidos del mar!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "But Berto shook his head slowly.",
+     "es": "Pero Berto sacudió la cabeza despacito."
+    },
+    {
+     "who": "guest",
+     "en": "No... I want it all for myself.",
+     "es": "No... la quiero toda para mí solito.",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "All for yourself?",
+     "es": "¿Toda para ti solito?",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Yes... it is my shell.",
+     "es": "Sí... es mi caracolita.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Berto turned away from his friends.",
+     "es": "Berto se dio la vuelta, dándoles la espalda a sus amigos."
+    },
+    {
+     "who": "guest",
+     "en": "I am going to play up on the hill!",
+     "es": "¡Voy a jugar allá arriba en la colina!",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.8
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Berto walked up the hill, holding the shell all alone.",
+     "es": "Berto caminó hacia la colina, sosteniendo la caracolita él solo.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 1.2
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Oh dear... Berto looks a little lonely.",
+     "es": "Ay... Berto se ve un poco solito.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Holding a toy alone is not as much fun. Let's go talk to him!",
+     "es": "Tener un juguete solo no es tan divertido. ¡Vamos a hablar con él!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Let's follow Berto up the hill!",
+     "es": "¡Sí! ¡Vamos a seguir a Berto a la colina!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 1.1
+      },
+      {
+       "who": "lila",
+       "to": 1.1
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "So Zibu and Lila went to help their friend.",
+     "es": "Así que Zibu y Lila fueron a ayudar a su amigo.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "following-to-the-hill",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.72,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila walked up the green hill.",
+     "es": "Zibu y Lila subieron a la colina verde.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      },
+      {
+       "who": "lila",
+       "to": 0.38
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, Berto!",
+     "es": "¡Hola, Berto!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Oh... hello...",
+     "es": "Oh... hola...",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "That shell is very shiny and pretty!",
+     "es": "¡Esa caracolita es muy brillante y bonita!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes... it is my special shell!",
+     "es": "Sí... ¡es mi caracolita especial!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Can we look at it with you?",
+     "es": "¿Podemos mirarla contigo?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Um... I want to hold it all by myself.",
+     "es": "Mmm... quiero sostenerla yo solo.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Berto held the seashell close to his chest.",
+     "es": "Berto sujetó la caracolita cerca de su pecho."
+    },
+    {
+     "who": "lila",
+     "en": "Playing alone can be lonely, Berto.",
+     "es": "Jugar solo puede ser aburrido, Berto.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! When we share, playing brings big smiles!",
+     "es": "¡Sí! ¡Cuando compartimos, jugar nos da grandes sonrisas!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Really? But... how do we share?",
+     "es": "¿De verdad? Pero... ¿cómo compartimos?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "We can play games together with the shell!",
+     "es": "¡Podemos jugar juntos con la caracolita!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! It is going to be so much fun!",
+     "es": "¡Sí! ¡Va a ser muy divertido!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Berto smiled a little. He was ready to try!",
+     "es": "Berto sonrió un poco. ¡Estaba listo para intentarlo!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-the-opposites",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.38
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.5,
+     "y": 0.3,
+     "at": 1,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu gently took the shell to start the game.",
+     "es": "Zibu tomó suavemente la caracolita para empezar el juego.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Look! I lift the shell high UP!",
+     "es": "¡Miren! ¡Levanto la caracolita ARRIBA!",
+     "mood": "happy",
+     "show": {
+      "en": "UP",
+      "es": "ARRIBA",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "UP! Very high in the sky!",
+     "es": "¡ARRIBA! ¡Muy alto en el cielo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "And now... low DOWN to the ground!",
+     "es": "Y ahora... ¡abajo en el suelo!",
+     "mood": "happy",
+     "show": {
+      "en": "DOWN",
+      "es": "ABAJO",
+      "color": "#4682B4"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "DOWN! Wow, that is fun!",
+     "es": "¡ABAJO! ¡Vaya, eso es divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Now let's look closer!",
+     "es": "¡Ahora miremos más cerca!"
+    },
+    {
+     "who": "zibu",
+     "en": "Peek IN the shell! What do you see?",
+     "es": "¡Miren DENTRO de la caracolita! ¿Qué ven?",
+     "mood": "happy",
+     "show": {
+      "en": "IN",
+      "es": "DENTRO",
+      "color": "#FF69B4"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Peek IN! I hear the sound of the ocean!",
+     "es": "¡DENTRO! ¡Escucho el sonido del océano!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Let me look OUT at you!",
+     "es": "¡Déjenme mirar AFUERA hacia ustedes!",
+     "mood": "happy",
+     "show": {
+      "en": "OUT",
+      "es": "AFUERA",
+      "color": "#32CD32"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Look OUT! I see your big smile, Berto!",
+     "es": "¡AFUERA! ¡Veo tu gran sonrisa, Berto!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Haha! Playing together is wonderful!",
+     "es": "¡Jajaja! ¡Jugar juntos es maravilloso!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Sharing makes everything better!",
+     "es": "¡Compartir hace que todo sea mejor!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Berto learned the magic of sharing and opposites!",
+     "es": "¡Berto aprendió la magia de compartir y los opuestos!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "walking-to-the-garden",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.75,
+     "y": 0.5,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They walked all the way to the peaceful garden.",
+     "es": "Caminaron hasta el tranquilo jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at the pretty flowers, Lila!",
+     "es": "¡Mira las flores tan bonitas, Lila!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! The garden is so lovely!",
+     "es": "¡Sí! ¡El jardín es hermoso!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila laughed and danced together.",
+     "es": "Zibu y Lila se reían y bailaban juntos."
+    },
+    {
+     "who": "guest",
+     "en": "Sniff... I am sitting here all alone.",
+     "es": "Snif... Estoy aquí sentado solo.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Berto looked down at his shiny seashell.",
+     "es": "Berto miró su caracolita brillante."
+    },
+    {
+     "who": "guest",
+     "en": "The shell is pretty... but I am not having fun.",
+     "es": "La caracolita es bonita... pero no me estoy divirtiendo.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Do you want to play with us, Berto?",
+     "es": "¿Quieres jugar con nosotros, Berto?",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Playing together is much more fun!",
+     "es": "¡Jugar juntos es mucho más divertido!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Holding the shell alone makes me lonely...",
+     "es": "Tener la caracolita solo me hace sentir solo...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Berto realized that keeping things to himself was no fun.",
+     "es": "Berto se dio cuenta de que guardarlo todo no era divertido."
+    },
+    {
+     "who": "guest",
+     "en": "I want to smile and play like you two!",
+     "es": "¡Quiero sonreír y jugar como ustedes dos!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "We can share! Sharing brings big smiles!",
+     "es": "¡Podemos compartir! ¡Compartir trae grandes sonrisas!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Let me hold hands with you!",
+     "es": "¡Siii! ¡Déjame darle la mano!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Berto was ready to open his heart and share!",
+     "es": "¡Berto estaba listo para abrir su corazón y compartir!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sharing-together",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.75,
+     "y": 0.5,
+     "at": 0,
+     "until": 3
+    },
+    {
+     "what": "shell",
+     "x": 0.3,
+     "y": 0.5,
+     "at": 3,
+     "until": 7
+    },
+    {
+     "what": "shell",
+     "x": 0.5,
+     "y": 0.5,
+     "at": 7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Berto smiled and held out the special seashell.",
+     "es": "Berto sonrió y le tendió la caracolita especial."
+    },
+    {
+     "who": "guest",
+     "en": "Here, Zibu! You can try listening first!",
+     "es": "¡Toma, Zibu! ¡Puedes probar a escuchar primero!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Wow! Thank you so much, Berto!",
+     "es": "¡Wau! ¡Muchísimas gracias, Berto!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu held the shell up to his ear.",
+     "es": "Zibu se puso la caracolita en la oreja."
+    },
+    {
+     "who": "zibu",
+     "en": "Listen! I can hear the gentle sea! Whoosh!",
+     "es": "¡Escuchen! ¡Puedo escuchar el mar suave! ¡Fiuuu!",
+     "mood": "surprised",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Oh, let me hear, please!",
+     "es": "¡Oh, déjame escuchar, por favor!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Go ahead, Lila! Now it's your turn!",
+     "es": "¡Adelante, Lila! ¡Ahora es tu turno!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila held the shiny shell gently to her ear.",
+     "es": "Lila sostuvo la caracolita brillante con cuidado en su oreja."
+    },
+    {
+     "who": "lila",
+     "en": "Swish... swish! It sounds so magical!",
+     "es": "¡Fiu... fiu! ¡Suena muy mágico!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Yay! Sharing makes me feel so happy!",
+     "es": "¡Siii! ¡Compartir me hace sentir muy feliz!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "We are taking turns together!",
+     "es": "¡Estamos tomando turnos juntos!",
+     "show": {
+      "en": "SHARING",
+      "es": "COMPARTIR",
+      "color": "#4CAF50"
+     },
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing with friends brings true joy to everyone.",
+     "es": "Compartir con amigos trae verdadera alegría a todos."
+    },
+    {
+     "who": "lila",
+     "en": "You are a wonderful friend, Berto!",
+     "es": "¡Eres un amigo maravilloso, Berto!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Playing together is the very best!",
+     "es": "¡Jugar juntos es lo mejor de todo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone laughed happily as they enjoyed the shell.",
+     "es": "Todos se reían felices mientras disfrutaban la caracolita.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "happy-sunset",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.5,
+     "y": 0.65,
+     "at": 0,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The warm sun began to set over the peaceful garden.",
+     "es": "El cálido sol comenzó a ponerse sobre el tranquilo jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at the sky! It's so pretty and pink!",
+     "es": "¡Miren el cielo! ¡Es tan bonito y rosado!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "It feels like a big warm hug!",
+     "es": "¡Se siente como un gran abrazo calientito!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "And listening to the shell together is wonderful...",
+     "es": "Y escuchar la caracolita juntos es maravilloso...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Berto held the shell gently in the middle for everyone to hear.",
+     "es": "Berto sostuvo la caracolita con cuidado en el centro para que todos escucharan.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      },
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Whoosh... whoosh... I love the sound of the sea!",
+     "es": "Shhh... shhh... ¡me encanta el sonido del mar!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Me too! It sounds like soft sweet music!",
+     "es": "¡A mí también! ¡Suena como una música dulce y suave!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "I am so happy I shared my shell with you!",
+     "es": "¡Estoy muy feliz de haber compartido mi caracolita con ustedes!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing had brought big warm smiles to all three friends.",
+     "es": "Compartir había traído grandes y cálidas sonrisas a los tres amigos."
+    },
+    {
+     "who": "zibu",
+     "en": "Playing together is the best thing ever!",
+     "es": "¡Jugar juntos es lo mejor del mundo!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "We are wonderful friends!",
+     "es": "¡Somos unos amigos maravillosos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! Friends forever!",
+     "es": "¡Sí! ¡Amigos por siempre!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "And so, Zibu, Lila, and Berto sat close together, happy to share such a special day.",
+     "es": "Y así, Zibu, Lila y Berto se sentaron muy juntitos, felices de compartir un día tan especial.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.5,
+     "y": 0.65,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Share the shell, share the sound!",
+     "es": "¡Compartir la caracola es genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Pass the happy joy around!",
+     "es": "¡Un momento dulce y especial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a turn and smile so bright!",
+     "es": "¡Toma un turno con amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing makes the world so light!",
+     "es": "¡Jugar juntos es mejor!"
+    },
+    {
+     "who": "zibu",
+     "en": "Hold it high UP in the sky!",
+     "es": "¡Muy ARRIBA en el cielo hoy!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Watch the happy ocean fly!",
+     "es": "¡Escuchando el mar alegre voy!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Peek IN, look OUT, play with me!",
+     "es": "¡ADENTRO y AFUERA miraré!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Sharing brings pure joy to see!",
+     "es": "¡Y muy feliz sonreiré!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Share the shell, share the sound!",
+     "es": "¡Compartir la caracola es genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Pass the happy joy around!",
+     "es": "¡Un momento dulce y especial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a turn and smile so bright!",
+     "es": "¡Toma un turno con amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing makes the world so light!",
+     "es": "¡Jugar juntos es mejor!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Share the shell, share the sound!",
+     "es": "¡Compartir la caracola es genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Pass the happy joy around!",
+     "es": "¡Un momento dulce y especial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a turn and smile so bright!",
+     "es": "¡Toma un turno con amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing makes the world so light!",
+     "es": "¡Jugar juntos es mejor!"
+    },
+    {
+     "who": "zibu",
+     "en": "Hold it high UP in the sky!",
+     "es": "¡Muy ARRIBA en el cielo hoy!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Watch the happy ocean fly!",
+     "es": "¡Escuchando el mar alegre voy!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Peek IN, look OUT, play with me!",
+     "es": "¡ADENTRO y AFUERA miraré!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Sharing brings pure joy to see!",
+     "es": "¡Y muy feliz sonreiré!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Share the shell, share the sound!",
+     "es": "¡Compartir la caracola es genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Pass the happy joy around!",
+     "es": "¡Un momento dulce y especial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Take a turn and smile so bright!",
+     "es": "¡Toma un turno con amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing makes the world so light!",
+     "es": "¡Jugar juntos es mejor!"
+    },
+    {
+     "who": "guest",
+     "en": "Sharing with friends is so much fun!",
+     "es": "¡Compartir con amigos es lo mejor!",
+     "mood": "happy",
+     "action": "bigjump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¡¿Les gustó la historia?! ¡Recordémosla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who found the big shiny seashell on the beach?",
+     "es": "¿Quién encontró la gran caracola brillante en la playa?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Berto the bear!",
+     "es": "¡El oso Berto!",
+     "show": {
+      "en": "Berto",
+      "es": "Berto"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Did Berto want to share the shell at first?",
+     "es": "¿Berto quería compartir la caracola al principio?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "No!",
+     "es": "¡No!",
+     "show": {
+      "en": "No!",
+      "es": "¡No!"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How did Berto feel playing all alone on the hill?",
+     "es": "¿Cómo se sintió Berto jugando solo en la colina?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Lonely!",
+     "es": "¡Solitario!",
+     "show": {
+      "en": "Lonely",
+      "es": "Solitario"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What sound did Zibu and Lila hear inside the shell?",
+     "es": "¿Qué sonido escucharon Zibu y Lila dentro de la caracola?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "The ocean sound!",
+     "es": "¡El sonido del mar!",
+     "show": {
+      "en": "Ocean",
+      "es": "El mar"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What brings big smiles when playing together?",
+     "es": "¿Qué trae grandes sonrisas al jugar juntos?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing!",
+     "es": "¡Compartir!",
+     "show": {
+      "en": "Sharing",
+      "es": "Compartir"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's pretend to hold a shiny shell!",
+     "es": "¡Imaginemos que tenemos una caracola brillante!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Put it up to your ear... like this!",
+     "es": "¡Pónganla en su oreja... así!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you make the ocean sound? Whoosh... whoosh!",
+     "es": "¿Pueden hacer el sonido del mar? ¡Fuuu... fuuu!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! That was amazing!",
+     "es": "¡Sí! ¡Eso fue increíble!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Sharing with friends makes playing together much more fun.",
+     "es": "Compartir con los amigos hace que jugar juntos sea mucho más divertido."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "lila",
+     "en": "Keep moving to the music!",
+     "es": "¡Sigan moviéndose con la música!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep048-zibu-and-the-beach-shell"
+}
