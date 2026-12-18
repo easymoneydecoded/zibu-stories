@@ -1410,5 +1410,133 @@
    ]
   }
  ],
- "id": "ep048-zibu-and-the-beach-shell"
+ "id": "ep048-zibu-and-the-beach-shell",
+ "short": {
+  "title": {
+   "en": "Oh no! Berto won't share the shiny shell! 🐚",
+   "es": "¡Oh no! ¡Berto no quiere compartir la caracolita! 🐚"
+  },
+  "question": {
+   "en": "Will Berto share his special shell with us?",
+   "es": "¿Compartirá Berto su caracolita especial con nosotros?"
+  },
+  "scenes": [
+   {
+    "id": "short-0",
+    "bg": "beach",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "lila",
+      "x": 0.5
+     },
+     {
+      "who": "guest",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "shell",
+      "x": 0.8,
+      "y": 0.45,
+      "at": 0,
+      "anim": "bounce"
+     }
+    ],
+    "lines": [
+     {
+      "who": "zibu",
+      "mood": "surprised",
+      "action": "bigjump",
+      "en": "Oh no! Berto ran away with the shiny shell!",
+      "es": "¡Oh no! ¡Berto huyó con la caracolita brillante!"
+     },
+     {
+      "who": "zibu",
+      "mood": "sad",
+      "action": "wave",
+      "en": "Look! He wants to keep it all for himself!",
+      "es": "¡Miren! ¡La quiere toda para él solo!"
+     },
+     {
+      "who": "lila",
+      "mood": "scared",
+      "action": "shake",
+      "en": "Can you help us talk to him?",
+      "es": "¿Nos ayudas a hablar con él?"
+     },
+     {
+      "who": "guest",
+      "mood": "happy",
+      "action": "spin",
+      "en": "I am taking my shell up to the hill!",
+      "es": "¡Me llevo mi caracolita a la colina!"
+     }
+    ]
+   },
+   {
+    "id": "short-1",
+    "bg": "hill",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "lila",
+      "x": 0.5
+     },
+     {
+      "who": "guest",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "shell",
+      "x": 0.78,
+      "y": 0.4,
+      "at": 0,
+      "anim": "float"
+     }
+    ],
+    "lines": [
+     {
+      "who": "zibu",
+      "mood": "happy",
+      "action": "jump",
+      "en": "Let's try to make him laugh with silly jumps!",
+      "es": "¡Intentemos hacerlo reír con saltos divertidos!"
+     },
+     {
+      "who": "lila",
+      "mood": "laugh",
+      "action": "spin",
+      "en": "Boing boing! Look at us bounce, Berto!",
+      "es": "¡Boing boing! ¡Mira cómo rebotamos, Berto!"
+     },
+     {
+      "who": "guest",
+      "mood": "surprised",
+      "action": "shake",
+      "en": "Oops! I tripped and dropped the shell!",
+      "es": "¡Ups! ¡Me tropecé y dejé caer la caracolita!"
+     },
+     {
+      "who": "zibu",
+      "mood": "scared",
+      "action": "bigjump",
+      "en": "Oh dear! Now the shiny shell is stuck!",
+      "es": "¡Ay no! ¡Ahora la caracolita brillante está atrapada!"
+     }
+    ]
+   }
+  ]
+ }
 }
