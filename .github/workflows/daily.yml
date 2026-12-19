@@ -75,7 +75,9 @@ jobs:
           git commit -m "Guion: ${{ steps.pick.outputs.episode }}"
           git push
       - name: Guion del Short gancho (si falla, hoy no hay Short; el episodio sale igual)
-        if: steps.pick.outputs.episode != ''
+        # 19-dic: Shorts APAGADOS en los tres canales (0-60 visitas cada uno, no traian suscriptores).
+        # Para volver a tenerlos, quitar "false &&" aqui y en el paso "Short gancho vertical".
+        if: false && steps.pick.outputs.episode != ''
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           EP: ${{ steps.pick.outputs.episode }}
@@ -186,9 +188,8 @@ jobs:
             npx remotion still $THUMB "out/$EP-${{ matrix.lang }}.png" --props="{\"episode\":\"$EP\",\"lang\":\"${{ matrix.lang }}\"}" --log=error
           fi
       - name: Short gancho vertical (si falla, se sube solo el episodio)
-        # 13-dic: sin Shorts en pt como prueba (el canal se quedo sin recomendaciones horas despues del primero;
-        # es y en sirven para comparar). Revisar el 20-dic; para volver a tenerlos, borrar este if.
-        if: matrix.lang != 'pt'
+        # 13-dic: sin Shorts en pt como prueba. 19-dic: apagados en todos (ver el paso "Guion del Short gancho").
+        if: false && matrix.lang != 'pt'
         continue-on-error: true
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
