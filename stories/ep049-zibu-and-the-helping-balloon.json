@@ -1,0 +1,1434 @@
+{
+ "slug": "zibu-and-the-helping-balloon",
+ "title": {
+  "en": "Zibu and the Helping Balloon",
+  "es": "Zibu y el globo de ayuda"
+ },
+ "lesson": {
+  "en": "Helping at home makes every task easier and more fun.",
+  "es": "Ayudar en casa hace que todo sea más fácil y divertido."
+ },
+ "guest": {
+  "species": "panda",
+  "name": {
+   "en": "Pipo",
+   "es": "Pipo"
+  }
+ },
+ "thumb": {
+  "en": [
+   "CATCH THE",
+   "FLYING BALLOON!"
+  ],
+  "es": [
+   "¡ATRAPA EL",
+   "GLOBO VOLADOR!"
+  ],
+  "scene": 4
+ },
+ "youtube": {
+  "en": {
+   "title": "Learn to Count Backwards 5 to 1 with Zibu! 🎈 Helping at Home",
+   "description": "Join Zibu, Lila, and Pipo the Panda in a fun new story! 🐼🎈\nPipo needs to clean up, but his red balloon floats away!\nCount backwards from 5 to 1 with a rocket countdown to catch it. 🚀\nChildren ages 2 to 6 will learn how wonderful it is to help at home.\nWorking together makes tidying up fast and super fun! ✨\n#ZibuAndFriends #CountingBackwards #HelpingAtHome #PreschoolLearning",
+   "tags": [
+    "zibu",
+    "zibu and friends",
+    "panda",
+    "helping at home",
+    "counting backwards",
+    "count 5 to 1",
+    "rocket countdown",
+    "balloon story",
+    "toddler learning",
+    "preschool videos",
+    "kids cartoons",
+    "educational animation"
+   ]
+  },
+  "es": {
+   "title": "¡Aprende a contar de 5 a 1 con Zibu! 🎈 Ayudar en casa",
+   "description": "¡Únete a Zibu, Lila y Pipo el Panda en esta aventura! 🐼🎈\n¡Pipo necesita ordenar su cuarto, pero su globo sale volando!\nCuenta hacia atrás de 5 a 1 con un conteo regresivo de cohete. 🚀\nLos niños de 2 a 6 años aprenderán lo genial que es ayudar en casa.\n¡Trabajar juntos hace que todo sea más fácil y divertido! ✨\n#ZibuYSusAmigos #ContarHaciaAtras #AyudarEnCasa #EducacionPreescolar",
+   "tags": [
+    "zibu",
+    "zibu y sus amigos",
+    "panda",
+    "ayudar en casa",
+    "contar hacia atras",
+    "contar del 5 al 1",
+    "conteo regresivo",
+    "cuento del globo",
+    "aprendizaje infantil",
+    "caricaturas para ninos",
+    "videos infantiles",
+    "educacion preescolar"
+   ]
+  }
+ },
+ "object": "balloon",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Oh no! The balloon floated up high!",
+     "es": "¡Oh no! ¡El globo voló muy alto!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us count down?",
+     "es": "Amigo, ¿nos ayudas a contar?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's count 5 to 1 together!",
+     "es": "¡Contemos de 5 a 1 juntos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.7,
+     "y": 0.15,
+     "anim": "float",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Helping Balloon!",
+     "es": "¡Zibu y el globo de ayuda!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "pipo-needs-help",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.2,
+     "y": 0.5,
+     "at": 3,
+     "color": "#FF3333"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pipo the panda was in his room. Oh dear... what a messy room!",
+     "es": "Pipo el panda estaba en su cuarto. ¡Ay, ay!... ¡qué cuarto tan desordenado!"
+    },
+    {
+     "who": "guest",
+     "en": "Toys everywhere... Oh my!",
+     "es": "¡Juguetes por todas partes... Dios mío!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Look! Zibu and Lila are coming to play!",
+     "es": "¡Miren! ¡Zibu y Lila vienen a jugar!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      },
+      {
+       "who": "lila",
+       "to": 0.38
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Hi Pipo! Look at our shiny red balloon!",
+     "es": "¡Hola, Pipo! ¡Mira nuestro globo rojo brillante!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Do you want to play bounce with us?",
+     "es": "¿Quieres jugar a rebotar con nosotros?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Oh... I would love to!",
+     "es": "¡Oh... me encantaría!",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "But I have to clean up my room first.",
+     "es": "Pero primero tengo que limpiar mi cuarto.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Look at all these building blocks!",
+     "es": "¡Mira todos estos bloques de construcción!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "And the colorful books on the floor!",
+     "es": "¡Y los libros de colores en el suelo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "It is so much work for one little panda...",
+     "es": "Es mucho trabajo para un solo pandita...",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't be sad, Pipo!",
+     "es": "¡No estés triste, Pipo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "We can help you pick things up!",
+     "es": "¡Podemos ayudarte a recoger las cosas!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Really? You would help me?",
+     "es": "¿De verdad? ¿Me ayudarían?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Helping is so much fun!",
+     "es": "¡Sí! ¡Ayudar es muy divertido!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "What a great idea! Friends love to help each other.",
+     "es": "¡Qué gran idea! A los amigos les encanta ayudarse.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "high-floating-balloon",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.38
+    },
+    {
+     "who": "guest",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.65,
+     "y": 0.18,
+     "at": 4,
+     "anim": "float",
+     "color": "#FF3333"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pipo held the red balloon tightly while putting a toy away.",
+     "es": "Pipo sostuvo el globo rojo muy fuerte mientras guardaba un juguete."
+    },
+    {
+     "who": "guest",
+     "en": "I will put this teddy bear in the box!",
+     "es": "¡Pondré este osito de peluche en la caja!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Whoops! The balloon string slipped out of Pipo's paw!",
+     "es": "¡Uy! ¡El hilo del globo se le escapó a Pipo de la pata!"
+    },
+    {
+     "who": "guest",
+     "en": "Oh no! My balloon!",
+     "es": "¡Oh, no! ¡Mi globo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Up, up, up went the balloon... all the way to the ceiling!",
+     "es": "¡Arriba, arriba, arriba fue el globo... hasta el techo!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! It's floating so high!",
+     "es": "¡Mira! ¡Está flotando muy alto!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Oh my! It's way up there!",
+     "es": "¡Ay, ay! ¡Está allá arriba!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "I can reach it! Watch me!",
+     "es": "¡Puedo alcanzarlo! ¡Mírenme!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Pipo stood on his tiptoes and stretched his arms!",
+     "es": "¡Pipo se puso de puntitas y estiró sus brazos!"
+    },
+    {
+     "who": "guest",
+     "en": "Up... up... oh, I am still too small!",
+     "es": "Arriba... arriba... ¡oh, todavía soy muy pequeñito!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "It's higher than Pipo's head!",
+     "es": "¡Está más alto que la cabeza de Pipo!",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't worry! We can work together!",
+     "es": "¡No te preocupes! ¡Podemos trabajar juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Together? How?",
+     "es": "¿Juntos? ¿Cómo?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "We can jump super high like a rocket!",
+     "es": "¡Podemos saltar súper alto como un cohete!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! A team rocket jump!",
+     "es": "¡Sí! ¡Un salto de cohete en equipo!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "How will the friends reach the balloon? Let's see!",
+     "es": "¿Cómo alcanzarán el globo los amigos? ¡Vamos a ver!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "rocket-countdown-learning",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.7,
+     "y": 0.15,
+     "at": 0,
+     "anim": "float",
+     "color": "#FF0000"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The red balloon was still floating high up near the ceiling!",
+     "es": "¡El globo rojo todavía flotaba cerca del techo!"
+    },
+    {
+     "who": "guest",
+     "en": "It's too high... I can't reach it!",
+     "es": "¡Está muy alto... no puedo alcanzarlo!",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "First, let's tidy up together so we have space to jump!",
+     "es": "¡Primero, vamos a ordenar juntos para tener espacio para saltar!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Helping is super fun!",
+     "es": "¡Sí! ¡Ayudar es súper divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's do a rocket countdown while we pick up toys!",
+     "es": "¡Hagamos una cuenta regresiva de cohete mientras recogemos los juguetes!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Count with us! FIVE!",
+     "es": "¡Cuenten con nosotros! ¡CINCO!",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#FF5722"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "FOUR!",
+     "es": "¡CUATRO!",
+     "show": {
+      "en": "4",
+      "es": "4",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "THREE!",
+     "es": "¡TRES!",
+     "mood": "happy",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#2196F3"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "TWO!",
+     "es": "¡DOS!",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#9C27B0"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "ONE!",
+     "es": "¡UNO!",
+     "show": {
+      "en": "1",
+      "es": "1",
+      "color": "#FFEB3B"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone shouted together...",
+     "es": "Todos gritaron juntos..."
+    },
+    {
+     "who": "zibu",
+     "en": "BLAST OFF!",
+     "es": "¡DESPEGUE!",
+     "mood": "happy",
+     "action": "bigjump",
+     "show": {
+      "en": "BLAST OFF!",
+      "es": "¡DESPEGUE!",
+      "color": "#FF9800"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Yay! Countdown energy!",
+     "es": "¡Sí! ¡Energía de cuenta regresiva!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "teamwork-success",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.7,
+     "y": 0.15,
+     "at": 0,
+     "until": 7,
+     "anim": "float",
+     "color": "#FF0000"
+    },
+    {
+     "what": "balloon",
+     "x": 0.7,
+     "y": 0.4,
+     "at": 7,
+     "color": "#FF0000"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "With so much teamwork, they cleaned the whole room in no time!",
+     "es": "¡Con tanto trabajo en equipo, limpiaron toda la habitación en un santiamén!"
+    },
+    {
+     "who": "lila",
+     "en": "Look! The room is completely clean now!",
+     "es": "¡Miren! ¡La habitación ya está completamente limpia!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Wow! Helping made it so easy and fast!",
+     "es": "¡Vaya! ¡Ayudar lo hizo tan fácil y rápido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Now they had plenty of space to reach the balloon safely.",
+     "es": "Ahora tenían mucho espacio para alcanzar el globo de forma segura."
+    },
+    {
+     "who": "zibu",
+     "en": "Come on, Pipo! I can give you a boost!",
+     "es": "¡Vamos, Pipo! ¡Te puedo dar un impulso!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Okay! Up we go!",
+     "es": "¡De acuerdo! ¡Arriba vamos!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Reach up high, Pipo!",
+     "es": "¡Estírate bien alto, Pipo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "I got it! I caught the balloon string!",
+     "es": "¡Lo tengo! ¡Atrapé el hilo del globo!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Teamwork success!",
+     "es": "¡Sí! ¡Éxito del trabajo en equipo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Great job, everyone!",
+     "es": "¡Buen trabajo, todos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for helping me clean, friends!",
+     "es": "¡Gracias por ayudarme a limpiar, amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Now that the room was tidy, it was time to play outside!",
+     "es": "Ahora que la habitación estaba ordenada, ¡era hora de jugar afuera!"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's take our balloon to the garden!",
+     "es": "¡Llevemos nuestro globo al jardín!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "playing-in-the-garden",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.5,
+     "y": 0.4,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#FF0000"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Out in the garden, the sun was shining brightly!",
+     "es": "¡Afuera en el jardín, el sol brillaba mucho!"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Look at the big sunny garden!",
+     "es": "¡Siii! ¡Miren el gran jardín soleado!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "It is so beautiful today!",
+     "es": "¡Está tan hermoso hoy!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "And we can play with our red balloon!",
+     "es": "¡Y podemos jugar con nuestro globo rojo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu tossed the red balloon gently up in the air.",
+     "es": "Zibu lanzó el globo rojo suavemente al aire.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Boing! Catch it, Lila!",
+     "es": "¡Boing! ¡Atrápalo, Lila!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "I got it! Boing! Pass it to Pipo!",
+     "es": "¡Lo tengo! ¡Boing! ¡Pásalo a Pipo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "I caught it! Boing!",
+     "es": "¡Lo atrapé! ¡Boing!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "The friends bounced the balloon back and forth together.",
+     "es": "Los amigos rebotaron el globo juntos de un lado a otro."
+    },
+    {
+     "who": "zibu",
+     "en": "Playing together is so much fun!",
+     "es": "¡Jugar juntos es muy divertido!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Boing! One... two... three bounces!",
+     "es": "¡Boing! ¡Uno... dos... tres rebotes!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yay! My room is clean, and now we can play!",
+     "es": "¡Siii! Mi habitación está limpia, ¡y ahora podemos jugar!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone had giant happy smiles on their faces!",
+     "es": "¡Todos tenían gigantescas sonrisas en sus caras!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "view-from-the-hill",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.1
+    },
+    {
+     "who": "lila",
+     "x": 0.3
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.4,
+     "y": 0.3,
+     "at": 0,
+     "color": "#FF0000"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Next, the friends walked up the grassy hill together.",
+     "es": "Luego, los amigos subieron juntos la colina de hierba.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.5
+      },
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Wow! Look how high up we are!",
+     "es": "¡Vaya! ¡Miren qué alto estamos!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "I can see the whole garden from here!",
+     "es": "¡Puedo ver todo el jardín desde aquí!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "We are holding the balloon string together!",
+     "es": "¡Estamos sosteniendo la cuerda del globo juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "A soft breeze blew gently across the hill.",
+     "es": "Una brisa suave soplaba despacito por la colina."
+    },
+    {
+     "who": "zibu",
+     "en": "Wheee! The balloon is dancing in the wind!",
+     "es": "¡Wheee! ¡El globo está bailando en el viento!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Zibu... Lila...",
+     "es": "Zibu... Lila...",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes, Pipo?",
+     "es": "¿Sí, Pipo?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for helping me clean my home today.",
+     "es": "Gracias por ayudarme a limpiar mi casa hoy.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Pipo gave Zibu and Lila a big, warm panda hug!",
+     "es": "¡Pipo les dio a Zibu y a Lila un gran abrazo de panda!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.4
+      },
+      {
+       "who": "zibu",
+       "to": 0.35
+      },
+      {
+       "who": "lila",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Aww! Big panda hug!",
+     "es": "¡Aww! ¡Gran abrazo de panda!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Helping friends is the best!",
+     "es": "¡Ayudar a los amigos es lo mejor!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Cleaning up was so fast and fun with you!",
+     "es": "¡Limpiar fue tan rápido y divertido con ustedes!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "The three friends held hands and enjoyed the pretty view.",
+     "es": "Los tres amigos se tomaron de las manos y disfrutaron la hermosa vista.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sunset-lesson",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.22
+    },
+    {
+     "who": "lila",
+     "x": 0.44
+    },
+    {
+     "who": "guest",
+     "x": 0.72
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.76,
+     "y": 0.45,
+     "at": 0,
+     "anim": "float",
+     "color": "#FF4444"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun set gently over the pretty garden.",
+     "es": "El sol se ocultaba suavemente sobre el hermoso jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Today was such a wonderful day!",
+     "es": "¡Hoy fue un día maravilloso!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And our shiny red balloon is safe!",
+     "es": "¡Y nuestro brillante globo rojo está a salvo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We did it because we worked together!",
+     "es": "¡Lo logramos porque trabajamos juntos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Cleaning my room was so much fun with you!",
+     "es": "¡Limpiar mi cuarto fue muy divertido con ustedes!",
+     "mood": "laugh"
+    },
+    {
+     "who": "lila",
+     "en": "Helping at home makes hard work feel easy!",
+     "es": "¡Ayudar en casa hace que todo sea fácil!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Helping makes everyone happy!",
+     "es": "¡Sí! ¡Ayudar hace felices a todos!",
+     "mood": "happy",
+     "show": {
+      "en": "HELPING",
+      "es": "AYUDAR",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "And now my room is clean, and we can play!",
+     "es": "¡Y ahora mi cuarto está limpio y podemos jugar!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Pipo stepped closer with a warm, happy smile.",
+     "es": "Pipo se acercó con una cálida y feliz sonrisa.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.62
+      },
+      {
+       "who": "lila",
+       "to": 0.42
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, best friends!",
+     "es": "¡Muchas gracias, mejores amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Bye-bye, garden! See you tomorrow!",
+     "es": "¡Adiós, jardín! ¡Hasta mañana!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Good night, Pipo! Good night, balloon!",
+     "es": "¡Buenas noches, Pipo! ¡Buenas noches, globo!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping at home turns every chore into a happy adventure.",
+     "es": "Ayudar en casa convierte cada tarea en una feliz aventura.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.8,
+     "y": 0.35,
+     "at": 0,
+     "color": "#FF0000",
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "5, 4, 3, 2, 1, let's go!",
+     "es": "¡5, 4, 3, 2, 1, a empezar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping at home is good to know!",
+     "es": "¡Ayudar en casa es genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Pick up toys off the floor!",
+     "es": "¡Junta juguetes sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Clean up together more and more!",
+     "es": "¡Limpia con amigos, a jugar!"
+    },
+    {
+     "who": "zibu",
+     "en": "I pick up toys so fast!",
+     "es": "¡Junto juguetes sin parar!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Cleaning up is such a blast!",
+     "es": "¡Limpio todo con amor!",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Teamwork makes the job so light!",
+     "es": "¡Juntos es más fácil hoy!"
+    },
+    {
+     "who": "lila",
+     "en": "Now the room is clean and bright!",
+     "es": "¡Qué feliz y contento estoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "5, 4, 3, 2, 1, let's go!",
+     "es": "¡5, 4, 3, 2, 1, a empezar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping at home is good to know!",
+     "es": "¡Ayudar en casa es genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Pick up toys off the floor!",
+     "es": "¡Junta juguetes sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Clean up together more and more!",
+     "es": "¡Limpia con amigos, a jugar!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "5, 4, 3, 2, 1, let's go!",
+     "es": "¡5, 4, 3, 2, 1, a empezar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping at home is good to know!",
+     "es": "¡Ayudar en casa es genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Pick up toys off the floor!",
+     "es": "¡Junta juguetes sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Clean up together more and more!",
+     "es": "¡Limpia con amigos, a jugar!"
+    },
+    {
+     "who": "zibu",
+     "en": "I pick up toys so fast!",
+     "es": "¡Junto juguetes sin parar!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Cleaning up is such a blast!",
+     "es": "¡Limpio todo con amor!",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Teamwork makes the job so light!",
+     "es": "¡Juntos es más fácil hoy!"
+    },
+    {
+     "who": "lila",
+     "en": "Now the room is clean and bright!",
+     "es": "¡Qué feliz y contento estoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "5, 4, 3, 2, 1, let's go!",
+     "es": "¡5, 4, 3, 2, 1, a empezar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping at home is good to know!",
+     "es": "¡Ayudar en casa es genial!"
+    },
+    {
+     "who": "narrator",
+     "en": "Pick up toys off the floor!",
+     "es": "¡Junta juguetes sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Clean up together more and more!",
+     "es": "¡Limpia con amigos, a jugar!"
+    },
+    {
+     "who": "guest",
+     "en": "Helping friends makes me so happy!",
+     "es": "¡Ayudar a mis amigos me hace tan feliz!",
+     "action": "jump",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Te gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who needed help cleaning his messy room?",
+     "es": "¿Quién necesitaba ayuda para limpiar su habitación?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Pipo the panda!",
+     "es": "¡Pipo el panda!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "Pipo!",
+      "es": "¡Pipo!"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What floated all the way up to the ceiling?",
+     "es": "¿Qué flotó hasta el techo?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "The red balloon!",
+     "es": "¡El globo rojo!",
+     "mood": "surprised",
+     "action": "spin",
+     "show": {
+      "en": "Balloon!",
+      "es": "¡Globo!"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What rocket countdown did we say while picking up toys?",
+     "es": "¿Qué cuenta regresiva dijimos al juntar juguetes?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "5, 4, 3, 2, 1!",
+     "es": "¡5, 4, 3, 2, 1!",
+     "mood": "happy",
+     "show": {
+      "en": "5, 4, 3, 2, 1",
+      "es": "5, 4, 3, 2, 1"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Did helping each other make cleaning fast and easy?",
+     "es": "¿Ayudarnos hizo que limpiar fuera rápido y fácil?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Yes! It was super fast!",
+     "es": "¡Sí! ¡Fue superrápido!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "Yes!",
+      "es": "¡Sí!"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did the friends play after cleaning the room?",
+     "es": "¿Dónde jugaron los amigos después de limpiar?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Out in the sunny garden!",
+     "es": "¡En el jardín soleado!",
+     "mood": "happy",
+     "show": {
+      "en": "Garden!",
+      "es": "¡Jardín!"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Now, let's do a rocket jump together!",
+     "es": "¡Ahora, hagamos un salto de cohete juntos!"
+    },
+    {
+     "who": "lila",
+     "en": "Count with us! 3... 2... 1...",
+     "es": "¡Cuenten con nosotros! 3... 2... 1..."
+    },
+    {
+     "who": "zibu",
+     "en": "BLAST OFF! Jump high!",
+     "es": "¡DESPEGUE! ¡Salten alto!",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! You jumped so high!",
+     "es": "¡Súper! ¡Saltaron muy alto!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping at home makes every task easier and more fun.",
+     "es": "Ayudar en casa hace que todo sea más fácil y divertido."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.75,
+     "y": 0.4,
+     "at": 0,
+     "color": "#FF0000",
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "pause": 14,
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Wiggle and bounce like a happy panda!",
+     "es": "¡Muévanse y salten como un panda feliz!",
+     "pause": 10,
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Nos vemos la próxima vez, amigos!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "pause": 3,
+     "action": "wave"
+    }
+   ]
+  }
+ ],
+ "id": "ep049-zibu-and-the-helping-balloon"
+}
