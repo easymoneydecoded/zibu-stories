@@ -101,13 +101,14 @@ def dos_lineas(texto: str) -> list[str]:
     return [" ".join(pal[:mejor]), " ".join(pal[mejor:])] if len(pal) > 1 else [texto, ""]
 
 
-def main(langs: list[str]) -> None:
+def main(langs: list[str], solo: str | None = None) -> None:
+    """solo=<episodio>: rehace solo ese (cualquier fecha), p. ej. cuando la miniatura del dia salio sin IA."""
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     ledger = json.loads((BASE / "stories" / "ledger.json").read_text(encoding="utf-8"))
     eps = [{"id": "ep001-lost-star", "date": "2026-11-02"}] + [{"id": x["id"], "date": x["date"]} for x in ledger]
     hoy = date.today().isoformat()
     eps = [e for e in eps if e["id"] not in EXCLUDE and (BASE / "stories" / f"{e['id']}.json").exists()
-           and e["date"] < "2026-11-23"]   # desde el 23-nov las miniaturas ya salen con IA
+           and (e["id"] == solo if solo else e["date"] < "2026-11-23")]   # desde el 23-nov ya salen con IA
     for e in eps:
         e["story"] = json.loads((BASE / "stories" / f"{e['id']}.json").read_text(encoding="utf-8"))
         if e["id"] == "ep001-lost-star":
@@ -127,7 +128,7 @@ def main(langs: list[str]) -> None:
         if "pt" in pend and not st["thumb"].get("pt"):
             st["thumb"]["pt"] = lineas_pt(st)
         guest = st["guest"].get("species") or st["guest"]["id"]
-        base = A.openai(st, BASE / "public" / "ref" / f"cast-{guest}.png")
+        base = A.openai(st, A.ref_v2(st) if st.get("style") == "v2" else BASE / "public" / "ref" / f"cast-{guest}.png")
         if not base:
             fallos.append(f"{e['id']} (imagen)")
             continue
@@ -208,5 +209,7 @@ def arreglar(cual: str) -> None:
 if __name__ == "__main__":
     if sys.argv[1] == "fix":
         arreglar(sys.argv[2])
+    elif sys.argv[1] == "ep":   # python scripts/rethumb.py ep <episodio> es,pt,en
+        main(sys.argv[3].split(",") if len(sys.argv) > 3 else ["es", "pt", "en"], solo=sys.argv[2])
     else:
         main(sys.argv[1].split(","))
