@@ -417,8 +417,9 @@ def main(story_path: str, lang: str, motor: str = "kokoro", short: bool = False)
 if __name__ == "__main__":
     story_path, lang = sys.argv[1], sys.argv[2]
     corto = "--short" in sys.argv
-    # Espanol con ElevenLabs mientras queden creditos; si se acaban a mitad, el episodio entero con Kokoro
-    if lang == "es" and eleven_key():
+    # 2026-12-19: ElevenLabs APAGADO por defecto: sus creditos se reservan para los videos virales
+    # (proyecto Virales). ZIBU_ELEVEN=1 lo vuelve a usar en espanol (si se acaban a mitad, todo con Kokoro).
+    if lang == "es" and os.getenv("ZIBU_ELEVEN") == "1" and eleven_key():
         try:
             main(story_path, lang, "eleven", corto)
         except ElevenAgotado as e:
