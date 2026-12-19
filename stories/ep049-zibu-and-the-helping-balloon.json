@@ -1430,5 +1430,131 @@
    ]
   }
  ],
- "id": "ep049-zibu-and-the-helping-balloon"
+ "id": "ep049-zibu-and-the-helping-balloon",
+ "short": {
+  "title": {
+   "en": "Oh no! Pipo's balloon is stuck! 🎈",
+   "es": "¡Oh no! ¡El globo de Pipo se escapó! 🎈"
+  },
+  "question": {
+   "en": "Can they reach the high red balloon?",
+   "es": "¿Podrán alcanzar el globo rojo alto?"
+  },
+  "scenes": [
+   {
+    "id": "short-0",
+    "bg": "room",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "guest",
+      "x": 0.5
+     },
+     {
+      "who": "lila",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "balloon",
+      "x": 0.5,
+      "y": 0.2,
+      "at": 0,
+      "color": "#FF3B30",
+      "anim": "float"
+     }
+    ],
+    "lines": [
+     {
+      "who": "zibu",
+      "mood": "surprised",
+      "action": "wave",
+      "en": "Oh no! Pipo's red balloon floated up high!",
+      "es": "¡Oh no! ¡El globo rojo de Pipo voló muy alto!"
+     },
+     {
+      "who": "guest",
+      "mood": "surprised",
+      "en": "Look! It is stuck on the high ceiling!",
+      "es": "¡Miren! ¡Está atrapado en el techo alto!"
+     },
+     {
+      "who": "lila",
+      "mood": "happy",
+      "en": "Can you help us get it back?",
+      "es": "¿Nos ayudas a recuperarlo?"
+     },
+     {
+      "who": "guest",
+      "mood": "happy",
+      "action": "bigjump",
+      "en": "Watch me! Panda super tiptoe jump!",
+      "es": "¡Mírenme! ¡Súper salto de panda de puntitas!"
+     }
+    ]
+   },
+   {
+    "id": "short-1",
+    "bg": "room",
+    "time": "day",
+    "cast": [
+     {
+      "who": "zibu",
+      "x": 0.18
+     },
+     {
+      "who": "guest",
+      "x": 0.5
+     },
+     {
+      "who": "lila",
+      "x": 0.82
+     }
+    ],
+    "props": [
+     {
+      "what": "balloon",
+      "x": 0.5,
+      "y": 0.2,
+      "at": 0,
+      "color": "#FF3B30",
+      "anim": "float"
+     }
+    ],
+    "lines": [
+     {
+      "who": "guest",
+      "mood": "laugh",
+      "action": "shake",
+      "en": "Whoops! I am way too short! Boing!",
+      "es": "¡Uy! ¡Soy demasiado bajito! ¡Boing!"
+     },
+     {
+      "who": "lila",
+      "mood": "laugh",
+      "en": "Hehe! You bounced like a little ball!",
+      "es": "¡Jeje! ¡Rebotaste como una pelotita!"
+     },
+     {
+      "who": "zibu",
+      "mood": "happy",
+      "action": "jump",
+      "en": "Wait! We can do a giant rocket jump!",
+      "es": "¡Esperen! ¡Hagamos un gran salto de cohete!"
+     },
+     {
+      "who": "guest",
+      "mood": "scared",
+      "en": "Oh no, there are messy toys everywhere!",
+      "es": "¡Oh no, hay juguetes desordenados por todos lados!"
+     }
+    ]
+   }
+  ]
+ }
 }
