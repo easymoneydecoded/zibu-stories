@@ -1,0 +1,1361 @@
+{
+ "slug": "zibu-drum-game",
+ "title": {
+  "en": "Zibu and the Drum Game",
+  "es": "Zibu y el juego del tambor"
+ },
+ "lesson": {
+  "en": "Being a good winner and a good loser means having fun and cheering for each other.",
+  "es": "Ser un buen ganador y un buen perdedor significa divertirse y apoyarse mutuamente."
+ },
+ "guest": {
+  "species": "turtle",
+  "name": {
+   "en": "Tito",
+   "es": "Tito"
+  }
+ },
+ "thumb": {
+  "en": [
+   "WHO WINS THE",
+   "DRUM GAME?"
+  ],
+  "es": [
+   "¿QUIÉN GANA",
+   "EL JUEGO?"
+  ],
+  "scene": 5
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Drum Game 🥁 Learn to Be a Good Sport! | Big and Small",
+   "description": "Zibu and Tito the Turtle play an exciting rhythm challenge with a toy drum! 🥁\nWhen Zibu wins first, he learns how to be a gentle and humble winner.\nWhen Tito wins next, Zibu discovers how to stay cheerful and be a good loser! 🌟\nLittle ones aged 2-6 learn about good sportsmanship and the opposites BIG and SMALL.\nTap along and celebrate friendship together!\n#ZibuAndFriends #GoodSportsmanship #OppositesForKids #KidsCartoons",
+   "tags": [
+    "zibu",
+    "zibu and friends",
+    "good sportsmanship",
+    "toy drum",
+    "learn opposites",
+    "big and small",
+    "turtle cartoon",
+    "preschool learning",
+    "toddler emotions",
+    "kindness for kids",
+    "educational cartoons",
+    "sharing and playing"
+   ]
+  },
+  "es": {
+   "title": "Zibu y el juego del tambor 🥁 ¡Aprende a ganar y perder! | Grande y pequeño",
+   "description": "¡Zibu y Tito la tortuga juegan a tocar ritmos con un tambor de juguete! 🥁\nCuando Zibu gana la primera ronda, aprende a celebrar con humildad y bondad.\n¡Y cuando Tito gana, Zibu descubre cómo sonreír y ser un buen perdedor! 🌟\nLos niños de 2 a 6 años aprenden sobre el compañerismo y los opuestos GRANDE y PEQUEÑO.\n¡Acompáñanos a cantar y disfrutar del juego!\n#ZibuYSusAmigos #ValoresParaNiños #AprenderOpuestos #CaricaturasEducativas",
+   "tags": [
+    "zibu",
+    "zibu y sus amigos",
+    "buen perdedor",
+    "buen ganador",
+    "tambor de juguete",
+    "opuestos para niños",
+    "grande y pequeño",
+    "tortuga animada",
+    "caricaturas preescolares",
+    "educación emocional",
+    "valores infantiles",
+    "videos para niños"
+   ]
+  }
+ },
+ "object": "drum",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Tito just won the drum game!",
+     "es": "¡Tito ganó el juego del tambor!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Zibu is feeling very grumpy!",
+     "es": "¡Zibu está muy enojado!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help Zibu smile again?",
+     "es": "¿Puedes ayudar a Zibu a sonreír?",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.8,
+     "y": 0.7
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Drum Game!",
+     "es": "¡Zibu y el juego del tambor!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "tito-brings-drums",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 1.2
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.7,
+     "y": 0.65,
+     "at": 3,
+     "color": "#FF5722"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a beautiful, sunny day in the garden.",
+     "es": "Era un día hermoso y soleado en el jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "What a happy morning, Lila!",
+     "es": "¡Qué mañana tan feliz, Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Look, Zibu! Someone is coming!",
+     "es": "¡Sí! ¡Mira, Zibu! ¡Alguien viene!",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "It was Tito the turtle, tapping a fast beat on his drum!",
+     "es": "¡Era la tortuga Tito, tocando un ritmo rápido en su tambor!"
+    },
+    {
+     "who": "guest",
+     "en": "Tap-tap-tap! Hello, friends!",
+     "es": "¡Tap-tap-tap! ¡Hola, amigos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, Tito! Wow, what a nice drum!",
+     "es": "¡Hola, Tito! ¡Guao, qué bonito tambor!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "It sounds so cheerful! Tap-tap-tap!",
+     "es": "¡Suena tan alegre! ¡Tap-tap-tap!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Do you want to play a drum game with me?",
+     "es": "¿Quieren jugar al juego del tambor conmigo?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "A drum game? Yes, yes, yes!",
+     "es": "¿Un juego del tambor? ¡Sí, sí, sí!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Ooh, a rhythm challenge! How do we play?",
+     "es": "¡Oh, un reto de ritmo! ¿Cómo se juega?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I tap a beat... and then you tap it back!",
+     "es": "¡Yo toco un ritmo... y luego ustedes lo repiten!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Tap-tap-BOOM! I am ready, Tito!",
+     "es": "¡Tap-tap-BUM! ¡Estoy listo, Tito!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! This is going to be so much fun!",
+     "es": "¡Sí! ¡Esto va a ser muy divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu couldn't wait to try the drum challenge!",
+     "es": "¡Zibu no podía esperar para probar el reto del tambor!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "big-and-small-drums",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.3,
+     "y": 0.65,
+     "at": 1,
+     "color": "#3F51B5"
+    },
+    {
+     "what": "drum",
+     "x": 0.7,
+     "y": 0.65,
+     "at": 1,
+     "color": "#FFEB3B"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Everyone went up to the top of the sunny hill.",
+     "es": "Todos subieron a la cima de la colina soleada."
+    },
+    {
+     "who": "guest",
+     "en": "Look! I brought two toy drums for our game!",
+     "es": "¡Miren! ¡Traje dos tambores de juguete para nuestro juego!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Ooh! One drum is very big!",
+     "es": "¡Oh! ¡Un tambor es muy grande!",
+     "mood": "surprised",
+     "action": "jump",
+     "show": {
+      "en": "BIG",
+      "es": "GRANDE",
+      "color": "#3F51B5"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Yes, Zibu! That is a BIG drum!",
+     "es": "¡Sí, Zibu! ¡Ese es un tambor GRANDE!"
+    },
+    {
+     "who": "guest",
+     "en": "And this one is very small!",
+     "es": "¡Y este otro es muy pequeño!",
+     "mood": "happy",
+     "show": {
+      "en": "SMALL",
+      "es": "PEQUEÑO",
+      "color": "#FFEB3B"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "That is right, Tito! A SMALL drum!",
+     "es": "¡Así es, Tito! ¡Un tambor PEQUEÑO!"
+    },
+    {
+     "who": "zibu",
+     "en": "Can I try the big drum, Tito?",
+     "es": "¿Puedo probar el tambor grande, Tito?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Of course, Zibu! Give it a tap!",
+     "es": "¡Claro que sí, Zibu! ¡Tócalo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "BOOM! BOOM! BOOM! It makes a loud sound!",
+     "es": "¡BUM! ¡BUM! ¡BUM! ¡Hace un sonido muy fuerte!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu's big drum went BOOM!",
+     "es": "¡El tambor grande de Zibu hizo BUM!"
+    },
+    {
+     "who": "guest",
+     "en": "Now listen to the small drum! Tap-tap-tap!",
+     "es": "¡Ahora escuchen el tambor pequeño! ¡Tap-tap-tap!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Tito's small drum made a soft, light sound!",
+     "es": "¡El tambor pequeño de Tito hizo un sonido suave y ligero!"
+    },
+    {
+     "who": "zibu",
+     "en": "Big boom and small tap! I love this game!",
+     "es": "¡Un gran bum y un tap pequeño! ¡Me encanta este juego!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Now let's see who can follow the rhythm best!",
+     "es": "¡Ahora veamos quién puede seguir mejor el ritmo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The drum match was about to begin!",
+     "es": "¡El juego del tambor estaba a punto de comenzar!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "zibu-wins-first",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.25,
+     "y": 0.7,
+     "at": 0
+    },
+    {
+     "what": "drum",
+     "x": 0.8,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tito played a fast drum rhythm on the hill!",
+     "es": "¡Tito tocó un ritmo rápido en el tambor sobre la colina!"
+    },
+    {
+     "who": "guest",
+     "en": "Tap, tap, boom! Can you do it, Zibu?",
+     "es": "¡Tap, tap, bum! ¿Puedes hacerlo, Zibu?",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu tapped every beat perfectly!",
+     "es": "¡Zibu tocó cada compás a la perfección!"
+    },
+    {
+     "who": "zibu",
+     "en": "Tap, tap, boom! I did it!",
+     "es": "¡Tap, tap, bum! ¡Lo logré!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu won the first round!",
+     "es": "¡Zibu ganó la primera ronda!"
+    },
+    {
+     "who": "zibu",
+     "en": "Hooray! I win! I am the drum champion!",
+     "es": "¡Yupi! ¡Gané! ¡Soy el campeón del tambor!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "Look at me dance! I am the best!",
+     "es": "¡Mírenme bailar! ¡Soy el mejor!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Tito felt sad and pulled into his shell.",
+     "es": "Tito se sintió triste y se metió en su caparazón."
+    },
+    {
+     "who": "guest",
+     "en": "Oh... I was too slow...",
+     "es": "Oh... fui demasiado lento...",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Zibu...",
+     "es": "Zibu...",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Winning is fun, but boasting hurts our friends.",
+     "es": "Ganar es divertido, pero presumir lastima a los amigos.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh no... I did not mean to make Tito sad.",
+     "es": "Oh, no... no quise poner triste a Tito.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "A good winner is kind and cheers for everyone!",
+     "es": "¡Un buen ganador es amable y celebra con todos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu nodded. He wanted to be a kind winner.",
+     "es": "Zibu asintió. ¡Quería ser un buen ganador!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "tito-wins-next",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.8,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They all walked down the sunny forest path.",
+     "es": "Todos caminaron por el sendero soleado del bosque."
+    },
+    {
+     "who": "guest",
+     "en": "Let me try playing a slow rhythm now!",
+     "es": "¡Ahora déjenme intentar tocar un ritmo lento!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Tito tapped his drum with steady, gentle beats.",
+     "es": "Tito tocó su tambor con ritmos constantes y suaves."
+    },
+    {
+     "who": "guest",
+     "en": "Boom... tap... boom... tap!",
+     "es": "¡Bum... tap... bum... tap!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Tito hit every beat and won the second round!",
+     "es": "¡Tito acertó cada ritmo y ganó la segunda ronda!"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Fantastic job, Tito!",
+     "es": "¡Yupi! ¡Trabajo fantástico, Tito!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Tito smiled, but Zibu folded his arms tightly.",
+     "es": "Tito sonrió, pero Zibu cruzó los brazos de verdad."
+    },
+    {
+     "who": "zibu",
+     "en": "Hmph! I lost...",
+     "es": "¡Aj! Perdí...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "I am grumpy! Losing is no fun at all!",
+     "es": "¡Estoy gruñón! ¡Perder no es nada divertido!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu had a big frown on his face.",
+     "es": "Zibu tenía un gran ceño fruncido en la cara."
+    },
+    {
+     "who": "guest",
+     "en": "Oh dear... Zibu, are you upset?",
+     "es": "Oh... Zibu, ¿estás molesto?",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "It can feel hard to lose a game, Zibu.",
+     "es": "A veces puede ser difícil perder un juego, Zibu.",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "I wanted to win every single time...",
+     "es": "Quería ganar todas las veces...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Tito worried Zibu would not want to play anymore.",
+     "es": "Tito se preocupó de que Zibu ya no quisiera jugar.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-to-lose",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.15
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.75,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lila stepped closer and gave Zibu a gentle hug.",
+     "es": "Lila se acercó y le dio a Zibu un abrazo suave.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.28
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Losing is okay, Zibu. We play to have fun together!",
+     "es": "Perder está bien, Zibu. ¡Jugamos para divertirnos juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Having fun... together?",
+     "es": "Directirnos... ¿juntos?",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! A good friend cheers when someone else wins!",
+     "es": "¡Sí! ¡Un buen amigo celebra cuando alguien más gana!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu took a slow, deep breath and let go of his frown.",
+     "es": "Zibu respiró hondo lentamente y dejó ir su descontento."
+    },
+    {
+     "who": "zibu",
+     "en": "Hooo... haaa... Okay!",
+     "es": "Jooo... jaaa... ¡Está bien!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "You played so well, Tito! Hooray for Tito!",
+     "es": "¡Jugaste muy bien, Tito! ¡Viva Tito!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Wow! Thank you, Zibu!",
+     "es": "¡Vaya! ¡Gracias, Zibu!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Tito beamed with joy and popped fully out of his shell.",
+     "es": "Tito sonrió de alegría y salió por completo de su caparazón."
+    },
+    {
+     "who": "zibu",
+     "en": "Clap, clap, clap! You are the drum champion!",
+     "es": "¡Aplausos, aplausos! ¡Eres el campeón del tambor!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! You are a wonderful friend, Zibu!",
+     "es": "¡Bien! ¡Eres un amigo maravilloso, Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Can we play another drum game together?",
+     "es": "¿Podemos jugar otro juego de tambor juntos?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! I love playing games with you!",
+     "es": "¡Sí! ¡Me encanta jugar contigo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone was happy and ready to play as a team.",
+     "es": "Todos estaban felices y listos para jugar en equipo.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "playing-together",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.3,
+     "y": 0.8,
+     "at": 0
+    },
+    {
+     "what": "drum",
+     "x": 0.7,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back in the garden, the sun was setting nicely.",
+     "es": "De vuelta en el jardín, el sol se estaba poniendo de forma hermosa."
+    },
+    {
+     "who": "lila",
+     "en": "Look at the beautiful sky, everyone!",
+     "es": "¡Miren el hermoso cielo, todos!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Let's play a drum beat together now!",
+     "es": "¡Juguemos un ritmo de tambor juntos ahora!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! No winning, no losing... just playing!",
+     "es": "¡Bien! Sin ganar, sin perder... ¡solo jugar!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Tito tapped a cheerful beat on his small drum.",
+     "es": "Tito tocó un ritmo alegre en su tambor pequeño."
+    },
+    {
+     "who": "guest",
+     "en": "Tap, tap, tap!",
+     "es": "¡Tap, tap, tap!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu tapped a happy beat on his big drum.",
+     "es": "Zibu tocó un ritmo feliz en su tambor grande."
+    },
+    {
+     "who": "zibu",
+     "en": "Boom, boom, boom!",
+     "es": "¡Bum, bum, bum!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "You sound amazing together!",
+     "es": "¡Suenan increíbles juntos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay for Tito! Boom boom tap!",
+     "es": "¡Viva Tito! ¡Bum bum tap!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yay for Zibu! Tap tap boom!",
+     "es": "¡Viva Zibu! ¡Tap tap bum!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "They cheered for every fun beat they made!",
+     "es": "¡Celebraron cada divertido ritmo que crearon!"
+    },
+    {
+     "who": "zibu",
+     "en": "Playing together is the best game of all!",
+     "es": "¡Jugar juntos es el mejor juego de todos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "That's right! Friendship is what matters most!",
+     "es": "¡Así es! ¡La amistad es lo que más importa!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Hooray for good friends!",
+     "es": "¡Viva los buenos amigos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Both friends felt proud and joyful playing as a team.",
+     "es": "Ambos amigos se sintieron orgullosos y felices jugando en equipo.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "gentle-goodnight-beats",
+   "bg": "garden",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.48,
+     "y": 0.75,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Night came peacefully to the garden. The sky filled with quiet stars.",
+     "es": "La noche llegó tranquilamente al jardín. El cielo se llenó de estrellas serenas."
+    },
+    {
+     "who": "guest",
+     "en": "Tap... tap... tap... A soft, slow lullaby beat.",
+     "es": "Tap... tap... tap... Un ritmo suave y lento de nana.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Tap... tap... It sounds so gentle and cozy...",
+     "es": "Tap... tap... Suena tan suave y acogedor...",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "That is the perfect beat to finish our fun day together.",
+     "es": "Ese es el ritmo perfecto para terminar nuestro divertido día juntos.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Tito tapped the drum together, very slowly.",
+     "es": "Zibu y Tito tocaron el tambor juntos, muy despacio.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      },
+      {
+       "who": "guest",
+       "to": 0.62
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Winning is fun... and losing is okay, too!",
+     "es": "¡Ganar es divertido... y perder también está bien!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! Playing together as friends is the real prize!",
+     "es": "¡Sí! ¡Jugar juntos como amigos es el verdadero premio!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "We are all winners when we cheer for each other!",
+     "es": "¡Todos somos ganadores cuando nos apoyamos unos a otros!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Being a kind winner and a cheerful loser makes every game fun.",
+     "es": "Ser un buen ganador y un perdedor alegre hace que cada juego sea divertido."
+    },
+    {
+     "who": "zibu",
+     "en": "Thank you for playing with us, Tito! Goodnight!",
+     "es": "¡Gracias por jugar con nosotros, Tito! ¡Buenas noches!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Goodnight, Zibu! Goodnight, Lila!",
+     "es": "¡Buenas noches, Zibu! ¡Buenas noches, Lila!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Goodnight, sweet friends! See you tomorrow!",
+     "es": "¡Buenas noches, queridos amigos! ¡Hasta mañana!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Goodnight, Zibu. Goodnight, Lila. Goodnight, Tito... and goodnight, friends!",
+     "es": "Buenas noches, Zibu. Buenas noches, Lila. Buenas noches, Tito... ¡y buenas noches, amigos!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tap the drum and play a beat!",
+     "es": "¡Toca el tambor sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Move your hands and stomp your feet!",
+     "es": "¡Mueve los pies a jugar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Winner or loser, we all cheer!",
+     "es": "¡Ganar o perder, qué más da!"
+    },
+    {
+     "who": "narrator",
+     "en": "Friendship is the best thing here!",
+     "es": "¡La amistad siempre ganará!"
+    },
+    {
+     "who": "zibu",
+     "en": "When I play the drum with you,",
+     "es": "Al tocar juntos el tambor,",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "We make music bright and new!",
+     "es": "¡Todo suena mucho mejor!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "If I win or if I lose,",
+     "es": "Si gano o pierdo hoy aquí,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Fun is what we always choose!",
+     "es": "¡Ser feliz es lo que elegí!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Tap the drum and play a beat!",
+     "es": "¡Toca el tambor sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Move your hands and stomp your feet!",
+     "es": "¡Mueve los pies a jugar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Winner or loser, we all cheer!",
+     "es": "¡Ganar o perder, qué más da!"
+    },
+    {
+     "who": "narrator",
+     "en": "Friendship is the best thing here!",
+     "es": "¡La amistad siempre ganará!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Tap the drum and play a beat!",
+     "es": "¡Toca el tambor sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Move your hands and stomp your feet!",
+     "es": "¡Mueve los pies a jugar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Winner or loser, we all cheer!",
+     "es": "¡Ganar o perder, qué más da!"
+    },
+    {
+     "who": "narrator",
+     "en": "Friendship is the best thing here!",
+     "es": "¡La amistad siempre ganará!"
+    },
+    {
+     "who": "zibu",
+     "en": "When I play the drum with you,",
+     "es": "Al tocar juntos el tambor,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "We make music bright and new!",
+     "es": "¡Todo suena mucho mejor!",
+     "mood": "happy",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "If I win or if I lose,",
+     "es": "Si gano o pierdo hoy aquí,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Fun is what we always choose!",
+     "es": "¡Ser feliz es lo que elegí!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Tap the drum and play a beat!",
+     "es": "¡Toca el tambor sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Move your hands and stomp your feet!",
+     "es": "¡Mueve los pies a jugar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Winner or loser, we all cheer!",
+     "es": "¡Ganar o perder, qué más da!"
+    },
+    {
+     "who": "narrator",
+     "en": "Friendship is the best thing here!",
+     "es": "¡La amistad siempre ganará!"
+    },
+    {
+     "who": "guest",
+     "en": "Playing drums with friends is great! Boom boom tap!",
+     "es": "¡Tocar el tambor con amigos es genial! ¡Boom boom tap!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Recordémosla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who was our special guest today?",
+     "es": "¿Quién fue nuestro invitado especial hoy?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Tito the turtle!",
+     "es": "¡Tito la tortuga!",
+     "show": {
+      "en": "Tito",
+      "es": "Tito"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What instrument did Tito bring to play?",
+     "es": "¿Qué instrumento trajo Tito para jugar?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "A drum!",
+     "es": "¡Un tambor!",
+     "show": {
+      "en": "Drum",
+      "es": "Tambor"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many drums did Tito have?",
+     "es": "¿Cuántos tambores tenía Tito?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Two drums! One big and one small!",
+     "es": "¡Dos tambores! ¡Uno grande y uno pequeño!",
+     "show": {
+      "en": "2",
+      "es": "2"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Is it okay if we lose a game sometimes?",
+     "es": "¿Está bien si a veces perdemos un juego?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Yes! We play to have fun together!",
+     "es": "¡Sí! ¡Jugamos para divertirnos juntos!",
+     "show": {
+      "en": "Yes!",
+      "es": "¡Sí!"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What is the most important thing in every game?",
+     "es": "¿Qué es lo más importante en cada juego?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Friendship!",
+     "es": "¡La amistad!",
+     "show": {
+      "en": "Friendship",
+      "es": "Amistad"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Now let's play the drum with our hands!",
+     "es": "¡Ahora toquemos el tambor con las manos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Clap, clap, tap!",
+     "es": "¡Aplaudan, aplaudan, tap!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Boom, boom, tap!",
+     "es": "¡Boom, boom, tap!",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! You are fantastic drum players!",
+     "es": "¡Súper! ¡Son tocadores de tambor fantásticos!",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Being a good winner and a good loser means having fun and cheering for each other.",
+     "es": "Ser un buen ganador y un buen perdedor significa divertirse y apoyarse mutuamente."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Tap your feet to the happy beat!",
+     "es": "¡Muevan los pies al ritmo feliz!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep050-zibu-drum-game"
+}
