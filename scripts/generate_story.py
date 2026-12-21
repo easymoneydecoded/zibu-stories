@@ -377,6 +377,42 @@ def escribir(species: str, objeto: str, lesson: str, learn: str, anteriores: lis
 
 
 # ---------------------------------------------------------------------------
+def arreglar_global(story: dict, errores: list[str], objeto: str) -> None:
+    """Arregla lo que no es de una escena: metadatos de YouTube incompletos y guion algo corto."""
+    if any(err.startswith("youtube.") for err in errores):
+        try:
+            yt = gemini("Write the YouTube metadata for this kids' cartoon episode (ages 2-6). Return ONLY JSON: "
+                        '{"en": {"title": "max 90 chars, with an emoji, says what kids learn", "description": "5-8 lines '
+                        'with emojis: what happens and what kids learn, ends with 3-5 hashtags", "tags": [10-14 tags]}, '
+                        '"es": {same in Spanish}}\n\nEPISODE: ' + json.dumps({k: story.get(k) for k in ("title", "lesson", "guest")},
+                                                                              ensure_ascii=False), max_tokens=3000)
+            if all(isinstance(yt.get(l), dict) for l in ("en", "es")):
+                story["youtube"] = yt
+                print("   . metadatos de YouTube rehechos")
+        except (RuntimeError, ValueError) as ex:
+            print(f"   ! no se pudieron rehacer los metadatos: {ex}")
+    corto = next((re.search(r"(\d+) frases", err) for err in errores if err.startswith("demasiado corto")), None)
+    if not corto:
+        return
+    faltan = 115 - int(corto.group(1)) + 4
+    historias = sorted((i for i, x in enumerate(story["scenes"]) if x.get("type", "story") == "story"),
+                       key=lambda i: len(story["scenes"][i].get("lines", [])))[:3]
+    por = -(-faltan // max(len(historias), 1))
+    for i in historias:
+        sc = story["scenes"][i]
+        try:
+            nueva = gemini(f"{formato(objeto)}\n\nThis scene is a bit short. Add {por} more lines AT THE END of its "
+                           "\"lines\" list (same characters from its cast or the narrator, same style, they must continue the "
+                           "action naturally). Do not change or remove the existing lines. Return ONLY the full scene JSON."
+                           "\n\nSCENE:\n" + json.dumps(sc, ensure_ascii=False))
+            if len(nueva.get("lines", [])) > len(sc.get("lines", [])):
+                story["scenes"][i] = nueva
+        except (RuntimeError, ValueError) as ex:
+            print(f"   ! no se pudo alargar la escena {i}: {ex}")
+    total = sum(len(x.get("lines", [])) for x in story["scenes"])
+    print(f"   . guion alargado a {total} frases")
+
+
 def elegir(opciones: list[str], usados: list[str], ventana: int) -> str:
     libres = [o for o in opciones if o not in usados[-ventana:]] or opciones
     return random.choice(libres)
@@ -419,6 +455,7 @@ def main() -> None:
                                                 + json.dumps(story["scenes"][i], ensure_ascii=False))
                 except (RuntimeError, ValueError) as ex:
                     print(f"   ! no se pudo corregir la escena {i}: {ex}")
+            arreglar_global(story, errores, objeto)
             errores = validar(story)
         if errores:
             print(f"   ! sigue sin pasar la validacion: {errores[:5]}")
