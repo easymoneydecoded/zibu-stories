@@ -1,0 +1,1297 @@
+{
+ "slug": "zibu-and-the-hippo-car",
+ "title": {
+  "en": "Zibu and the Hippo's Toy Car",
+  "es": "Zibu y el Auto de Juguete del Hipopótamo"
+ },
+ "lesson": {
+  "en": "Take care of your things so they stay nice and work well.",
+  "es": "Cuida tus cosas para que se mantengan bonitas y funcionen bien."
+ },
+ "guest": {
+  "species": "hippo",
+  "name": {
+   "en": "Barnaby",
+   "es": "Bernabé"
+  }
+ },
+ "thumb": {
+  "en": [
+   "CAR IS",
+   "BROKEN!"
+  ],
+  "es": [
+   "¡AUTO",
+   "ROTO!"
+  ],
+  "scene": 4
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Hippo's Toy Car 🚗 Take Care of Your Things! Colors Learning",
+   "description": "Barnaby the hippo is zooming too fast and crashes his toy car! Zibu and Lila help him fix it and learn how to take care of their toys. Kids also learn colors like red, blue, yellow, and green! Fun and gentle learning for toddlers and preschoolers aged 2 to 6.\n\n🚗 Taking care of our toys\n🎨 Colors: red, blue, yellow, green\n💙 Friendly monsters and bunnies\n🌟 Safe and fun for little ones\n\n#ZibuAndFriends #KidsCartoons #LearningColors #ToddlerLearning #TakeCareOfToys",
+   "tags": [
+    "Zibu and Friends",
+    "kids animation",
+    "learning colors",
+    "toy car",
+    "hippo",
+    "taking care of things",
+    "preschool learning",
+    "toddler show",
+    "gentle cartoon",
+    "colors for kids",
+    "red blue yellow green",
+    "educational video"
+   ]
+  },
+  "es": {
+   "title": "Zibu y el Auto del Hipopótamo 🚗 ¡Cuida tus Cosas! Aprendiendo Colores",
+   "description": "¡Bernabé el hipopótamo corre muy rápido y choca su auto de juguete! Zibu y Lila le ayudan a arreglarlo y aprenden a cuidar sus juguetes. ¡Los niños también aprenden los colores rojo, azul, amarillo y verde! Aprendizaje divertido para niños de 2 a 6 años.\n\n🚗 Cuidar nuestros juguetes\n🎨 Colores: rojo, azul, amarillo, verde\n💙 Amigos tiernos\n🌟 Seguro para los más pequeños\n\n#ZibuAndFriends #CaricaturasParaNiños #AprenderColores #AutosDeJuguete #CuidarLasCosas",
+   "tags": [
+    "Zibu y Friends",
+    "dibujos animados",
+    "aprender colores",
+    "auto de juguete",
+    "hipopótamo",
+    "cuidar las cosas",
+    "educativo",
+    "niños pequeños",
+    "español",
+    "colores",
+    "rojo azul amarillo verde"
+   ]
+  }
+ },
+ "object": "toycar",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Whoa! The toy car crashed into a rock!",
+     "es": "¡Uy! ¡El auto de juguete chocó contra una roca!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us fix it? Let's go!",
+     "es": "Amigo, ¿nos ayudas a arreglarlo? ¡Vamos!",
+     "action": "wave",
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.45,
+     "y": 0.65
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Hippo's Toy Car!",
+     "es": "¡Zibu y el Auto de Juguete del Hipopótamo!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "barnaby-arrives",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#e74c3c"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a sunny day in the garden. Zibu and Lila were playing!",
+     "es": "Era un día soleado en el jardín. ¡Zibu y Lila estaban jugando!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look at my big green leaf! It's a boat!",
+     "es": "¡Mira mi hoja grande! ¡Es un bote!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, running very fast... here came Barnaby the hippo!",
+     "es": "De repente, corriendo muy rápido... ¡llegó Bernabé el hipopótamo!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Hello, friends! Look at my new toy car! Vroom, vroom!",
+     "es": "¡Hola, amigos! ¡Miren mi auto de juguete nuevo! ¡Brum, brum!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Oh, Barnaby! That toy car is so shiny!",
+     "es": "¡Ay, Bernabé! ¡Ese auto de juguete es muy brillante!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Barnaby zoomed the little red car across the grass.",
+     "es": "Bernabé hizo rodar el pequeño auto rojo por el pasto."
+    },
+    {
+     "who": "zibu",
+     "en": "It has four wheels and goes super fast!",
+     "es": "¡Tiene cuatro ruedas y anda súper rápido!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! Watch it go! I am the best driver ever!",
+     "es": "¡Sí! ¡Míralo andar! ¡Soy el mejor conductor del mundo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila walked closer to see the shiny toy.",
+     "es": "Zibu y Lila se acercaron más para ver el juguete brillante.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Can we play with it too, Barnaby?",
+     "es": "¿Podemos jugar con él también, Bernabé?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Of course! Let's go up the green hill!",
+     "es": "¡Por supuesto! ¡Vamos a la colina verde!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Barnaby grabbed his toy car and started running toward the hill.",
+     "es": "Bernabé agarró su auto de juguete y comenzó a correr hacia la colina.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      },
+      {
+       "who": "lila",
+       "to": 0.35
+      },
+      {
+       "who": "guest",
+       "to": 0.55
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fast-driving",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.35
+    },
+    {
+     "who": "guest",
+     "x": 0.55
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.55,
+     "y": 0.7,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#e74c3c"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "They went up to the green hill. The grass was soft and green.",
+     "es": "Subieron a la colina verde. El pasto era suave y verde."
+    },
+    {
+     "who": "guest",
+     "en": "Here is the big hill! Watch my car go down!",
+     "es": "¡Aquí está la gran colina! ¡Miren bajar mi auto!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Be careful, Barnaby! Don't push it too fast!",
+     "es": "¡Ten cuidado, Bernabé! ¡No lo empujes muy rápido!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "But Barnaby did not listen. He was having too much fun.",
+     "es": "Pero Bernabé no escuchó. Se estaba divirtiendo demasiado."
+    },
+    {
+     "who": "guest",
+     "en": "Wheeee! Faster and faster!",
+     "es": "¡Uiii! ¡Más rápido y más rápido!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Oh my! You are running too fast, Barnaby!",
+     "es": "¡Ay, por Dios! ¡Estás corriendo muy rápido, Bernabé!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "The little red car rolled down the hill like a speedy ball.",
+     "es": "El pequeño auto rojo rodó colina abajo como una pelota veloz.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.8
+      },
+      {
+       "who": "zibu",
+       "to": 0.4
+      },
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Look at it go! Zoom, zoom, zoom!",
+     "es": "¡Míralo irse! ¡Brum, brum, brum!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Barnaby was not watching where the toy car was going.",
+     "es": "Bernabé no estaba mirando hacia dónde iba el auto de juguete."
+    },
+    {
+     "who": "zibu",
+     "en": "Barnaby! Look out for that big rock!",
+     "es": "¡Bernabé! ¡Cuidado con esa roca grande!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Oh no! Stop, little car, stop!",
+     "es": "¡Oh, no! ¡Detente, autito, detente!",
+     "mood": "scared"
+    },
+    {
+     "who": "narrator",
+     "en": "The red car went faster and straight toward the big rock!",
+     "es": "¡El auto rojo fue más rápido y directo hacia la gran roca!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "the-crash",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.35
+    },
+    {
+     "who": "guest",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.65,
+     "y": 0.7,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "CRASH! The little toy car bumped right into the big rock!",
+     "es": "¡BUM! ¡El autito chocó directo contra la gran roca!"
+    },
+    {
+     "who": "guest",
+     "en": "Oh no! My car! Oh, oh, oh...",
+     "es": "¡Ay, no! ¡Mi auto! Oh, oh, oh...",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Barnaby! Are you okay?",
+     "es": "¡Bernabé! ¿Estás bien?",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Yes... but look at my poor car!",
+     "es": "Sí... ¡pero mira mi pobre auto!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Pop! One of the shiny wheels rolled away into the grass.",
+     "es": "¡Plaf! Una de las ruedas brillantes rodó hacia el pasto."
+    },
+    {
+     "who": "lila",
+     "en": "Oh dear! A wheel popped right off!",
+     "es": "¡Ay, Dios mío! ¡Se le salió una rueda!"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't worry, Barnaby. We can fix it together!",
+     "es": "No te preocupes, Bernabé. ¡Podemos arreglarlo juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Can you really fix my car?",
+     "es": "¿De verdad pueden arreglar mi auto?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Of course! Let's take it inside.",
+     "es": "¡Claro que sí! Vamos a llevarlo adentro."
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Barnaby picked up the pieces and went inside.",
+     "es": "Zibu, Lila y Bernabé recogieron las piezas y entraron.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": -0.2
+      },
+      {
+       "who": "lila",
+       "to": -0.2
+      },
+      {
+       "who": "guest",
+       "to": -0.2
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Time to work!",
+     "es": "¡Hora de trabajar!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "first-try",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.45,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Inside the cozy room, they put the toy car on the table.",
+     "es": "Adentro de la habitación acogedora, pusieron el autito sobre la mesa."
+    },
+    {
+     "who": "zibu",
+     "en": "Let's fix it super fast! Quick, get the tape!",
+     "es": "¡Vamos a arreglarlo súper rápido! ¡Rápido, traigan la cinta!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Here is the tape, Zibu!",
+     "es": "¡Aquí está la cinta, Zibu!"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu tried to tape the wheel on in a big hurry.",
+     "es": "Zibu trató de pegar la rueda con cinta muy apurado."
+    },
+    {
+     "who": "guest",
+     "en": "Is it ready? Can we drive it now?",
+     "es": "¿Ya está listo? ¿Podemos manejarlo ahora?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Ta-da! All done!",
+     "es": "¡Tarán! ¡Listo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh no... As soon as Zibu let go...",
+     "es": "¡Oh, no!... Tan pronto como Zibu lo soltó..."
+    },
+    {
+     "who": "narrator",
+     "en": "Plop! The wheel fell right off again!",
+     "es": "¡Plof! ¡La rueda se volvió a caer!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh dear... It fell apart because we rushed.",
+     "es": "¡Ay, caramba!... Se desarmó porque nos apuramos.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Sniff... will my car never work again?",
+     "es": "Snif... ¿mi auto ya nunca va a funcionar?",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't be sad, Barnaby. We rushed too much.",
+     "es": "No estés triste, Bernabé. Nos apuramos demasiado.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "We need to do it carefully. Let's try again!",
+     "es": "Tenemos que hacerlo con cuidado. ¡Intentemos de nuevo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Taking your time makes things better.",
+     "es": "Tomarse su tiempo hace que las cosas queden mejor.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "color-learning",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.35,
+     "y": 0.7,
+     "at": 0,
+     "color": "red"
+    },
+    {
+     "what": "toycar",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0,
+     "color": "blue"
+    },
+    {
+     "what": "toycar",
+     "x": 0.65,
+     "y": 0.7,
+     "at": 0,
+     "color": "yellow"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Barnaby sat down on the cozy rug to organize the pieces.",
+     "es": "Zibu, Lila y Bernabé se sentaron en la alfombra acogedora para organizar las piezas."
+    },
+    {
+     "who": "zibu",
+     "en": "Let's look at the colors! This one is red!",
+     "es": "¡Miremos los colores! ¡Esta es roja!",
+     "show": {
+      "en": "RED",
+      "es": "ROJO",
+      "color": "#ff4d4d"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "And this wheel is blue! Let's put them in order.",
+     "es": "¡Y esta rueda es azul! Vamos a ponerlas en orden.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "My yellow car is right here! Look, Zibu!",
+     "es": "¡Mi auto amarillo está aquí mismo! ¡Mira, Zibu!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "They sorted every single piece with great care.",
+     "es": "Clasificaron cada una de las piezas con mucho cuidado."
+    },
+    {
+     "who": "zibu",
+     "en": "Now... we click the red part... right here!",
+     "es": "Ahora... encajamos la parte roja... ¡justo aquí!"
+    },
+    {
+     "who": "lila",
+     "en": "And the blue wheels go... click, click, click!",
+     "es": "¡Y las ruedas azules van... clic, clic, clic!",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "One by one, the pieces snapped back together.",
+     "es": "Una por una, las piezas volvieron a unirse."
+    },
+    {
+     "who": "guest",
+     "en": "It looks even better than before!",
+     "es": "¡Se ve mucho mejor que antes!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's test it out very softly.",
+     "es": "Vamos a probarlo muy suavemente."
+    },
+    {
+     "who": "narrator",
+     "en": "Barnaby pushed the toy car across the floor.",
+     "es": "Bernabé empujó el auto de juguete por el suelo."
+    },
+    {
+     "who": "guest",
+     "en": "Wheee! It rolls! It really rolls!",
+     "es": "¡Wiiim! ¡Rueda! ¡De verdad rueda!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Hooray! We did it together!",
+     "es": "¡Ujuuu! ¡Lo logramos juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Taking your time brings great results.",
+     "es": "Tomarse su tiempo trae grandes resultados.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "happy-rolling",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.6,
+     "y": 0.75,
+     "at": 0,
+     "color": "green",
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun went down, painting the sky in lovely shades of orange and pink.",
+     "es": "El sol bajó, pintando el cielo con hermosos tonos de naranja y rosa."
+    },
+    {
+     "who": "zibu",
+     "en": "The garden looks so pretty at sunset!",
+     "es": "¡El jardín se ve muy bonito alimonecer el sol!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Barnaby rolled the fixed toy car gently across the soft green grass.",
+     "es": "Bernabé rodó el auto arreglado suavemente sobre el pasto verde y suave.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Look at it go! Smooth and steady!",
+     "es": "¡Míralo avanzar! ¡Suave y constante!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "No bumps this time! You are driving so nicely, Barnaby.",
+     "es": "¡Sin golpes esta vez! Estás manejando muy bien, Bernabé.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Would you like to roll it to me, Barnaby?",
+     "es": "¿Te gustaría rodármelo a mí, Bernabé?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Catch it, Zibu! Here it comes!",
+     "es": "¡Atrápalo, Zibu! ¡Ahí te va!",
+     "mood": "laugh"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu caught the little car with a big smile.",
+     "es": "Zibu atrapó el carrito con una gran sonrisa.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Got it! Wow, it drives like a champion.",
+     "es": "¡Lo tengo! Vaya, se conduce como un campeón.",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "When we take care of our toys, we can play with them longer.",
+     "es": "Cuando cuidamos nuestros juguetes, podemos jugar con ellos por más tiempo.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! I will always take good care of my car now.",
+     "es": "¡Sí! Ahora siempre voy a cuidar muy bien de mi auto.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The three friends laughed and played happily as the evening breeze blew.",
+     "es": "Los tres amigos rieron y jugaron felices mientras soplaba la brisa de la tarde.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "lesson-learned",
+   "bg": "garden",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.7,
+     "y": 0.75,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Under the night stars, the garden was quiet and peaceful.",
+     "es": "Bajo las estrellas de la noche, el jardín estaba tranquilo y en paz."
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for fixing my car, my dear friends.",
+     "es": "Gracias por arreglar mi auto, mis queridos amigos.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "You are very welcome, Barnaby!",
+     "es": "¡De nada, Bernabé!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "We love playing together!",
+     "es": "¡Nos encanta jugar juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu looked up at the big, bright moon in the sky.",
+     "es": "Zibu miró hacia arriba, hacia la gran luna brillante en el cielo."
+    },
+    {
+     "who": "zibu",
+     "en": "Barnaby, do you know why your car works so well now?",
+     "es": "Bernabé, ¿sabes por qué tu auto funciona tan bien ahora?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Why, Zibu? Tell me!",
+     "es": "¿Por qué, Zibu? ¡Dime!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Because when we take care of our things...",
+     "es": "Porque cuando cuidamos nuestras cosas..."
+    },
+    {
+     "who": "lila",
+     "en": "...they stay nice and work wonderfully!",
+     "es": "...¡se mantienen bonitas y funcionan de maravilla!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! Taking care of toys is so important.",
+     "es": "¡Sí! Cuidar los juguetes es muy importante.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The three friends smiled and hugged under the twinkling stars.",
+     "es": "Los tres amigos sonrieron y se abrazaron bajo las estrellas brillantes.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "toycar",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#ff3b30"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Roll the toy car, big and small!",
+     "es": "¡Rueda el auto de juguete, grande y pequeño!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Take your time so nothing falls!",
+     "es": "¡Toma tu tiempo para que nada se caiga!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix it nicely, piece by piece!",
+     "es": "¡Arréglalo bonito, pieza por pieza!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the fun will never cease!",
+     "es": "¡Ahora la diversión nunca terminará!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "My red car is shiny and bright!",
+     "es": "¡Mi auto rojo es brillante y reluciente!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "We put every wheel on right!",
+     "es": "¡Pusimos cada rueda correctamente!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "We do not rush, we are so smart!",
+     "es": "¡No nos apresuramos, somos muy listos!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Playing together is a work of art!",
+     "es": "¡Jugar juntos es una obra de arte!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Roll the toy car, big and small!",
+     "es": "¡Rueda el auto de juguete, grande y pequeño!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Take your time so nothing falls!",
+     "es": "¡Toma tu tiempo para que nada se caiga!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix it nicely, piece by piece!",
+     "es": "¡Arréglalo bonito, pieza por pieza!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the fun will never cease!",
+     "es": "¡Ahora la diversión nunca terminará!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Roll the toy car, big and small!",
+     "es": "¡Rueda el auto de juguete, grande y pequeño!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Take your time so nothing falls!",
+     "es": "¡Toma tu tiempo para que nada se caiga!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Fix it nicely, piece by piece!",
+     "es": "¡Arréglalo bonito, pieza por pieza!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Now the fun will never cease!",
+     "es": "¡Ahora la diversión nunca terminará!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "My red car is shiny and bright!",
+     "es": "¡Mi auto rojo es brillante y reluciente!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "We put every wheel on right!",
+     "es": "¡Pusimos cada rueda correctamente!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We do not rush, we are so smart!",
+     "es": "¡No nos apresuramos, somos muy listos!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Playing together is a work of art!",
+     "es": "¡Jugar juntos es una obra de arte!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Roll the toy car, big and small!",
+     "es": "¡Rueda el auto de juguete, grande y pequeño!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Take your time and love it all!",
+     "es": "¡Toma tu tiempo y ámalo todo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "My car is the best!",
+     "es": "¡Mi auto es el mejor!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Te gustó la historia? ¡Recordémosla juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "What color was Barnaby's toy car?",
+     "es": "¿De qué color era el auto de juguete de Bernabé?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "It was red!",
+     "es": "¡Era rojo!",
+     "mood": "happy",
+     "show": {
+      "en": "Red",
+      "es": "Rojo",
+      "color": "#ff3b30"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did the car bump?",
+     "es": "¿Con qué chocó el auto?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Against a big rock!",
+     "es": "¡Contra una roca grande!",
+     "mood": "happy",
+     "show": {
+      "en": "Rock",
+      "es": "Roca",
+      "color": "#8e8e93"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What part popped off?",
+     "es": "¿Qué parte se salió?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "A shiny wheel!",
+     "es": "¡Una rueda brillante!",
+     "mood": "happy",
+     "show": {
+      "en": "Wheel",
+      "es": "Rueda",
+      "color": "#007aff"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Did they fix it by rushing or being careful?",
+     "es": "¿Lo arreglaron apresurándose o con cuidado?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "By being careful!",
+     "es": "¡Con mucho cuidado!",
+     "mood": "happy",
+     "show": {
+      "en": "Careful",
+      "es": "Cuidado",
+      "color": "#34c759"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Who helped fix the car?",
+     "es": "¿Quién ayudó a arreglar el auto?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Zibu, Lila, and Barnaby!",
+     "es": "¡Zibu, Lila y Bernabé!",
+     "mood": "happy",
+     "show": {
+      "en": "Friends",
+      "es": "Amigos",
+      "color": "#af52de"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Can you roll your hands like wheels with us?",
+     "es": "¿Puedes girar tus manos como ruedas con nosotros?",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's spin them round and round!",
+     "es": "¡Girémoslas una y otra vez!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Round and round they go!",
+     "es": "¡Giran y giran sin parar!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Take care of your things so they stay nice and work well.",
+     "es": "Cuida tus cosas para que se mantengan bonitas y funcionen bien.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Vroom vroom! My toy car dances too!",
+     "es": "¡Brum brum! ¡Mi auto de juguete también baila!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep051-zibu-and-the-hippo-car"
+}
