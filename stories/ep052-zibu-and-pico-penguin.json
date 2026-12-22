@@ -1,0 +1,1415 @@
+{
+ "slug": "zibu-and-pico-penguin",
+ "title": {
+  "en": "Zibu and Pico Penguin",
+  "es": "Zibu y el pingüino Pico"
+ },
+ "lesson": {
+  "en": "Telling the truth makes us feel happy and free.",
+  "es": "Decir la verdad nos hace sentir felices y libres."
+ },
+ "guest": {
+  "species": "penguin",
+  "name": {
+   "en": "Pico",
+   "es": "Pico"
+  }
+ },
+ "thumb": {
+  "en": [
+   "WHO TOOK",
+   "THE BALL?"
+  ],
+  "es": [
+   "¿QUIÉN SE",
+   "LLEVÓ LA BOLA?"
+  ],
+  "scene": 4
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and Pico Penguin 🐧 Learn to Tell the Truth & Count to 5! Kids Cartoon",
+   "description": "Zibu, Lila, and Pico Penguin are playing in the garden with a bright beach ball! When the ball gets a tiny scratch, Pico is scared to say what happened. Can Pico tell the truth and count from 1 to 5 with friends? Perfect for toddlers and preschoolers aged 2 to 6. Watch to learn about honesty and counting!\n\n#ZibuAndFriends #KidsAnimation #TellTheTruth #LearnToCount #PreschoolLearning",
+   "tags": [
+    "zibu and friends",
+    "penguin cartoon",
+    "tell the truth kids",
+    "learn to count 1 to 5",
+    "honesty for kids",
+    "beach ball animation",
+    "toddler learning videos",
+    "preschool shows",
+    "moral stories for kids",
+    "gentle cartoons",
+    "educational for toddlers",
+    "spanish and english kids"
+   ]
+  },
+  "es": {
+   "title": "Zibu y el pingüino Pico 🐧 ¡Aprende a decir la verdad! Dibujos para niños",
+   "description": "¡Zibu, Lila y el pingüino Pico juegan en el jardín con una pelota de playa! Cuando la pelota sufre un rasguño, Pico tiene miedo de decir la verdad. ¿Podrá contarlo y contar del 1 al 5 con sus amigos? Ideal para niños de 2 a 6 años. ¡Suscríbete para aprender valores!\n\n#ZibuYAmigos #CuentosInfantiles #DecirLaVerdad #AprenderAContar #VideosParaNiños",
+   "tags": [
+    "zibu y amigos",
+    "dibujos de animales",
+    "decir la verdad niños",
+    "aprender a contar",
+    "valores para niños",
+    "pelota de playa",
+    "videos educativos",
+    "preescolar",
+    "cuentos infantiles",
+    "dibujos amables",
+    "aprender jugando"
+   ]
+  }
+ },
+ "object": "ball",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Whoa! The beach ball rolled away!",
+     "es": "¡Guau! ¡La pelota de playa rodó lejos!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us catch it?",
+     "es": "Amigo, ¿nos ayudas a alcanzarla?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's run!",
+     "es": "¡Vamos a correr!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.7,
+     "y": 0.7,
+     "anim": "bounce",
+     "color": "#FFCC00"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and Pico Penguin!",
+     "es": "¡Zibu y el pingüino Pico!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "ball-bounce",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.15
+    },
+    {
+     "who": "lila",
+     "x": 0.3
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.7,
+     "y": 0.7,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#FFCC00"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a bright, sunny morning in the garden.",
+     "es": "Era una mañana brillante y soleada en el jardín."
+    },
+    {
+     "who": "narrator",
+     "en": "A friendly penguin named Pico came to visit!",
+     "es": "¡Un pingüino muy simpático llamado Pico vino de visita!"
+    },
+    {
+     "who": "guest",
+     "en": "Waddle, waddle! Look at my big ball bounce!",
+     "es": "¡Waddle, waddle! ¡Miren cómo rebota mi pelota!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Hello! Wow, look at that bright ball!",
+     "es": "¡Hola! ¡Guau, miren esa pelota tan bonita!",
+     "mood": "surprised",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Hi, Pico! Can we play catch with you?",
+     "es": "¡Hola, Pico! ¿Podemos jugar a atraparla contigo?",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Yes! Catch the ball, Zibu!",
+     "es": "¡Sí! ¡Atrapa la pelota, Zibu!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Boing! Pico bounced the ball over to Zibu.",
+     "es": "¡Boing! Pico hizo rebotar la pelota hacia Zibu."
+    },
+    {
+     "who": "zibu",
+     "en": "I got it! Boing, boing!",
+     "es": "¡La tengo! ¡Boing, boing!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Catch it, Lila! Here it goes!",
+     "es": "¡Atrápala, Lila! ¡Ahí va!"
+    },
+    {
+     "who": "lila",
+     "en": "Wheee! I love bouncing the ball!",
+     "es": "¡Yuuupi! ¡Me encanta rebotar la pelota!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "The three friends laughed and played together.",
+     "es": "Los tres amigos se reían y jugaban juntos."
+    },
+    {
+     "who": "guest",
+     "en": "This is so much fun!",
+     "es": "¡Esto es muy divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "You bounce so high, Pico!",
+     "es": "¡Rebotas muy alto, Pico!",
+     "mood": "laugh"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone was having a wonderful time in the sun.",
+     "es": "Todos lo estaban pasando de maravilla bajo el sol.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "the-scratch",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.65,
+     "y": 0.7,
+     "at": 0,
+     "color": "#FFCC00"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pico wanted to show his friends a big kick.",
+     "es": "Pico quería mostrarles a sus amigos una gran patada."
+    },
+    {
+     "who": "guest",
+     "en": "Watch this! One, two... kick!",
+     "es": "¡Miren esto! Uno, dos... ¡patada!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Oops! Pico bumped the ball a little too hard...",
+     "es": "¡Uy! Pico golpeó la pelota con un poco de fuerza..."
+    },
+    {
+     "who": "narrator",
+     "en": "Scritch! The ball hit a rough little twig on the grass!",
+     "es": "¡Rasss! ¡La pelota chocó contra una ramita rasposa del pasto!"
+    },
+    {
+     "who": "guest",
+     "en": "Oh no! Oh my goodness!",
+     "es": "¡Oh, no! ¡Cielos!",
+     "mood": "scared",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Wait... what was that sound?",
+     "es": "Espera... ¿qué fue ese sonido?",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.38
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "There was a tiny scratch on the bright ball.",
+     "es": "Había un pequeño raspón en la pelota brillante."
+    },
+    {
+     "who": "lila",
+     "en": "Oh look... the ball has a little mark now.",
+     "es": "Miren... la pelota ahora tiene una pequeña marquita.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Eep...!",
+     "es": "¡Ay...!",
+     "mood": "scared",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Pico felt nervous inside. He felt very scared.",
+     "es": "Pico se sintió nervioso por dentro. Tuvo mucho miedo."
+    },
+    {
+     "who": "guest",
+     "en": "I... I will just stand right here...",
+     "es": "Yo... yo me quedo aquí paradito...",
+     "mood": "scared",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Pico stepped right behind Lila, trying to hide.",
+     "es": "Pico se puso justo detrás de Lila, tratando de esconderse."
+    },
+    {
+     "who": "lila",
+     "en": "Pico? Are you okay back there?",
+     "es": "¿Pico? ¿Estás bien ahí atrás?",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "I'm just... looking at the grass...",
+     "es": "Solo estoy... mirando el pastito...",
+     "mood": "scared"
+    },
+    {
+     "who": "narrator",
+     "en": "Poor Pico was too afraid to say what happened.",
+     "es": "El pobre Pico tenía mucho miedo de decir lo que pasó.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "first-try",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.55
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.35,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu picked up the beach ball and looked at it closely.",
+     "es": "Zibu levantó la pelota de playa y la miró de cerca."
+    },
+    {
+     "who": "zibu",
+     "en": "Oh! Look here... there is a little scratch on our ball!",
+     "es": "¡Uy! Miren aquí... ¡hay un pequeño rasguño en nuestra pelota!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Oh no! How did that scratch get there?",
+     "es": "¡Oh, no! ¿Cómo se hizo ese rasguño?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Pico looked down at his little penguin feet.",
+     "es": "Pico miró hacia abajo, a sus patitas de pingüino."
+    },
+    {
+     "who": "guest",
+     "en": "Um... I don't know...",
+     "es": "Mmm... no lo sé...",
+     "mood": "scared"
+    },
+    {
+     "who": "zibu",
+     "en": "Did a noisy bird drop a stick on it?",
+     "es": "¿Se le cayó una ramita a un pajarito?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Maybe... maybe that happened...",
+     "es": "Tal vez... tal vez pasó eso...",
+     "mood": "scared"
+    },
+    {
+     "who": "lila",
+     "en": "Hmm, but there are no birds in the tree today.",
+     "es": "Mmm, pero hoy no hay pajaritos en el árbol.",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Pico's tummy felt all twisty and tight.",
+     "es": "La pancita de Pico se sintió apretada y revuelta."
+    },
+    {
+     "who": "guest",
+     "en": "My tummy feels a little funny...",
+     "es": "Mi pancita se siente un poco rara...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't worry, ball! You can still play with us!",
+     "es": "¡No te preocupes, pelota! ¡Todavía puedes jugar con nosotros!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Pico wanted to say something, but the words stayed stuck inside.",
+     "es": "Pico quería decir algo, pero las palabras se quedaron atrapadas adentro."
+    },
+    {
+     "who": "lila",
+     "en": "Pico, are you feeling sad?",
+     "es": "Pico, ¿te sientes triste?",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Just... a little bit...",
+     "es": "Solo... un poquito...",
+     "mood": "sad",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "second-try",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.28,
+     "y": 0.78,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The friends walked up to the sunny hill where the green grass was warm.",
+     "es": "Los amigos subieron a la colina soleada donde el pastito verde estaba tibio."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! Up here, we can roll the ball softly!",
+     "es": "¡Miren! ¡Aquí arriba podemos rodar la pelota suavemente!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu rolled the ball gently toward Lila and Pico.",
+     "es": "Zibu rodó la pelota con suavidad hacia Lila y Pico.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.25
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Catch it, Pico! Rolling is so safe and fun!",
+     "es": "¡Atrápala, Pico! ¡Rodar es tan seguro y divertido!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes... rolling is nice...",
+     "es": "Sí... rodar es lindo...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila noticed that her little penguin friend was still not smiling.",
+     "es": "Lila notó que su amiguito pingüino todavía no sonreía."
+    },
+    {
+     "who": "lila",
+     "en": "Pico? Is something bothering you?",
+     "es": "¿Pico? ¿Hay algo que te preocupa?",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "I... I don't want anyone to be upset with me.",
+     "es": "Yo... no quiero que nadie se enoje conmigo.",
+     "mood": "scared"
+    },
+    {
+     "who": "lila",
+     "en": "Oh, Pico! True friends don't get mad over a mistake.",
+     "es": "¡Ay, Pico! Los verdaderos amigos no se enojan por un error.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Never! Mistakes happen to all of us! Even to me!",
+     "es": "¡Nunca! ¡A todos nos pasan errores! ¡Hasta a mí!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Pico looked up into Lila's warm, friendly eyes.",
+     "es": "Pico miró los ojitos cálidos y cariñosos de Lila."
+    },
+    {
+     "who": "lila",
+     "en": "We love you, Pico. You can always tell us the truth.",
+     "es": "Te queremos, Pico. Siempre puedes decirnos la verdad.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Really? Even if I made a mistake?",
+     "es": "¿De verdad? ¿Aunque haya cometido un error?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Pico took a deep breath. He was ready to be brave.",
+     "es": "Pico respiró hondo. Estaba listo para ser valiente.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "counting-moment",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.6,
+     "y": 0.7,
+     "at": 6,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Pico looked at his friends and took a deep breath.",
+     "es": "Pico miró a sus amigos y respiró hondo."
+    },
+    {
+     "who": "guest",
+     "en": "I did it... I kicked the ball into the twig.",
+     "es": "Yo lo hice... Pateé la pelota contra la ramita.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Thank you for telling the truth, Pico!",
+     "es": "¡Gracias por decir la verdad, Pico!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "We're so proud of you! Mistakes happen!",
+     "es": "¡Estamos muy orgullosos de ti! ¡Los errores pasan!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Really? My tummy feels so much better now!",
+     "es": "¿De verdad? ¡Mi pancita se siente mucho mejor ahora!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's celebrate with five big bounces! Ready?",
+     "es": "¡Celebremos con cinco grandes botes! ¿Listos?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "One!",
+     "es": "¡Uno!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "1",
+      "es": "1",
+      "color": "#FF5733"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Two!",
+     "es": "¡Dos!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#33FF57"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Three!",
+     "es": "¡Tres!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#3357FF"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Four!",
+     "es": "¡Cuatro!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "4",
+      "es": "4",
+      "color": "#F3FF33"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "And five! Woohoo!",
+     "es": "¡Y cinco! ¡Yuju!",
+     "mood": "laugh",
+     "action": "bigjump",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#FF33F3"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Look at the ball bounce so high!",
+     "es": "¡Miren la pelota botar tan alto!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Telling the truth made Pico feel lighter than air!",
+     "es": "¡Decir la verdad hizo que Pico se sintiera ligero como el aire!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "happy-play",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.5,
+     "y": 0.75,
+     "at": 1,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Down at the sunny beach, the three friends played happily.",
+     "es": "En la soleada playa, los tres amigos jugaban felices."
+    },
+    {
+     "who": "guest",
+     "en": "Catch the ball, Zibu!",
+     "es": "¡Atrapa la pelota, Zibu!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "I got it! Here it goes to you, Lila!",
+     "es": "¡La tengo! ¡Allí va para ti, Lila!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Wheee! Playing on the soft sand is so fun!",
+     "es": "¡Iiii! ¡Jugar en la arena suave es tan divertido!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "I feel so happy and free now!",
+     "es": "¡Ahora me siento tan feliz y libre!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "That's because telling the truth feels wonderful!",
+     "es": "¡Eso es porque decir la verdad se siente maravilloso!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Friends always listen and care about you, Pico.",
+     "es": "Los amigos siempre escuchan y te quieren, Pico.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Look at me waddle and tap the ball!",
+     "es": "¡Miren cómo camino y toco la pelota!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay, Pico! You are a great penguin friend!",
+     "es": "¡Bravo, Pico! ¡Eres un gran amigo pingüino!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Roll it back to me! Yay!",
+     "es": "¡Rásamela rodando! ¡Yupi!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Here it comes, Lila! Boing, boing!",
+     "es": "¡Ahí va, Lila! ¡Boing, boing!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "This is the best beach game ever!",
+     "es": "¡Este es el mejor juego en la playa!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "When you share the truth, playing is full of joy.",
+     "es": "Cuando compartes la verdad, jugar se llena de alegría.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sunset-hug",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.75,
+     "y": 0.8,
+     "at": 0,
+     "until": 10
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun began to set over the peaceful garden.",
+     "es": "El sol comenzó a ponerse sobre el tranquilo jardín."
+    },
+    {
+     "who": "lila",
+     "en": "What a wonderful day we had today!",
+     "es": "¡Qué día tan maravilloso tuvimos hoy!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for playing with me, friends!",
+     "es": "¡Gracias por jugar conmigo, amigos!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "You were so brave to tell the truth, Pico!",
+     "es": "¡Fuiste muy valiente al decir la verdad, Pico!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Pico smiled softly. His heart felt light and happy.",
+     "es": "Pico sonrió suavemente. Su corazón se sentía ligero y feliz."
+    },
+    {
+     "who": "guest",
+     "en": "Telling the truth made me feel free!",
+     "es": "¡Decir la verdad me hizo sentir libre!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "We love you just the way you are, Pico!",
+     "es": "¡Te queremos tal como eres, Pico!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.48
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Big friendly hug time!",
+     "es": "¡Hora de un gran abrazo amigable!",
+     "mood": "happy",
+     "action": "bigjump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.42
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila gave Pico a warm, gentle hug.",
+     "es": "Zibu y Lila le dieron a Pico un abrazo cálido y suave."
+    },
+    {
+     "who": "guest",
+     "en": "Yay! Best friends forever!",
+     "es": "¡Siii! ¡Mejores amigos para siempre!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Remember... honesty always makes us happy!",
+     "es": "Recuerden... ¡la honestidad siempre nos hace felices!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends! Bye-bye!",
+     "es": "¡Hasta la próxima, amigos! ¡Adiós!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Bye-bye, everyone!",
+     "es": "¡Adiós a todos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Telling the truth makes us feel happy and free. Goodbye, friends!",
+     "es": "Decir la verdad nos hace sentir felices y libres. ¡Adiós, amigos!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    },
+    {
+     "who": "lila",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.5,
+     "y": 0.75,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tell the truth and feel so light!",
+     "es": "¡Di la verdad y siente paz!"
+    },
+    {
+     "who": "narrator",
+     "en": "Everything will be all right!",
+     "es": "¡Todo muy bien saldrá además!"
+    },
+    {
+     "who": "narrator",
+     "en": "Free and happy, shining bright!",
+     "es": "¡Libre y feliz con gran amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Tell the truth with all your might!",
+     "es": "¡Di la verdad sin un temor!"
+    },
+    {
+     "who": "zibu",
+     "en": "When mistakes happen in your play,",
+     "es": "Si un error tienes al jugar,",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Share the truth and do not stray!",
+     "es": "¡la verdad puedes contar!"
+    },
+    {
+     "who": "zibu",
+     "en": "Friends will listen, friends will care,",
+     "es": "Tus amigos te escucharán,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Warm sweet hugs are always there!",
+     "es": "¡y con cariño te abrazarán!",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Tell the truth and feel so light!",
+     "es": "¡Di la verdad y siente paz!"
+    },
+    {
+     "who": "narrator",
+     "en": "Everything will be all right!",
+     "es": "¡Todo muy bien saldrá además!"
+    },
+    {
+     "who": "narrator",
+     "en": "Free and happy, shining bright!",
+     "es": "¡Libre y feliz con gran amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Tell the truth with all your might!",
+     "es": "¡Di la verdad sin un temor!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Tell the truth and feel so light!",
+     "es": "¡Di la verdad y siente paz!"
+    },
+    {
+     "who": "narrator",
+     "en": "Everything will be all right!",
+     "es": "¡Todo muy bien saldrá además!"
+    },
+    {
+     "who": "narrator",
+     "en": "Free and happy, shining bright!",
+     "es": "¡Libre y feliz con gran amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Tell the truth with all your might!",
+     "es": "¡Di la verdad sin un temor!"
+    },
+    {
+     "who": "zibu",
+     "en": "When mistakes happen in your play,",
+     "es": "Si un error tienes al jugar,",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Share the truth and do not stray!",
+     "es": "¡la verdad puedes contar!"
+    },
+    {
+     "who": "zibu",
+     "en": "Friends will listen, friends will care,",
+     "es": "Tus amigos te escucharán,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Warm sweet hugs are always there!",
+     "es": "¡y con cariño te abrazarán!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Tell the truth and feel so light!",
+     "es": "¡Di la verdad y siente paz!"
+    },
+    {
+     "who": "narrator",
+     "en": "Everything will be all right!",
+     "es": "¡Todo muy bien saldrá además!"
+    },
+    {
+     "who": "narrator",
+     "en": "Free and happy, shining bright!",
+     "es": "¡Libre y feliz con gran amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Tell the truth with all your might!",
+     "es": "¡Di la verdad sin un temor!"
+    },
+    {
+     "who": "guest",
+     "en": "I told the truth, and I feel so light! Yay!",
+     "es": "¡Dije la verdad y me siento tan feliz! ¡Sí!",
+     "action": "jump",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who came to visit Zibu and Lila today?",
+     "es": "¿Quién vino a visitar a Zibu y a Lila hoy?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Pico the penguin!",
+     "es": "¡El pingüino Pico!",
+     "show": {
+      "en": "Pico",
+      "es": "Pico",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What toy did the friends play with?",
+     "es": "¿Con qué juguete jugaron los amigos?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "A big bright ball!",
+     "es": "¡Una gran pelota brillante!",
+     "show": {
+      "en": "Ball",
+      "es": "Pelota",
+      "color": "#F5A623"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What happened when Pico kicked the ball too hard?",
+     "es": "¿Qué pasó cuando Pico pateó la pelota muy fuerte?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "It got a tiny scratch!",
+     "es": "¡Se hizo un pequeño rasguño!",
+     "show": {
+      "en": "Scratch",
+      "es": "Rasguño",
+      "color": "#E94E77"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Did Pico tell his friends the truth?",
+     "es": "¿Pico les dijo la verdad a sus amigos?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Yes! He told the truth!",
+     "es": "¡Sí! ¡Dijo la verdad!",
+     "show": {
+      "en": "Truth",
+      "es": "Verdad",
+      "color": "#7ED321"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How did Pico feel after telling the truth?",
+     "es": "¿Cómo se sintió Pico después de decir la verdad?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Happy and free!",
+     "es": "¡Feliz y libre!",
+     "show": {
+      "en": "Happy",
+      "es": "Feliz",
+      "color": "#50E3C2"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Let's do three big penguin waddles together!",
+     "es": "¡Hagamos tres pasitos de pingüino juntos!",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "One!",
+     "es": "¡Uno!",
+     "action": "jump",
+     "show": {
+      "en": "1",
+      "es": "1",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Two!",
+     "es": "¡Dos!",
+     "action": "jump",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#E94E77"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Three!",
+     "es": "¡Tres!",
+     "action": "jump",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#7ED321"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Great job, little penguins!",
+     "es": "¡Muy bien hecho, pingüinitos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Telling the truth makes us feel happy and free.",
+     "es": "Decir la verdad nos hace sentir felices y libres."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    },
+    {
+     "who": "lila",
+     "x": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "action": "jump",
+     "mood": "happy",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Waddle, waddle, flap your wings! Wheee!",
+     "es": "¡Muevan las patitas y aleteen! ¡Wiii!",
+     "action": "spin",
+     "mood": "happy",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós!",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep052-zibu-and-pico-penguin"
+}
