@@ -23,7 +23,9 @@ MODELS = [m for m in (os.getenv("AI_THUMB_MODEL"), "gemini-3.1-flash-image", "ge
 BG = {"garden": "a sunny flower garden with soft green hills", "forest": "a friendly bright forest clearing",
       "beach": "a sunny sandy beach with gentle blue waves", "room": "a cozy colorful children's room",
       "river": "a sparkling blue river bank with stepping stones", "hill": "a grassy hill top under a big sky",
-      "sky": "a soft sky with fluffy clouds", "house": "a cozy colorful living room"}
+      "sky": "a soft sky with fluffy clouds", "house": "a cozy colorful living room",
+      "snow": "a snowy winter garden with a big decorated Christmas tree with colorful lights",
+      "xmas": "a cozy living room at Christmas with a decorated tree, presents and a warm fireplace"}
 TIME = {"day": "bright daylight", "sunset": "warm golden sunset light", "night": "a magical night with glowing stars"}
 
 

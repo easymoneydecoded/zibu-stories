@@ -1,0 +1,1391 @@
+{
+ "slug": "christmas-lion-snowman",
+ "title": {
+  "en": "Christmas 🎄 Zibu and the Snowman Friend",
+  "es": "Navidad 🎄 Zibu y el Muñeco de Nieve"
+ },
+ "lesson": {
+  "en": "Being kind to someone different makes Christmas warm and special.",
+  "es": "Ser amable con alguien diferente hace que la Navidad sea especial."
+ },
+ "guest": {
+  "species": "lion",
+  "name": {
+   "en": "Leo",
+   "es": "Leo"
+  }
+ },
+ "thumb": {
+  "en": [
+   "CAN LEO JOIN",
+   "THE CHRISTMAS FUN?"
+  ],
+  "es": [
+   "¡UN LEÓN EN",
+   "LA NIEVE!"
+  ],
+  "scene": 3
+ },
+ "youtube": {
+  "en": {
+   "title": "Christmas 🎄 Zibu and the Friendly Snowman | Learn Opposites & Kindness for Kids",
+   "description": "It's Christmas Eve in the snow! 🎄 Zibu and Lila meet Leo the lion, who feels very different from everyone else. Together, they build a magical Christmas snowman and learn about opposites like UP and DOWN, IN and OUT! ❄️ Discover how being kind to someone different brings true Christmas joy. Perfect for toddlers and preschoolers aged 2-6.\n\n#ChristmasForKids #ZibuAndFriends #LearnOpposites #KindnessForKids #PreschoolLearning",
+   "tags": [
+    "Christmas for kids",
+    "Zibu and Friends",
+    "Christmas story",
+    "learn opposites",
+    "up and down for kids",
+    "in and out for kids",
+    "kindness story kids",
+    "snowman story",
+    "Christmas Eve cartoon",
+    "toddler learning video",
+    "preschool Christmas"
+   ]
+  },
+  "es": {
+   "title": "Navidad 🎄 Zibu y el Muñeco de Nieve | Cuento de Navidad y Opuestos para Niños",
+   "description": "¡Es Nochebuena en la nieve! 🎄 Zibu y Lila conocen a León, un león que se siente diferente. Juntos construyen un hermoso muñeco de nieve y aprenden los opuestos ARRIBA y ABAJO, ADENTRO y AFUERA. ❄️ Descubran cómo la amabilidad hace que la Navidad sea mágica. Para niños de 2 a 6 años.\n\n#NavidadParaNiños #CuentoDeNavidad #ZibuYSusAmigos #AprenderOpuestos #VideosEducativos",
+   "tags": [
+    "Navidad para niños",
+    "cuento de Navidad",
+    "Zibu y sus amigos",
+    "aprender opuestos",
+    "arriba y abajo niños",
+    "adentro y afuera niños",
+    "muñeco de nieve cuento",
+    "amabilidad para niños",
+    "Nochebuena para niños",
+    "videos para preescolar"
+   ]
+  }
+ },
+ "object": "snowman",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "snow",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Look! Leo the lion is all alone!",
+     "es": "¡Mira! ¡El león Leo está solo!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us meet him?",
+     "es": "Amigo, ¿nos ayudas a saludarlo?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go say hello!",
+     "es": "¡Vamos a conocerlo!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "x": 0.75,
+     "y": 0.55
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "snow",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Christmas 🎄 Zibu and the Snowman Friend!",
+     "es": "¡Navidad 🎄 Zibu y el Muñeco de Nieve!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "snowy-meeting",
+   "bg": "snow",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.1
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "x": 0.75,
+     "y": 0.55,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a beautiful snowy day! Soft snowflakes fell everywhere.",
+     "es": "¡Era un hermoso día de nieve! Caían suaves copitos por todas partes."
+    },
+    {
+     "who": "narrator",
+     "en": "Near a little snowman, someone was sitting all alone.",
+     "es": "Junto a un muñequito de nieve, alguien estaba sentado solito."
+    },
+    {
+     "who": "guest",
+     "en": "Brrr... it's chilly. I hope someone wants to play with me...",
+     "es": "Brrr... qué frío. Ojalá alguien quiera jugar conmigo...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Look! Zibu and Lila came running through the snow!",
+     "es": "¡Miren! ¡Zibu y Lila venían corriendo por la nieve!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      },
+      {
+       "who": "lila",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Wheee! I love winter! Snow is so soft!",
+     "es": "¡Yujuuu! ¡Me encanta el invierno! ¡La nieve es tan suave!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Look, Zibu! There's a big lion over there!",
+     "es": "¡Mira, Zibu! ¡Hay un león grande por allá!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Hello! I'm Zibu! And this is Lila!",
+     "es": "¡Hola! ¡Soy Zibu! ¡Y ella es Lila!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      },
+      {
+       "who": "lila",
+       "to": 0.58
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Oh... hello. My name is Leo.",
+     "es": "Oh... hola. Me llamo Leo.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Are you sitting all by yourself, Leo?",
+     "es": "¡Hola, Leo! ¿Estás sentado solito?",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Yes... I'm a big lion. I was shy to ask to play.",
+     "es": "Sí... soy un león grande. Me daba vergüenza pedir jugar.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't be shy! We love making new friends!",
+     "es": "¡No tengas vergüenza! ¡Nos encanta hacer nuevos amigos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Do you want to build a Christmas snowman with us?",
+     "es": "¿Quieres construir un muñeco de nieve de Navidad con nosotros?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Really? Yes! I would love that!",
+     "es": "¿De verdad? ¡Sí! ¡Me encantaría!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Yay! Making new friends is the best gift of all!",
+     "es": "¡Bien! ¡Hacer nuevos amigos es el mejor regalo!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "rolling-snow-opposites",
+   "bg": "snow",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "x": 0.85,
+     "y": 0.55,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Leo started rolling big snowballs!",
+     "es": "¡Zibu, Lila y Leo empezaron a rodar grandes bolas de nieve!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look at my giant snowball! It's so big!",
+     "es": "¡Miren mi bola de nieve gigante! ¡Es muy grande!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu pushed his snowball all the way UP the hill!",
+     "es": "¡Zibu empujó su bola de nieve todo el camino hacia ARRIBA!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.1
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Going UP, UP, UP!",
+     "es": "¡Voy hacia ARRIBA, ARRIBA, ARRIBA!",
+     "mood": "happy",
+     "show": {
+      "en": "UP",
+      "es": "ARRIBA",
+      "color": "#3399FF"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "And I am rolling my snowball DOWN!",
+     "es": "¡Y yo estoy rodando mi bola de nieve hacia ABAJO!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Going DOWN, DOWN, DOWN!",
+     "es": "¡Voy hacia ABAJO, ABAJO, ABAJO!",
+     "mood": "happy",
+     "show": {
+      "en": "DOWN",
+      "es": "ABAJO",
+      "color": "#FF9933"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Wow! That looks like so much fun!",
+     "es": "¡Vaya! ¡Eso se ve muy divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo watched them with a big, bright smile!",
+     "es": "¡Leo los miraba con una gran sonrisa!"
+    },
+    {
+     "who": "guest",
+     "en": "Can I push one too? UP or DOWN?",
+     "es": "¿Puedo empujar una también? ¿Hacia ARRIBA o hacia ABAJO?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "UP! Push it UP with me, Leo!",
+     "es": "¡Hacia ARRIBA! ¡Empújala hacia ARRIBA conmigo, Leo!",
+     "mood": "happy",
+     "show": {
+      "en": "UP",
+      "es": "ARRIBA",
+      "color": "#3399FF"
+     },
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.25
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "And then we roll them DOWN to build our snowman!",
+     "es": "¡Y luego las rodamos hacia ABAJO para hacer el muñeco!",
+     "mood": "happy",
+     "show": {
+      "en": "DOWN",
+      "es": "ABAJO",
+      "color": "#FF9933"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Yay! Rolling snow is fun together!",
+     "es": "¡Yujuuu! ¡Rodar nieve es divertido juntos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Together, the three friends rolled snowballs UP and DOWN!",
+     "es": "¡Juntos, los tres amigos rodaron bolas de nieve hacia ARRIBA y ABAJO!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "decorating-snowman-opposites",
+   "bg": "snow",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.38
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "x": 0.55,
+     "y": 0.5,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now it was time to decorate their big snowman friend!",
+     "es": "¡Ahora era momento de decorar a su gran amigo muñeco de nieve!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! I brought shiny buttons and a cozy hat!",
+     "es": "¡Miren! ¡Traje botones brillantes y un gorro calientito!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo picked up the buttons and placed them IN the snowman's belly!",
+     "es": "¡Leo tomó los botones y los puso ADENTRO de la panza del muñeco!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Look! The buttons go... IN!",
+     "es": "¡Miren! Los botones van... ¡ADENTRO!",
+     "mood": "happy",
+     "show": {
+      "en": "IN",
+      "es": "ADENTRO",
+      "color": "#FF3366"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Yay! IN! It looks so pretty!",
+     "es": "¡Sí! ¡ADENTRO! ¡Se ve tan bonito!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Then Zibu pulled a cozy warm hat OUT of the basket!",
+     "es": "¡Luego Zibu sacó un gorro suave AFUERA de la canasta!"
+    },
+    {
+     "who": "zibu",
+     "en": "And the hat comes... OUT!",
+     "es": "Y el gorro sale... ¡AFUERA!",
+     "mood": "happy",
+     "show": {
+      "en": "OUT",
+      "es": "AFUERA",
+      "color": "#3399FF"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "OUT! Right on top of its head!",
+     "es": "¡AFUERA! ¡Justo arriba de su cabeza!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked at the decorated snowman and smiled brightly.",
+     "es": "Leo miró al muñeco de nieve decorado y sonrió feliz."
+    },
+    {
+     "who": "guest",
+     "en": "I am so happy... I love decorating together!",
+     "es": "Estoy tan feliz... ¡me encanta decorar juntos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "You did a fantastic job, Leo!",
+     "es": "¡Hiciste un trabajo fantástico, Leo!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Now let's put the carrot nose... ready!",
+     "es": "Ahora pongamos la nariz de zanahoria... ¡listo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Brrr... it was getting cold outside. Time to go indoors!",
+     "es": "Brrr... se estaba poniendo frío afuera. ¡Hora de entrar!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "cozy-christmas-room",
+   "bg": "xmas",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Everyone went inside the warm Christmas room.",
+     "es": "Todos entraron a la cálida sala de Navidad."
+    },
+    {
+     "who": "zibu",
+     "en": "Ahhh! It is so warm near the sparkling Christmas tree!",
+     "es": "¡Ahhh! ¡Está tan calentito cerca del arbolito de Navidad!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Come sit with us, Leo! It's so cozy here!",
+     "es": "¡Ven a sentarte con nosotros, Leo! ¡Aquí está muy acogedor!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.42
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Leo walked over slowly and sat near his new friends.",
+     "es": "Leo se acercó despacito y se sentó cerca de sus nuevos amigos.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.62
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Um... can I tell you something?",
+     "es": "Mmm... ¿puedo decirles algo?",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Of course, Leo! What is it?",
+     "es": "¡Claro, Leo! ¿Qué pasa?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I was worried I wouldn't fit in... because I'm a big lion.",
+     "es": "Tenía miedo de no encajar... porque soy un león grande.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Oh, Leo! It doesn't matter if you're big or small!",
+     "es": "¡Oh, Leo! ¡No importa si eres grande o pequeño!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "That's right! Everybody belongs here with us!",
+     "es": "¡Es verdad! ¡Todos tienen un lugar aquí con nosotros!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo's heart felt warm and happy inside.",
+     "es": "El corazón de Leo se sintió tibio y feliz."
+    },
+    {
+     "who": "guest",
+     "en": "Really? I belong here with you?",
+     "es": "¿De verdad? ¿Tengo un lugar aquí con ustedes?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Being kind is what makes Christmas magical!",
+     "es": "¡Sí! ¡Ser amable es lo que hace que la Navidad sea mágica!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We are so happy you are our friend, Leo!",
+     "es": "¡Estamos muy felices de que seas nuestro amigo, Leo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo smiled wide. He knew he was safe and loved with true friends.",
+     "es": "Leo sonrió mucho. ¡Sabía que estaba seguro y amado con verdaderos amigos!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sunset-snowman-scarf",
+   "bg": "snow",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "x": 0.88,
+     "y": 0.5,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun began to set over the snow. Everything looked golden!",
+     "es": "El sol comenzó a ponerse sobre la nieve. ¡Todo se veía dorado!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look at the sky! It's so pretty!",
+     "es": "¡Miren el cielo! ¡Es muy bonito!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "The air is getting a little chilly now...",
+     "es": "El aire se está poniendo un poco frío ahora...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo looked over at their lovely snowman standing outside.",
+     "es": "Leo miró a su lindo muñeco de nieve afuera."
+    },
+    {
+     "who": "guest",
+     "en": "Oh! Our snowman must be cold out here!",
+     "es": "¡Oh! ¡Nuestro muñeco de nieve debe tener frío aquí afuera!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Snowmen love the cold, Leo!",
+     "es": "¡A los muñecos de nieve les encanta el frío, Leo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "But I want him to feel cozy love, too!",
+     "es": "¡Pero yo quiero que también sienta amor cálido!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo walked over and took off his bright red scarf.",
+     "es": "Leo se acercó y se quitó su bufanda roja brillante.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.78
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Here you go, snowman! A warm scarf for you!",
+     "es": "¡Aquí tienes, muñeco de nieve! ¡Una bufanda calentita para ti!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Aww! That is so sweet of you, Leo!",
+     "es": "¡Aaaay! ¡Eso es muy tierno de tu parte, Leo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! The snowman looks so happy and stylish now!",
+     "es": "¡Miren! ¡El muñeco de nieve se ve muy feliz y elegante ahora!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "guest",
+     "en": "Giving gifts makes my heart feel warm!",
+     "es": "¡Dar regalos hace que mi corazón se sienta cálido!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Leo's kind heart made the sunset feel even warmer for everyone.",
+     "es": "El corazón amable de Leo hizo que el atardecer fuera aún más cálido para todos.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "christmas-eve-lesson",
+   "bg": "snow",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "x": 0.88,
+     "y": 0.5,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Night fell on Christmas Eve. The stars sparkled softly in the sky.",
+     "es": "Llegó la noche de Nochebuena. Las estrellas brillaban suavemente en el cielo."
+    },
+    {
+     "who": "zibu",
+     "en": "Wow... look at all the twinkling stars!",
+     "es": "Wow... ¡miren todas las estrellas brillantes!",
+     "mood": "surprised",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Christmas Eve is finally here!",
+     "es": "¡La Nochebuena por fin está aquí!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "I was worried I would be lonely... but now I have you!",
+     "es": "Tenía miedo de estar solo... ¡pero ahora los tengo a ustedes!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We are a big happy family now, Leo!",
+     "es": "¡Ahora somos una gran familia feliz, Leo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "The friends gathered close together by the snowman.",
+     "es": "Los amigos se reunieron muy juntos al lado del muñeco de nieve.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.6
+      },
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Being kind to someone new is the best gift ever!",
+     "es": "¡Ser amable con alguien nuevo es el mejor regalo de todos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "That's right! Welcoming someone different makes Christmas bright and magical.",
+     "es": "¡Así es! Dar la bienvenida a alguien diferente hace que la Navidad sea brillante y mágica.",
+     "show": {
+      "en": "KINDNESS",
+      "es": "AMABILIDAD"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "I love Christmas... and I love my new friends!",
+     "es": "¡Me encanta la Navidad... y me encantan mis nuevos amigos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "We love you too, Leo!",
+     "es": "¡Nosotros también te queremos, Leo!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Together, our Christmas is so special!",
+     "es": "¡Juntos, nuestra Navidad es muy especial!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Under the starry night, their hearts were full of joy.",
+     "es": "Bajo la noche estrellada, sus corazones estaban llenos de alegría.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "merry-christmas-wishes",
+   "bg": "snow",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "x": 0.85,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soft jingle bells chimed in the magical night sky.",
+     "es": "Suaves cascabeles sonaban en el cielo mágico de la noche."
+    },
+    {
+     "who": "narrator",
+     "en": "The snowman sparkled brightly next to Zibu, Lila, and Leo.",
+     "es": "El muñeco de nieve brillaba mucho junto a Zibu, Lila y Leo."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! Our snowman looks so cozy and happy!",
+     "es": "¡Miren! ¡Nuestro muñeco de nieve se ve muy abrigadito y feliz!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "And we made the best new friend in the whole world!",
+     "es": "¡Y hicimos al mejor amigo nuevo de todo el mundo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for welcoming me, my sweet friends!",
+     "es": "¡Gracias por darme la bienvenida, mis dulces amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Group hug time!",
+     "es": "¡Hora de un abrazo grupal!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.38
+      },
+      {
+       "who": "guest",
+       "to": 0.52
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Leo gave each other a big warm hug.",
+     "es": "Zibu, Lila y Leo se dieron un gran abrazo muy calentito."
+    },
+    {
+     "who": "lila",
+     "en": "Being kind makes Christmas so bright and special!",
+     "es": "¡Ser amable hace que la Navidad sea tan brillante y especial!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! Everybody belongs here!",
+     "es": "¡Sí! ¡Todos tenemos un lugar aquí!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Then, the three friends turned around to wave at you!",
+     "es": "Entonces, ¡los tres amigos se voltearon para saludar a ustedes!"
+    },
+    {
+     "who": "zibu",
+     "en": "Merry Christmas, everybody!",
+     "es": "¡Feliz Navidad a todos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "May your hearts be filled with joy and love!",
+     "es": "¡Que sus corazones se llenen de alegría y amor!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Merry Christmas, sweet friends!",
+     "es": "¡Feliz Navidad, dulces amigos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Merry Christmas from Zibu and Friends! See you next time!",
+     "es": "¡Feliz Navidad de parte de Zibu y sus Amigos! ¡Hasta la próxima!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "xmas",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "x": 0.5,
+     "y": 0.5,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Together at Christmas, bright and grand!",
+     "es": "¡Juntos en Navidad, qué gran emoción!"
+    },
+    {
+     "who": "narrator",
+     "en": "Spreading warm love across the land!",
+     "es": "¡Con mucho cariño en el corazón!"
+    },
+    {
+     "who": "narrator",
+     "en": "With kind new friends, we smile and play!",
+     "es": "¡Con nuevos amigos para jugar!"
+    },
+    {
+     "who": "narrator",
+     "en": "A magical, happy Christmas day!",
+     "es": "¡Una hermosa Navidad vamos a celebrar!"
+    },
+    {
+     "who": "zibu",
+     "en": "We built a snowman big and round!",
+     "es": "¡Un gran muñeco de nieve armamos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "The best new friend that we have found!",
+     "es": "¡Y a un nuevo amigo acompañamos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "We shared a scarf and played in snow!",
+     "es": "¡Con una bufanda y nieve al jugar!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "And felt our hearts with warm love glow!",
+     "es": "¡El corazón se llena de hogar!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Together at Christmas, bright and grand!",
+     "es": "¡Juntos en Navidad, qué gran emoción!"
+    },
+    {
+     "who": "narrator",
+     "en": "Spreading warm love across the land!",
+     "es": "¡Con mucho cariño en el corazón!"
+    },
+    {
+     "who": "narrator",
+     "en": "With kind new friends, we smile and play!",
+     "es": "¡Con nuevos amigos para jugar!"
+    },
+    {
+     "who": "narrator",
+     "en": "A magical, happy Christmas day!",
+     "es": "¡Una hermosa Navidad vamos a celebrar!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Together at Christmas, bright and grand!",
+     "es": "¡Juntos en Navidad, qué gran emoción!"
+    },
+    {
+     "who": "narrator",
+     "en": "Spreading warm love across the land!",
+     "es": "¡Con mucho cariño en el corazón!"
+    },
+    {
+     "who": "narrator",
+     "en": "With kind new friends, we smile and play!",
+     "es": "¡Con nuevos amigos para jugar!"
+    },
+    {
+     "who": "narrator",
+     "en": "A magical, happy Christmas day!",
+     "es": "¡Una hermosa Navidad vamos a celebrar!"
+    },
+    {
+     "who": "zibu",
+     "en": "We built a snowman big and round!",
+     "es": "¡Un gran muñeco de nieve armamos!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "The best new friend that we have found!",
+     "es": "¡Y a un nuevo amigo acompañamos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We shared a scarf and played in snow!",
+     "es": "¡Con una bufanda y nieve al jugar!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "And felt our hearts with warm love glow!",
+     "es": "¡El corazón se llena de hogar!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Together at Christmas, bright and grand!",
+     "es": "¡Juntos en Navidad, qué gran emoción!"
+    },
+    {
+     "who": "narrator",
+     "en": "Spreading warm love across the land!",
+     "es": "¡Con mucho cariño en el corazón!"
+    },
+    {
+     "who": "narrator",
+     "en": "With kind new friends, we smile and play!",
+     "es": "¡Con nuevos amigos para jugar!"
+    },
+    {
+     "who": "narrator",
+     "en": "A magical, happy Christmas day!",
+     "es": "¡Una hermosa Navidad vamos a celebrar!"
+    },
+    {
+     "who": "guest",
+     "en": "I love my wonderful new friends!",
+     "es": "¡Amo a mis nuevos y maravillosos amigos!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "xmas",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who did Zibu and Lila meet sitting alone in the snow?",
+     "es": "¿A quién encontraron Zibu y Lila sentado solo en la nieve?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Leo the lion!",
+     "es": "¡El león Leo!",
+     "mood": "happy",
+     "show": {
+      "en": "Leo",
+      "es": "Leo",
+      "color": "#FFCC00"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did Leo put the shiny buttons on the snowman?",
+     "es": "¿Dónde puso Leo los botones brillantes en el muñeco de nieve?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "IN the snowman's belly!",
+     "es": "¡DENTRO de la panza del muñeco!",
+     "mood": "happy",
+     "show": {
+      "en": "IN",
+      "es": "DENTRO",
+      "color": "#33CC33"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did Zibu pull the warm cozy hat from?",
+     "es": "¿De dónde sacó Zibu el gorrito abrigado?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "OUT of the basket!",
+     "es": "¡FUERA de la canasta!",
+     "mood": "happy",
+     "show": {
+      "en": "OUT",
+      "es": "FUERA",
+      "color": "#FF9900"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What sweet gift did Leo give to the snowman outside?",
+     "es": "¿Qué lindo regalo le dio Leo al muñeco de nieve afuera?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "His bright red scarf!",
+     "es": "¡Su linda bufanda roja!",
+     "mood": "happy",
+     "show": {
+      "en": "Red Scarf",
+      "es": "Bufanda Roja",
+      "color": "#FF3333"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What makes Christmas truly warm and magical for everyone?",
+     "es": "¿Qué hace que la Navidad sea realmente cálida y mágica para todos?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Being kind to new friends!",
+     "es": "¡Ser amable con nuevos amigos!",
+     "mood": "happy",
+     "show": {
+      "en": "Kindness",
+      "es": "Amabilidad",
+      "color": "#CC33FF"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Now let's give a big Christmas hug!",
+     "es": "¡Ahora demos un gran abrazo de Navidad!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Open your arms wide wide wide!",
+     "es": "¡Abran sus brazos muy muy grande!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "And hug! Warm and tight!",
+     "es": "¡Y a abrazar! ¡Muy calientito!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Hugs make everyone feel happy!",
+     "es": "¡Sí! ¡Los abrazos hacen a todos felices!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Being kind to someone different makes Christmas warm and special.",
+     "es": "Ser amable con alguien diferente hace que la Navidad sea especial."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "snow",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "x": 0.5,
+     "y": 0.5,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Shake your lion paws and roar with joy!",
+     "es": "¡Muevan sus patas de león y rujan de alegría!",
+     "mood": "happy",
+     "action": "shake",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep053-christmas-lion-snowman"
+}

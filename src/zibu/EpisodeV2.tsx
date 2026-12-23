@@ -66,6 +66,7 @@ const PROP_V2: Record<string, { size: number; anim?: "float" | "bounce" | "flutt
   cookie: { size: 90 }, cupcake: { size: 110 }, flower: { size: 150 }, umbrella: { size: 230 }, shell: { size: 90 },
   teddy: { size: 150 }, drum: { size: 130 }, toycar: { size: 110 }, bucket: { size: 130 }, crayons: { size: 110 },
   banana: { size: 100 }, wateringcan: { size: 130 }, basket: { size: 150 },
+  ornament: { size: 110, anim: "float" }, snowman: { size: 330 },   // Navidad
 };
 const hue = (hex?: string) => {
   if (!hex) return 0;
@@ -97,7 +98,7 @@ export const PropV2: React.FC<{ p: PropItem; appear: number; f: number; W?: numb
 };
 // Fondos dibujados con IA (public/v2/bg); si un guion pide uno que no existe se usa el mas parecido
 const FONDOS_V2 = ["garden-day", "garden-sunset", "garden-night", "forest-day", "river-day", "beach-day", "hill-day",
-  "room-day"];
+  "room-day", "snow-day", "snow-sunset", "snow-night", "xmas-day"];
 export const fondo = (bg: string, time: string) =>
   [`${bg}-${time}`, `${bg}-day`, `garden-${time}`].find((x) => FONDOS_V2.includes(x)) ?? "garden-day";
 export const INVITADOS_V2 = ["puppy", "kitten", "bear", "duckling", "frog", "piglet", "owl", "mouse", "elephant", "giraffe",

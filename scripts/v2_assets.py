@@ -163,7 +163,14 @@ BGS = {"garden": "a sunny flower garden with soft rolling green hills, colorful 
                  "grassy bank in the whole foreground (the water never reaches the bottom of the image)"),
        "hill": "a big grassy hill top under a wide sky", "beach": "a sunny beach with sand, sea and a palm tree",
        "sky": "a dreamy sky above the clouds", "room": ("INDOORS: a cozy colorful kids' bedroom with a bed, a rug on the floor and a window; the walls are plain "
-                 "(no sun, moon, clouds or stars painted inside the room, the sky is only visible through the window)")}
+                 "(no sun, moon, clouds or stars painted inside the room, the sky is only visible through the window)"),
+       # Navidad (2026-12-23)
+       "snow": ("a snowy winter garden: soft white snow on rolling hills, snowy pine trees, a big Christmas tree on the "
+                "LEFT side decorated with colorful lights, round ornaments and a golden star on top, and a little cozy "
+                "house with warm windows far away"),
+       "xmas": ("INDOORS: a cozy living room at Christmas: a big decorated Christmas tree with colorful lights, round "
+                "ornaments and a golden star on the LEFT, a warm fireplace with red stockings on the RIGHT, garlands, "
+                "and a window with falling snow outside; plain walls, a soft rug on the floor")}
 TIMES = {"day": "bright daylight with a smiling sun and fluffy clouds", "sunset": "warm golden sunset light",
          "night": "a magical night with a smiling moon and twinkling stars"}
 
@@ -172,7 +179,7 @@ def bg(lugar: str, momento: str) -> None:
     (V2 / "bg").mkdir(parents=True, exist_ok=True)
     raw = edit_multi([V2 / "bg" / "garden-day.png"],   # mismo estilo que el jardin ya aprobado
                      f"Same art style as the reference image. A wide background illustration for a preschool cartoon, WITHOUT any characters or animals: "
-                     f"{BGS[lugar]}, {'daytime, soft sunlight coming in through the window' if lugar == 'room' else TIMES[momento]}. The bottom 25% is open flat ground where characters will stand "
+                     f"{BGS[lugar]}, {'daytime, soft sunlight coming in through the window' if lugar == 'room' else 'warm cozy light from the fireplace and the tree lights' if lugar == 'xmas' else TIMES[momento]}. The bottom 25% is open flat ground where characters will stand "
                      "(no big objects there). Polished 2D cartoon style with soft shading, bright saturated colors, depth. "
                      "ABSOLUTELY NO text.", quality="high")
     im = Image.open(io.BytesIO(raw)).convert("RGB")
@@ -192,6 +199,8 @@ OBJETOS = {
     "drum": "a red toy drum with two drumsticks", "toycar": "a small red toy car", "bucket": "a blue beach bucket with a yellow spade",
     "crayons": "a bundle of five colorful crayons", "banana": "a yellow banana", "wateringcan": "a green watering can",
     "basket": "a wicker picnic basket with a red and white checked cloth",
+    "ornament": "a shiny red round Christmas ornament ball with a golden cap and a little golden loop on top",
+    "snowman": "a cheerful little snowman with three snowballs, a carrot nose, coal eyes, a red scarf and stick arms",
 }
 
 

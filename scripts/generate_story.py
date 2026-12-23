@@ -41,6 +41,14 @@ OBJETOS = {   # nombre en ingles para Gemini
 # fondos dibujados: lugar -> momentos del dia que existen
 FONDOS = {"garden": ["day", "sunset", "night"], "forest": ["day"], "river": ["day"], "beach": ["day"],
           "hill": ["day"], "room": ["day"]}
+# Especial de Navidad (2026-12-23): ZIBU_TEMA=navidad. Sus fondos y objetos NO entran en la rotacion normal.
+TEMA = os.getenv("ZIBU_TEMA", "").strip().lower()
+OBJETOS_NAVIDAD = {"snowman": "snowman", "ornament": "shiny red Christmas ornament ball"}
+LESSONS_NAVIDAD = ["sharing with friends", "including everyone in the game", "saying thank you", "teamwork",
+                   "helping someone who is sad", "being kind to someone different"]
+if TEMA == "navidad":
+    FONDOS = {"snow": ["day", "sunset", "night"], "xmas": ["day"], **FONDOS}
+    OBJETOS = {**OBJETOS, **OBJETOS_NAVIDAD}
 BGS = list(FONDOS)
 TIMES = ["day", "sunset", "night"]
 PROPS = list(OBJETOS)
@@ -228,10 +236,21 @@ SAFETY: nothing scary, violent, sad for long, or dangerous to imitate (no fire, 
 strangers, no climbing dangerous places). No brands, no real people, no other cartoon characters."""
 
 
+XMAS_BGS = ("; snow = a snowy garden with a big decorated Christmas tree; xmas = a cozy living room with a Christmas "
+            "tree, presents and a fireplace") if TEMA == "navidad" else ""
+NAVIDAD = """CHRISTMAS SPECIAL: this episode is the Zibu and Friends CHRISTMAS story, published for Christmas Eve.
+The friends get ready for Christmas together (decorating, the Christmas tree, snow, presents, Christmas Eve night,
+Santa Claus is coming but never appears on screen). Warm, magical and cozy. Most scenes happen in the snow or in
+the Christmas living room (bg "snow" and "xmas"); end on Christmas Eve night (bg snow, time night) with everyone
+wishing the children a Merry Christmas ("¡Feliz Navidad!" in Spanish). The YouTube titles MUST contain "Christmas"
+(en) / "Navidad" (es) near the start, plus a Christmas emoji 🎄, and the tags include Christmas for kids /
+Navidad para niños / cuento de Navidad. The thumbnail text is about Christmas too."""
+
+
 def formato(objeto: str = "") -> str:
     props = f'"{objeto}" (the ONLY object of this episode; several of them are fine)' if objeto else "|".join(PROPS)
     return f"""SCENE FORMAT (JSON). Allowed values:
-- "bg" (place) and "time" (moment), two separate fields, ONLY these pairs: {PARES} (room = a cozy bedroom).
+- "bg" (place) and "time" (moment), two separate fields, ONLY these pairs: {PARES} (room = a cozy bedroom{XMAS_BGS}).
 - "cast": [{{"who": "zibu"|"lila"|"guest", "x": 0..1 (horizontal position; -0.2 or 1.3 = off screen),
   "y": 0..1 only for a guest that floats or flies}}]
 - "lines": [{{"who": "narrator"|someone in the cast, "en", "es", optional "mood": {"|".join(MOODS)},
@@ -246,7 +265,7 @@ them enter, walk and leave, "action" to jump, wave or spin, and "mood" so their 
 
 def prompt_esquema(species: str, objeto: str, lesson: str, learn: str, anteriores: list[str]) -> str:
     return f"""{SERIE}
-
+{NAVIDAD if TEMA == "navidad" else ""}
 Plan a NEW episode. The guest is a {species}. The story is built around ONE object: a {OBJETOS[objeto]}
 ("{objeto}"). Lesson: {lesson}. Learning moment: {learn}.
 It must be different from these previous episodes: {"; ".join(anteriores) or "none yet"}.
@@ -430,6 +449,9 @@ def main() -> None:
     species = ronda(SPECIES, [x["guest"] for x in nuevos])
     objeto = ronda(PROPS, [x["object"] for x in nuevos])
     lesson = elegir(LESSONS, [x["lesson"] for x in ledger], 14)
+    if TEMA == "navidad":
+        objeto = os.getenv("ZIBU_OBJETO") or random.choice(list(OBJETOS_NAVIDAD))
+        lesson = random.choice(LESSONS_NAVIDAD)
     learn = elegir(LEARN, [x["learn"] for x in ledger], 3)
     anteriores = [x["title"] for x in ledger[-40:]]
     print(f"Episodio nuevo: invitado {species} · objeto {objeto} · leccion '{lesson}' · aprende '{learn}'")
@@ -475,7 +497,8 @@ def main() -> None:
         path = STORIES / f"{story['id']}.json"
         path.write_text(json.dumps(story, ensure_ascii=False, indent=1), encoding="utf-8")
         ledger.append({"id": story["id"], "date": date.today().isoformat(), "title": story["title"]["en"],
-                       "guest": species, "object": objeto, "style": "v2", "lesson": lesson, "learn": learn})
+                       "guest": species, "object": objeto, "style": "v2", "lesson": lesson, "learn": learn,
+                       **({"theme": TEMA} if TEMA else {})})
         LEDGER.write_text(json.dumps(ledger, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"Guion listo: {path.name} · {story['title']['en']} / {story['title']['es']}")
         if os.getenv("GITHUB_OUTPUT"):
