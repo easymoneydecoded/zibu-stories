@@ -1,0 +1,1398 @@
+{
+ "slug": "zibu-dinosaur-teddy-bear",
+ "title": {
+  "en": "Zibu and the Dinosaur's Teddy",
+  "es": "Zibu y el Oso de Dante"
+ },
+ "lesson": {
+  "en": "It is okay to ask for help when something is too hard.",
+  "es": "Está bien pedir ayuda cuando algo es muy difícil."
+ },
+ "guest": {
+  "species": "dinosaur",
+  "name": {
+   "en": "Dante",
+   "es": "Dante"
+  }
+ },
+ "thumb": {
+  "en": [
+   "DANTE CANNOT",
+   "LIFT THE TEDDY!"
+  ],
+  "es": [
+   "¡EL OSO ES",
+   "MUY GRANDE!"
+  ],
+  "scene": 3
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu & Dante Dinosaur's Big Teddy Bear! 🧸 Learn Asking For Help & Big vs Small",
+   "description": "Dante the dinosaur is trying to move a giant teddy bear all by himself! 🧸\nHe gets stuck, but Zibu and Lila are here to help.\nKids learn the concept of BIG and SMALL opposites! 📏\nDiscover why it is always okay to ask your friends for help! 💕\nPerfect learning video for toddlers and preschoolers aged 2-6.\n\n#ZibuAndFriends #AskingForHelp #PreschoolLearning #BigAndSmall #ToddlerCartoons",
+   "tags": [
+    "zibu",
+    "zibu and friends",
+    "dinosaur for kids",
+    "asking for help",
+    "big and small",
+    "opposites for kids",
+    "teddy bear cartoon",
+    "toddler learning",
+    "educational cartoon",
+    "preschool video",
+    "kindness for kids",
+    "social emotional learning"
+   ]
+  },
+  "es": {
+   "title": "Zibu y el Oso Gigante de Dante 🧸 Aprende a Pedir Ayuda y Grande vs Pequeño",
+   "description": "¡El dinosaurio Dante intenta mover un oso de peluche gigante él solo! 🧸\nSe queda atrapado, pero Zibu y Lila están listos para ayudar.\n¡Los niños aprenderán los opuestos GRANDE y PEQUEÑO! 📏\n¡Descubran por qué siempre está bien pedir ayuda a los amigos! 💕\nVideo educativo ideal para niños de 2 a 6 años.\n\n#ZibuYSusAmigos #PedirAyuda #CaricaturasParaNiños #GrandeYPequeño #VideosEducativos",
+   "tags": [
+    "zibu",
+    "zibu y sus amigos",
+    "dinosaurio para niños",
+    "pedir ayuda",
+    "grande y pequeño",
+    "opuestos para niños",
+    "oso de peluche",
+    "videos para niños",
+    "caricaturas educativas",
+    "preescolar",
+    "emociones para niños",
+    "aprender jugando"
+   ]
+  }
+ },
+ "object": "teddy",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dante's big teddy bear is falling!",
+     "es": "¡El oso gigante de Dante cae!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help us catch it?",
+     "es": "¿Nos ayudan a atraparlo?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go help Dante!",
+     "es": "¡Vamos a ayudar a Dante!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "teddy",
+     "x": 0.75,
+     "y": 0.6
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Dinosaur's Teddy!",
+     "es": "¡Zibu y el Oso de Dante!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "heavy-teddy-start",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.35
+    },
+    {
+     "who": "guest",
+     "x": 1.25
+    }
+   ],
+   "props": [
+    {
+     "what": "teddy",
+     "x": 0.75,
+     "y": 0.6,
+     "at": 4
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a beautiful sunny day in the garden.",
+     "es": "Era un hermoso día soleado en el jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! Here comes Dante!",
+     "es": "¡Mira, Lila! ¡Ahí viene Dante!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Hello, Dante!",
+     "es": "¡Hola, Dante!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Dante was carrying a giant teddy bear...",
+     "es": "Dante llevaba un oso de peluche gigante...",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Wobble... wobble...",
+     "es": "Tambaleo... tambaleo...",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Whoa! That teddy bear is huge!",
+     "es": "¡Uau! ¡Ese oso de peluche es enorme!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Be careful, Dante!",
+     "es": "¡Ten cuidado, Dante!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Oof! It is very... very heavy!",
+     "es": "¡Uff! ¡Es muy... muy pesado!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Dante wobbled to the left... and wobbled to the right!",
+     "es": "Dante se tambaleó a la izquierda... ¡y a la derecha!"
+    },
+    {
+     "who": "guest",
+     "en": "Whoa... whoa... oh no!",
+     "es": "¡Uy... uy... oh no!",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh! He is going to fall!",
+     "es": "¡Oh! ¡Se va a caer!",
+     "mood": "surprised",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Hold on, Dante! We are coming!",
+     "es": "¡Aguanta, Dante! ¡Ya vamos!",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Phew... I caught it! I am okay!",
+     "es": "Uff... ¡lo atrapé! ¡Estoy bien!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Dante saved the big teddy bear, but he was very tired.",
+     "es": "Dante salvó al gran oso de peluche, pero estaba muy cansado."
+    }
+   ]
+  },
+  {
+   "id": "dante-tries-alone",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "teddy",
+     "x": 0.7,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dante wanted to bring his big teddy bear to the top of the hill.",
+     "es": "Dante quería llevar su gran oso de peluche a la cima de la colina."
+    },
+    {
+     "who": "zibu",
+     "en": "That is a long way up, Dante!",
+     "es": "¡Es un camino muy largo, Dante!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Do you need help with the big teddy?",
+     "es": "¿Necesitas ayuda con el gran osito?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "No, thank you! I can do it all by myself!",
+     "es": "¡No, gracias! ¡Puedo hacerlo yo solito!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Dante pushed and pushed with all his strength.",
+     "es": "Dante empujó y empujó con todas sus fuerzas.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Push... push... almost there...",
+     "es": "Empujo... empujo... ya casi...",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "You can do it... wait, watch out!",
+     "es": "Tú puedes... ¡espera, cuidado!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh no! The giant teddy bear was too heavy!",
+     "es": "¡Oh no! ¡El oso de peluche gigante era demasiado pesado!"
+    },
+    {
+     "who": "guest",
+     "en": "Whoa! It is rolling!",
+     "es": "¡Uy! ¡Está rodando!",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "The big teddy bear rolled right back down the hill!",
+     "es": "¡El gran oso de peluche rodó colina abajo!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh dear! The teddy rolled all the way down!",
+     "es": "¡Ay madre! ¡El osito rodó hasta abajo!",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Oh... my big teddy...",
+     "es": "Oh... mi gran osito...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Are you okay, Dante?",
+     "es": "¿Estás bien, Dante?",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "I am okay... but pushing it alone is so hard!",
+     "es": "Estoy bien... ¡pero empujarlo solo es muy difícil!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Dante sat on the grass, looking at the giant teddy bear.",
+     "es": "Dante se sentó en el césped, mirando al gran oso de peluche."
+    }
+   ]
+  },
+  {
+   "id": "stuck-with-teddies",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.38
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "teddy",
+     "x": 0.72,
+     "y": 0.55,
+     "at": 1
+    },
+    {
+     "what": "teddy",
+     "x": 0.8,
+     "y": 0.65,
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the quiet forest, Dante tried carrying both teddy bears at once!",
+     "es": "¡En el tranquilo bosque, Dante intentó llevar los dos osos de peluche a la vez!"
+    },
+    {
+     "who": "guest",
+     "en": "Look! I have the big teddy... and the tiny teddy!",
+     "es": "¡Miren! ¡Tengo el oso grande... y el oso pequeñito!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Wow... that is a lot of teddies, Dante!",
+     "es": "Guau... ¡son muchos peluches, Dante!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "I can carry both! Watch me go!",
+     "es": "¡Puedo llevar los dos! ¡Mírenme!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Oh dear! Dante took one step... two steps...",
+     "es": "¡Ay, ay, ay! Dante dio un paso... dos pasos..."
+    },
+    {
+     "who": "guest",
+     "en": "Whoa... whoa... wobble, wobble!",
+     "es": "¡Uy... uy... tambaleo, tambaleo!",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Be careful, Dante!",
+     "es": "¡Ten cuidado, Dante!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Crash! Dante fell right under both teddy bears!",
+     "es": "¡Pumba! ¡Dante se cayó justo debajo de los dos osos de peluche!"
+    },
+    {
+     "who": "guest",
+     "en": "Help... I am completely stuck!",
+     "es": "¡Ayuda... estoy totalmente atrapado!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Oh no! We are coming to help!",
+     "es": "¡Oh, no! ¡Ya vamos a ayudarte!",
+     "mood": "surprised",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Hold on, Dante! Let's lift this teddy off!",
+     "es": "¡Aguanta, Dante! ¡Vamos a quitar este oso!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila quickly pulled the giant teddy bear away.",
+     "es": "Zibu y Lila quitaron rápidamente el gran oso de peluche."
+    },
+    {
+     "who": "guest",
+     "en": "Whew... thank you! That was way too heavy!",
+     "es": "Uf... ¡gracias! ¡Eso era demasiado pesado!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Trying to carry everything alone is very hard!",
+     "es": "¡Intentar llevar todo solo es muy difícil!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "big-and-small-moment",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "teddy",
+     "x": 0.35,
+     "y": 0.65,
+     "at": 0
+    },
+    {
+     "what": "teddy",
+     "x": 0.55,
+     "y": 0.75,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila set the two teddy bears side by side on the grass.",
+     "es": "Zibu y Lila pusieron los dos osos de peluche juntos en el césped."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at these two teddy bears!",
+     "es": "¡Miren estos dos osos de peluche!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "This giant teddy bear is so BIG!",
+     "es": "¡Este oso gigante es muy GRANDE!",
+     "mood": "happy",
+     "show": {
+      "en": "BIG",
+      "es": "GRANDE",
+      "color": "#FF5722"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "BIG! Look how big this teddy bear is!",
+     "es": "¡GRANDE! ¡Miren qué grande es este oso de peluche!"
+    },
+    {
+     "who": "zibu",
+     "en": "And this little teddy bear is SMALL!",
+     "es": "¡Y este osito es PEQUEÑO!",
+     "mood": "happy",
+     "show": {
+      "en": "SMALL",
+      "es": "PEQUEÑO",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "SMALL! This tiny teddy bear is small!",
+     "es": "¡PEQUEÑO! ¡Este osito es pequeño!"
+    },
+    {
+     "who": "guest",
+     "en": "One big teddy... and one small teddy!",
+     "es": "¡Un oso grande... y un oso pequeño!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Big teddies are very heavy to carry alone!",
+     "es": "¡Los osos grandes son muy pesados para llevarlos solo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! But small teddies are light and easy!",
+     "es": "¡Sí! ¡Pero los osos pequeños son ligeros y fáciles!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Ah... that is why the big one fell on me!",
+     "es": "Ah... ¡por eso el grande se me cayó encima!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Exactly! Big things need extra hands!",
+     "es": "¡Exacto! ¡Las cosas grandes necesitan más manos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "It is easy to carry a small teddy alone...",
+     "es": "Es fácil llevar un oso pequeño solo..."
+    },
+    {
+     "who": "guest",
+     "en": "But for a BIG teddy... I need help!",
+     "es": "Pero para un oso GRANDE... ¡necesito ayuda!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "That's right, Dante! Asking for help makes hard things easy!",
+     "es": "¡Así es, Dante! ¡Pedir ayuda hace que lo difícil sea fácil!"
+    }
+   ]
+  },
+  {
+   "id": "asking-for-help",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "teddy",
+     "x": 0.7,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Dante looked at the big teddy bear and smiled.",
+     "es": "Dante miró al oso de peluche grande y sonrió."
+    },
+    {
+     "who": "zibu",
+     "en": "It is always okay to ask for help, Dante!",
+     "es": "¡Siempre está bien pedir ayuda, Dante!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Friends love to help each other!",
+     "es": "¡Sí! ¡A los amigos les encanta ayudarse!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Really? You won't mind?",
+     "es": "¿De verdad? ¿No les importa?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Dante took a big, deep breath...",
+     "es": "Dante tomó una respiración muy profunda..."
+    },
+    {
+     "who": "guest",
+     "en": "Zibu... Lila... can you help me carry the big teddy?",
+     "es": "Zibu... Lila... ¿me ayudan a llevar el oso grande?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Of course, Dante! We can do it together!",
+     "es": "¡Claro que sí, Dante! ¡Podemos hacerlo juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Asking for help is so brave and smart!",
+     "es": "¡Siii! ¡Pedir ayuda es muy valiente e inteligente!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Asking for help makes hard things so easy!",
+     "es": "¡Pedir ayuda hace que lo difícil sea muy fácil!",
+     "show": {
+      "en": "HELP",
+      "es": "AYUDA",
+      "color": "#FF5733"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, my good friends!",
+     "es": "¡Muchas gracias, mis buenos amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's carry the big teddy together!",
+     "es": "¡Llevemos el oso grande juntos!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "I will help hold this side!",
+     "es": "¡Yo ayudaré a sostener este lado!",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "And I will hold that side!",
+     "es": "¡Y yo sostendré el otro lado!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Together, everything is much easier!",
+     "es": "¡Juntos, todo es mucho más fácil!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "working-together",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "teddy",
+     "x": 0.2,
+     "y": 0.6,
+     "at": 0
+    },
+    {
+     "what": "teddy",
+     "x": 0.6,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun began to set over the garden, turning the sky golden.",
+     "es": "El sol comenzó a ponerse sobre el jardín, volviendo el cielo dorado."
+    },
+    {
+     "who": "zibu",
+     "en": "I have the small teddy bear! It's super light!",
+     "es": "¡Yo tengo el oso de peluche pequeño! ¡Es súper ligero!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And we have the big teddy bear!",
+     "es": "¡Y nosotros tenemos el oso de peluche grande!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "One... two... three... lift!",
+     "es": "Una... dos... tres... ¡arriba!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Dante and Lila lifted the giant teddy bear with ease!",
+     "es": "¡Dante y Lila levantaron el oso gigante con facilidad!",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.55
+      },
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Look, Zibu! It isn't heavy at all now!",
+     "es": "¡Mira, Zibu! ¡Ya no pesa nada!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Walking together is so much fun!",
+     "es": "¡Caminar juntos es muy divertido!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Step by step... across the garden!",
+     "es": "Paso a paso... ¡por todo el jardín!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Heavy things are easy when we team up!",
+     "es": "¡Las cosas pesadas son fáciles en equipo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Hooray for teamwork!",
+     "es": "¡Viva el trabajo en equipo!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Look at the cozy room ahead!",
+     "es": "¡Miren la habitación tan acogedora allá adelante!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "We made it all the way!",
+     "es": "¡Llegamos hasta aquí!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "With good friends by your side, asking for help is wonderful.",
+     "es": "Con buenos amigos a tu lado, pedir ayuda es maravilloso.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "cozy-teddy-time",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "teddy",
+     "x": 0.28,
+     "y": 0.65,
+     "at": 0
+    },
+    {
+     "what": "teddy",
+     "x": 0.72,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Now Zibu, Lila, and Dante are resting in the cozy room.",
+     "es": "Ahora Zibu, Lila y Dante están descansando en la habitación acogedora."
+    },
+    {
+     "who": "lila",
+     "en": "Ah... this room is so warm and soft!",
+     "es": "¡Ah... esta habitación es tan cálida y suave!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "And look! We brought both teddy bears inside!",
+     "es": "¡Y miren! ¡Trajimos los dos osos de peluche adentro!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! The tiny teddy... and the big teddy!",
+     "es": "¡Sí! El oso pequeño... ¡y el oso grande!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Hugging fluffy teddy bears is the best!",
+     "es": "¡Abrazar osos suaves es lo mejor!",
+     "mood": "laugh"
+    },
+    {
+     "who": "zibu",
+     "en": "At first, the big teddy bear was too heavy for you, Dante.",
+     "es": "Al principio, el oso grande era muy pesado para ti, Dante.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I tried to carry it alone... but I got stuck!",
+     "es": "¡Intenté llevarlo solo... pero me quedé atascado!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "But then... you asked us for help!",
+     "es": "Pero luego... ¡nos pediste ayuda!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "And carrying it together was so easy and fun!",
+     "es": "¡Y llevarlo juntos fue muy fácil y divertido!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Asking for help is always a great idea!",
+     "es": "¡Pedir ayuda siempre es una gran idea!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay for helping each other!",
+     "es": "¡Que vivan los amigos que se ayudan!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Zibu! Thank you, Lila!",
+     "es": "¡Gracias, Zibu! ¡Gracias, Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember, when something is too hard... it is okay to ask for help.",
+     "es": "Recuerden, cuando algo sea muy difícil... está bien pedir ayuda.",
+     "show": {
+      "en": "ASK FOR HELP",
+      "es": "PIDE AYUDA",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Working together makes everything simple and joyful!",
+     "es": "¡Trabajar juntos hace que todo sea sencillo y feliz!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    },
+    {
+     "who": "lila",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "teddy",
+     "x": 0.5,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When a task is way too big,",
+     "es": "Si es difícil de cargar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Or a heavy box to dig,",
+     "es": "pide ayuda para andar."
+    },
+    {
+     "who": "narrator",
+     "en": "Don't be shy to ask a friend,",
+     "es": "Con amigos todo es más,"
+    },
+    {
+     "who": "narrator",
+     "en": "Help will come until the end!",
+     "es": "¡fácil, alegre y en paz!"
+    },
+    {
+     "who": "zibu",
+     "en": "Small or big, we work as one!",
+     "es": "¡Pequeno o grande, aquí estoy!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Helping out is super fun!",
+     "es": "¡A ayudarte siempre voy!",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Lift it up and push it slow!",
+     "es": "Entre dos es fácil hoy,",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Together now, away we go!",
+     "es": "¡con amigos feliz soy!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "When a task is way too big,",
+     "es": "Si es difícil de cargar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Or a heavy box to dig,",
+     "es": "pide ayuda para andar."
+    },
+    {
+     "who": "narrator",
+     "en": "Don't be shy to ask a friend,",
+     "es": "Con amigos todo es más,"
+    },
+    {
+     "who": "narrator",
+     "en": "Help will come until the end!",
+     "es": "¡fácil, alegre y en paz!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "When a task is way too big,",
+     "es": "Si es difícil de cargar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Or a heavy box to dig,",
+     "es": "pide ayuda para andar."
+    },
+    {
+     "who": "narrator",
+     "en": "Don't be shy to ask a friend,",
+     "es": "Con amigos todo es más,"
+    },
+    {
+     "who": "narrator",
+     "en": "Help will come until the end!",
+     "es": "¡fácil, alegre y en paz!"
+    },
+    {
+     "who": "zibu",
+     "en": "Small or big, we work as one!",
+     "es": "¡Pequeno o grande, aquí estoy!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Helping out is super fun!",
+     "es": "¡A ayudarte siempre voy!",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Lift it up and push it slow!",
+     "es": "Entre dos es fácil hoy,",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Together now, away we go!",
+     "es": "¡con amigos feliz soy!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "When a task is way too big,",
+     "es": "Si es difícil de cargar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Or a heavy box to dig,",
+     "es": "pide ayuda para andar."
+    },
+    {
+     "who": "narrator",
+     "en": "Don't be shy to ask a friend,",
+     "es": "Con amigos todo es más,"
+    },
+    {
+     "who": "narrator",
+     "en": "Help will come until the end!",
+     "es": "¡fácil, alegre y en paz!"
+    },
+    {
+     "who": "guest",
+     "en": "I love asking my friends for help!",
+     "es": "¡Me encanta pedir ayuda a mis amigos!",
+     "mood": "happy",
+     "action": "bigjump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "teddy",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Recordémosla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who brought the giant teddy bear?",
+     "es": "¿Quién trajo el oso de peluche gigante?",
+     "pause": 2.5,
+     "show": {
+      "en": "Dante",
+      "es": "Dante",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Was the giant teddy bear big or small?",
+     "es": "¿El oso gigante era grande o pequeño?",
+     "pause": 2.5,
+     "show": {
+      "en": "BIG!",
+      "es": "¡GRANDE!",
+      "color": "#E91E63"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What happened when Dante pushed it alone?",
+     "es": "¿Qué pasó cuando Dante lo empujó solo?",
+     "pause": 2.5,
+     "show": {
+      "en": "It fell!",
+      "es": "¡Se cayó!",
+      "color": "#FF9800"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many teddy bears were there in total?",
+     "es": "¿Cuántos osos de peluche había en total?",
+     "pause": 2.5,
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did Dante do when it was too heavy?",
+     "es": "¿Qué hizo Dante cuando era muy pesado?",
+     "pause": 2.5,
+     "show": {
+      "en": "Asked for help!",
+      "es": "¡Pidió ayuda!",
+      "color": "#9C27B0"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's lift a big heavy teddy together!",
+     "es": "¡Levantemos un oso grande juntos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Reach down low to pick it up...",
+     "es": "Agáchense mucho para agarrarlo...",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "One... two... three... LIFT!",
+     "es": "Uno... dos... tres... ¡ARRIBA!",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! We did it together!",
+     "es": "¡Sí! ¡Lo hicimos juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember: It is okay to ask for help when something is too hard.",
+     "es": "Recuerden: Está bien pedir ayuda cuando algo es muy difícil."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    },
+    {
+     "who": "lila",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "teddy",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "bigjump",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Dancing together is so much fun!",
+     "es": "¡Bailar juntos es súper divertido!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep054-zibu-dinosaur-teddy-bear"
+}
