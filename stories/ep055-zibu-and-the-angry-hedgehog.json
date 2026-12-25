@@ -1,0 +1,1369 @@
+{
+ "slug": "zibu-and-the-angry-hedgehog",
+ "title": {
+  "en": "Zibu and the Angry Hedgehog",
+  "es": "Zibu y el erizo enojado"
+ },
+ "lesson": {
+  "en": "Calming down when you feel angry by counting backwards from 5 to 1.",
+  "es": "Calmarse cuando sientes enojo contando al revés del 5 al 1."
+ },
+ "guest": {
+  "species": "hedgehog",
+  "name": {
+   "en": "Spike",
+   "es": "Pinchín"
+  }
+ },
+ "thumb": {
+  "en": [
+   "SPIKE IS SO",
+   "ANGRY NOW!"
+  ],
+  "es": [
+   "¡PINCHÍN ESTÁ",
+   "MUY ENOJADO!"
+  ],
+  "scene": 2
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Angry Hedgehog 🦔 Count Backwards 5 to 1 to Calm Down! | Zibu and Friends",
+   "description": "Spike the hedgehog gets very angry when his favorite cupcake rolls away! 🦔🧁 Zibu and Lila help Spike calm down using a fun rocket countdown from 5 to 1. Watch how taking a deep breath makes everything better! Perfect for toddlers and preschoolers aged 2 to 6 to learn emotional regulation. #ZibuAndFriends #CalmDown #PreschoolLearning #CountTo5 #KidsCartoons",
+   "tags": [
+    "zibu and friends",
+    "angry hedgehog",
+    "calm down for kids",
+    "count backwards 5 to 1",
+    "emotional regulation toddlers",
+    "learning numbers",
+    "cupcake story",
+    "preschool cartoon",
+    "educational videos for kids",
+    "social emotional learning",
+    "zibu episode"
+   ]
+  },
+  "es": {
+   "title": "Zibu y el erizo enojado 🦔 ¡Cuenta al revés del 5 al 1 para calmarte! | Zibu y sus amigos",
+   "description": "¡El erizo Pinchín se enoja mucho cuando su cupcake favorito sale rodando! 🦔🧁 Zibu y Lila ayudan a Pinchín a calmarse contando al revés del 5 al 1 como un cohete. ¡Descubran cómo respirar hondo ayuda a sentirse mejor! Ideal para niños de 2 a 6 años. #ZibuYSusAmigos #CalmarElEnojo #AprenderAContar #DibujosAnimados #Preescolar",
+   "tags": [
+    "zibu y sus amigos",
+    "erizo enojado",
+    "calmar el enojo niños",
+    "contar al reves 5 al 1",
+    "educacion emocional preescolar",
+    "aprender numeros",
+    "historia de cupcake",
+    "caricaturas infantiles",
+    "videos educativos para niños",
+    "zibu episodio"
+   ]
+  }
+ },
+ "object": "cupcake",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Look! Spike's cupcake is rolling away!",
+     "es": "¡Mira! ¡El cupcake de Pinchín rueda!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Spike is feeling so angry!",
+     "es": "¡Pinchín está muy enojado!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help us calm him down?",
+     "es": "¿Nos ayudas a calmarlo?",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.72,
+     "y": 0.65,
+     "anim": "bounce"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Angry Hedgehog!",
+     "es": "¡Zibu y el erizo enojado!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "cupcake-rolls-away",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.72,
+     "y": 0.65,
+     "at": 3,
+     "until": 13,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a sunny, beautiful day in the garden.",
+     "es": "Era un día soleado y hermoso en el jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! Spike is here!",
+     "es": "¡Mira, Lila! ¡Pinchín está aquí!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Hello, Spike! What is that in your hands?",
+     "es": "¡Hola, Pinchín! ¿Qué tienes en las manos?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I have a sweet, yummy cupcake! Yum!",
+     "es": "¡Tengo un pastelito dulce y delicioso! ¡Mmm!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Spike was so happy to eat his tasty treat.",
+     "es": "Pinchín estaba muy feliz de comer su rico postre."
+    },
+    {
+     "who": "narrator",
+     "en": "But suddenly... oh no! The cupcake slipped!",
+     "es": "Pero de repente... ¡oh no! ¡El pastelito se resbaló!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh dear! Look out!",
+     "es": "¡Ay, dios! ¡Cuidado!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "The cupcake rolled away across the green grass!",
+     "es": "¡El pastelito rodó por el césped verde!"
+    },
+    {
+     "who": "guest",
+     "en": "Oh no! My cupcake!",
+     "es": "¡Oh, no! ¡Mi pastelito!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Spike stomped his feet. He was getting very angry!",
+     "es": "Pinchín pisoteó el suelo. ¡Se estaba enojando mucho!"
+    },
+    {
+     "who": "guest",
+     "en": "Grrr! My yummy cupcake is rolling away!",
+     "es": "¡Grrr! ¡Mi delicioso pastelito se está alejando!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't worry, Spike! We can help you!",
+     "es": "¡No te preocupes, Pinchín! ¡Te podemos ayudar!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Let me help too! Let me catch it!",
+     "es": "¡Yo también ayudo! ¡A atraparlo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "The cupcake rolled all the way up the big hill!",
+     "es": "¡El pastelito rodó por toda la gran colina!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "spike-gets-frustrated",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.1
+    },
+    {
+     "who": "lila",
+     "x": -0.1
+    },
+    {
+     "who": "guest",
+     "x": -0.1
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.8,
+     "y": 0.55,
+     "at": 1,
+     "until": 14,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Spike ran up the hill.",
+     "es": "Zibu, Lila y Pinchín corrieron subiendo la colina.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.25
+      },
+      {
+       "who": "lila",
+       "to": 0.45
+      },
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "There it is! It stopped near the top!",
+     "es": "¡Ahí está! ¡Se detuvo cerca de la cima!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "I want my cupcake RIGHT NOW! Grrr!",
+     "es": "¡Quiero mi pastelito AHORA MISMO! ¡Grrr!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Spike stomped his feet hard and reached out fast.",
+     "es": "Pinchín pisoteó el suelo fuerte y se estiró rápido."
+    },
+    {
+     "who": "guest",
+     "en": "Gotcha! Uh... oh!",
+     "es": "¡Te tengo! Uh... ¡oh!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Spike was stomping so hard that he missed it!",
+     "es": "¡Pinchín pisoteaba tan fuerte que se le escapó!"
+    },
+    {
+     "who": "narrator",
+     "en": "The cupcake tumbled down towards the forest!",
+     "es": "¡El pastelito rodó hacia el bosque!"
+    },
+    {
+     "who": "guest",
+     "en": "Grrr! I am so, so angry!",
+     "es": "¡Grrr! ¡Estoy muy, muy enojado!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "Oh, poor Spike. He feels very frustrated.",
+     "es": "Oh, pobre Pinchín. Se siente muy frustrado.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "It's okay to feel angry, Spike.",
+     "es": "Está bien sentirse enojado, Pinchín.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "But stomping makes it tricky to grab things.",
+     "es": "Pero pisotear hace difícil agarrar las cosas.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "But... my yummy cupcake is rolling away again!",
+     "es": "Pero... ¡mi pastelito se volvió a ir!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "We are right here with you, Spike.",
+     "es": "Estamos aquí contigo, Pinchín.",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.52
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "I know a special trick to help you calm down!",
+     "es": "¡Sé un truco especial para ayudarte a calmarte!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Where is the cupcake rolling now? Let me check!",
+     "es": "¿A dónde rueda el pastelito ahora? ¡Vamos a ver!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "chasing-in-forest",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.38
+    },
+    {
+     "who": "guest",
+     "x": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.85,
+     "y": 0.72,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Look! The cupcake finally stopped right next to the big tree!",
+     "es": "¡Miren! ¡El pastelito finalmente se detuvo junto al gran árbol!"
+    },
+    {
+     "who": "zibu",
+     "en": "We found it! It's right there!",
+     "es": "¡Lo encontramos! ¡Está justo ahí!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Grrr... I am so, so angry!",
+     "es": "¡Grrr... estoy muy, muy enojado!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh dear! Spike's face turned red, and he was huffing and puffing!",
+     "es": "¡Ay, no! ¡La cara de Pinchín se puso roja y estaba resoplando!"
+    },
+    {
+     "who": "lila",
+     "en": "Spike is feeling very frustrated right now...",
+     "es": "Pinchín se siente muy frustrado en este momento...",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "I stomped my feet... and I still missed it! Grrr!",
+     "es": "¡Pisoteé mis pies... y comoquiera no lo atrapé! ¡Grrr!",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "It is okay to feel angry, Spike.",
+     "es": "Está bien sentirse enojado, Pinchín.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes... but stomping makes our tummy feel all squished up!",
+     "es": "Sí... ¡pero pisotear hace que nuestra pancita se sienta apretada!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila is right! Feeling angry can make us feel hot and grumpy.",
+     "es": "¡Lila tiene razón! Sentir enojo puede hacernos sentir acalorados y gruñones."
+    },
+    {
+     "who": "guest",
+     "en": "How can I stop feeling so angry?",
+     "es": "¿Cómo puedo dejar de sentirme tan enojado?",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "First, let me take a big, deep breath with you!",
+     "es": "Primero, ¡déjame tomar una respiración profunda contigo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Smell the lovely flowers... Inhale deep!",
+     "es": "Huele las lindas flores... ¡Inhala profundo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Like this? *Breathes in*",
+     "es": "¿Así? *Respira profundo*",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Spike took a big breath in... but he still needed help to calm down.",
+     "es": "Pinchín respiró profundo... pero aún necesitaba ayuda para calmarse."
+    },
+    {
+     "who": "zibu",
+     "en": "Now it's time for our super special trick!",
+     "es": "¡Ahora es momento de nuestro truco súper especial!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "learning-the-countdown",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.88,
+     "y": 0.72,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "It's the rocket countdown trick! We count backwards from 5!",
+     "es": "¡Es el truco de la cuenta regresiva del cohete! ¡Contamos hacia atrás desde el 5!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "A rocket trick? How does it work?",
+     "es": "¿Un truco de cohete? ¿Cómo funciona?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Count with us, Spike! Look at the big numbers!",
+     "es": "¡Cuenta con nosotros, Pinchín! ¡Mira los números grandes!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Let's count backwards together from five to one!",
+     "es": "¡Vamos a contar juntos al revés del cinco al uno!"
+    },
+    {
+     "who": "zibu",
+     "en": "Five!",
+     "es": "¡Cinco!",
+     "mood": "happy",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#FF4444"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Four!",
+     "es": "¡Cuatro!",
+     "mood": "happy",
+     "show": {
+      "en": "4",
+      "es": "4",
+      "color": "#FF8800"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Three...",
+     "es": "Tres...",
+     "mood": "happy",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#FFCC00"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Two!",
+     "es": "¡Dos!",
+     "mood": "happy",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#44BB44"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "One!",
+     "es": "¡Uno!",
+     "mood": "happy",
+     "show": {
+      "en": "1",
+      "es": "1",
+      "color": "#2299FF"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Now blow out all the hot air like a quiet breeze... Whoosh!",
+     "es": "Ahora bota todo el aire caliente como una brisa suave... ¡Fiuuu!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Spike blew out a long, gentle breath...",
+     "es": "Pinchín dejó salir una respiración larga y suave..."
+    },
+    {
+     "who": "guest",
+     "en": "Whoa... my prickly quills are going down!",
+     "es": "Vaya... ¡mis espinas ya se están bajando!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Your tummy feels softer now, right Spike?",
+     "es": "Tu pancita se siente más suave ahora, ¿verdad Pinchín?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! I feel much calmer now!",
+     "es": "¡Sí! ¡Me siento mucho más tranquilo ahora!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "feeling-calm-and-happy",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.38
+    },
+    {
+     "who": "guest",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.82,
+     "y": 0.85,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The warm sunset glowed over the soft garden.",
+     "es": "El cálido atardecer brillaba sobre el lindo jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Five... four... three... two... one...",
+     "es": "Cinco... cuatro... tres... dos... uno...",
+     "mood": "happy",
+     "show": {
+      "en": "5, 4, 3, 2, 1",
+      "es": "5, 4, 3, 2, 1",
+      "color": "#FF8C00"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Now take a big, slow breath out... phew!",
+     "es": "¡Ahora saca el aire despacito... uff!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ahhh... I feel so quiet and peaceful inside!",
+     "es": "¡Ahhh... me siento muy tranquilo por dentro!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Your quills are completely soft now, Spike!",
+     "es": "¡Tus espinas están completamente suaves ahora, Pinchín!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "No more stomping! No more huffing!",
+     "es": "¡Ya no quiero pisotear! ¡Ya no quiero resoplar!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Spike slowly walked over to the sweet cupcake.",
+     "es": "Pinchín caminó despacito hacia el dulce pastelito.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.78
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Look! I can reach it nicely now.",
+     "es": "¡Miren! Ahora puedo alcanzarlo con cuidado.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Spike picked up the cupcake without any trouble.",
+     "es": "Pinchín recogió el pastelito sin ningún problema."
+    },
+    {
+     "who": "zibu",
+     "en": "Hooray! You stayed calm and did it!",
+     "es": "¡Viva! ¡Te calmaste y lo lograste!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Counting backwards really worked!",
+     "es": "¡Contar al revés realmente funcionó!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! Counting 5 to 1 made my anger go away!",
+     "es": "¡Sí! ¡Contar del 5 al 1 hizo que mi enojo se fuera!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Spike felt so happy and proud of himself.",
+     "es": "Pinchín se sintió muy feliz y orgulloso de sí mismo.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "sharing-the-cupcake",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "cupcake",
+     "x": 0.7,
+     "y": 0.8,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The garden was peaceful under the beautiful sunset.",
+     "es": "El jardín estaba tranquilo bajo el hermoso atardecer."
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for helping me calm down, my friends!",
+     "es": "¡Gracias por ayudarme a calmarme, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "You did a wonderful job, Spike!",
+     "es": "¡Hiciste un gran trabajo, Pinchín!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "We are so happy to help you!",
+     "es": "¡Estamos muy felices de ayudarte!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I want to share my yummy cupcake with both of you!",
+     "es": "¡Quiero compartir mi rico pastelito con ustedes dos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Spike carefully shared his sweet treat.",
+     "es": "Pinchín compartió cuidadosamente su dulce bocadillo.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Here is a piece for Zibu, and one for Lila!",
+     "es": "¡Aquí hay un trozo para Zibu, y uno para Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Mmm... yum yum! This cupcake is delicious!",
+     "es": "¡Mmm... qué rico! ¡Este pastelito está delicioso!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Thank you, Spike! Sharing makes everything sweeter!",
+     "es": "¡Gracias, Pinchín! ¡Compartir hace todo más dulce!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Next time I feel angry, I know what to do!",
+     "es": "¡La próxima vez que me enoje, ya sé qué hacer!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Count down from 5 to 1... and take a breath!",
+     "es": "¡Contar del 5 al 1... y respirar hondo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "5... 4... 3... 2... 1... and smile!",
+     "es": "5... 4... 3... 2... 1... ¡y sonreír!",
+     "mood": "happy",
+     "show": {
+      "en": "5, 4, 3, 2, 1",
+      "es": "5, 4, 3, 2, 1",
+      "color": "#32CD32"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone enjoyed the sweet treat together in the garden.",
+     "es": "Todos disfrutaron el rico pastelito juntos en el jardín.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "goodnight-lesson",
+   "bg": "garden",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Night came to the garden. Everything was quiet and peaceful.",
+     "es": "Llegó la noche al jardín. Todo estaba tranquilo y en paz."
+    },
+    {
+     "who": "zibu",
+     "en": "What a wonderful day!",
+     "es": "¡Qué día tan maravilloso!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "It was! Spike learned how to calm down.",
+     "es": "¡Sí! Pinchín aprendió a calmarse.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "When you feel angry, just stop!",
+     "es": "Cuando sientas enojo, ¡solo detente!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Take a big breath in...",
+     "es": "Toma una gran respiración...",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "And count down! 5... 4... 3... 2... 1!",
+     "es": "¡Y cuenta al revés! 5... 4... 3... 2... 1!",
+     "mood": "happy",
+     "show": {
+      "en": "5, 4, 3, 2, 1",
+      "es": "5, 4, 3, 2, 1",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Counting backwards helps your body relax.",
+     "es": "Contar al revés ayuda a que tu cuerpo se relaje."
+    },
+    {
+     "who": "lila",
+     "en": "Then you can smile again!",
+     "es": "¡Y luego puedes volver a sonreír!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "I love counting with friends!",
+     "es": "¡Me encanta contar con amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Me too! Goodnight, Zibu.",
+     "es": "¡A mí también! Buenas noches, Zibu.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Goodnight, Lila!",
+     "es": "¡Buenas noches, Lila!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.25
+      },
+      {
+       "who": "lila",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Next time you feel angry, try the rocket countdown!",
+     "es": "La próxima vez que sientan enojo, ¡prueben la cuenta regresiva del cohete!"
+    },
+    {
+     "who": "narrator",
+     "en": "Breathe in, count 5 to 1, and feel calm.",
+     "es": "Respiren hondo, cuenten del 5 al 1, y siéntanse tranquilos.",
+     "show": {
+      "en": "5... 4... 3... 2... 1...",
+      "es": "5... 4... 3... 2... 1...",
+      "color": "#32CD32"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Goodnight, friends!",
+     "es": "¡Buenas noches, amigos!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "When you're feeling angry, take a deep breath in!",
+     "es": "Cuando sientas enojo, ¡un respiro hay que dar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Count down 5 to 1, and let a soft smile win!",
+     "es": "¡Cuenta 5 a 1 y vuelve a sonreír sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "5, 4, 3, 2, 1, blow the heat away!",
+     "es": "¡5, 4, 3, 2, 1, el aire hay que soltar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Now you're calm and ready for a happy day!",
+     "es": "¡Y un día muy feliz podrás hoy disfrutar!"
+    },
+    {
+     "who": "zibu",
+     "en": "Spike stomped his feet when his treat rolled on by!",
+     "es": "Pinchín zapateó cuando el dulce rodó.",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "His quills got so prickly, his anger went high!",
+     "es": "¡Se puso muy furioso y el enojo creció!",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "We counted down together, slow and nice and sweet!",
+     "es": "Contamos al revés despacito y con amor.",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "And now he's super calm from his head to his feet!",
+     "es": "¡Y ahora está calmado y mucho mejor!",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "When you're feeling angry, take a deep breath in!",
+     "es": "Cuando sientas enojo, ¡un respiro hay que dar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Count down 5 to 1, and let a soft smile win!",
+     "es": "¡Cuenta 5 a 1 y vuelve a sonreír sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "5, 4, 3, 2, 1, blow the heat away!",
+     "es": "¡5, 4, 3, 2, 1, el aire hay que soltar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Now you're calm and ready for a happy day!",
+     "es": "¡Y un día muy feliz podrás hoy disfrutar!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "When you're feeling angry, take a deep breath in!",
+     "es": "Cuando sientas enojo, ¡un respiro hay que dar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Count down 5 to 1, and let a soft smile win!",
+     "es": "¡Cuenta 5 a 1 y vuelve a sonreír sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "5, 4, 3, 2, 1, blow the heat away!",
+     "es": "¡5, 4, 3, 2, 1, el aire hay que soltar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Now you're calm and ready for a happy day!",
+     "es": "¡Y un día muy feliz podrás hoy disfrutar!"
+    },
+    {
+     "who": "zibu",
+     "en": "Spike stomped his feet when his treat rolled on by!",
+     "es": "Pinchín zapateó cuando el dulce rodó.",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "His quills got so prickly, his anger went high!",
+     "es": "¡Se puso muy furioso y el enojo creció!",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "We counted down together, slow and nice and sweet!",
+     "es": "Contamos al revés despacito y con amor.",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "And now he's super calm from his head to his feet!",
+     "es": "¡Y ahora está calmado y mucho mejor!",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "When you're feeling angry, take a deep breath in!",
+     "es": "Cuando sientas enojo, ¡un respiro hay que dar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Count down 5 to 1, and let a soft smile win!",
+     "es": "¡Cuenta 5 a 1 y vuelve a sonreír sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "5, 4, 3, 2, 1, blow the heat away!",
+     "es": "¡5, 4, 3, 2, 1, el aire hay que soltar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Now you're calm and ready for a happy day!",
+     "es": "¡Y un día muy feliz podrás hoy disfrutar!"
+    },
+    {
+     "who": "guest",
+     "en": "Counting backwards made me feel so calm and happy!",
+     "es": "¡Contar al revés me hizo sentir tan feliz y en calma!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Te gustó la historia? ¡Recordémosla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who got very angry when his cupcake rolled away?",
+     "es": "¿Quién se enojó mucho cuando su pastelito rodó?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Spike the hedgehog!",
+     "es": "¡Pinchín el erizo!",
+     "mood": "happy",
+     "show": {
+      "en": "Spike",
+      "es": "Pinchín"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did Spike do when he was feeling angry?",
+     "es": "¿Qué hacía Pinchín cuando estaba enojado?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "He stomped his feet hard!",
+     "es": "¡Zapateaba muy fuerte!",
+     "mood": "surprised",
+     "show": {
+      "en": "Stomping!",
+      "es": "¡Zapateando!"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What special trick helped Spike calm down?",
+     "es": "¿Qué truco especial ayudó a Pinchín a calmarse?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Counting backwards from 5 to 1!",
+     "es": "¡Contar al revés del 5 al 1!",
+     "mood": "happy",
+     "show": {
+      "en": "5 to 1",
+      "es": "5 al 1"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What happened to Spike's prickly quills when he blew out air?",
+     "es": "¿Qué le pasó a las púas de Pinchín al soltar el aire?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "They became completely soft!",
+     "es": "¡Se pusieron muy suaves!",
+     "mood": "happy",
+     "show": {
+      "en": "Soft!",
+      "es": "¡Suaves!"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did Spike do with his yummy cupcake at the end?",
+     "es": "¿Qué hizo Pinchín con su dulce pastelito al final?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "He shared it with us!",
+     "es": "¡Lo compartió con nosotros!",
+     "mood": "happy",
+     "show": {
+      "en": "Sharing!",
+      "es": "¡Compartir!"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Now let's try the rocket trick together!",
+     "es": "¡Ahora probemos el truco del cohete juntos!",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Take a big deep breath in...",
+     "es": "Tomen un gran respiro profundo..."
+    },
+    {
+     "who": "lila",
+     "en": "And count down with us!",
+     "es": "¡Y cuenten al revés con nosotros!",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "5... 4... 3... 2... 1... smile!",
+     "es": "¡5... 4... 3... 2... 1... sonrían!",
+     "show": {
+      "en": "5... 4... 3... 2... 1!",
+      "es": "¡5... 4... 3... 2... 1!"
+     },
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Now you feel calm and happy!",
+     "es": "¡Sí! ¡Ahora se sienten en calma y felices!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember: when you feel angry, count down from 5 to 1 to feel calm!",
+     "es": "Recuerden: cuando sientan enojo, ¡cuenten del 5 al 1 para calmarse!"
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "pause": 14,
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Counting backwards and dancing is so much fun!",
+     "es": "¡Contar al revés y bailar es muy divertido!",
+     "pause": 10,
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "pause": 3,
+     "action": "wave"
+    }
+   ]
+  }
+ ],
+ "id": "ep055-zibu-and-the-angry-hedgehog"
+}
