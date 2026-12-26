@@ -1,0 +1,1428 @@
+{
+ "slug": "zibu-and-foxs-apology",
+ "title": {
+  "en": "Zibu and the Fox's Apology",
+  "es": "Zibu y la disculpa del zorro"
+ },
+ "lesson": {
+  "en": "Saying sorry when you make a mistake makes friends happy again.",
+  "es": "Pedir disculpas cuando te equivocas hace feliz a tus amigos."
+ },
+ "guest": {
+  "species": "fox",
+  "name": {
+   "en": "Felix",
+   "es": "Félix"
+  }
+ },
+ "thumb": {
+  "en": [
+   "FELIX SPILLED",
+   "THE BUCKET!"
+  ],
+  "es": [
+   "¡FÉLIX TIRÓ",
+   "EL BALDE!"
+  ],
+  "scene": 2
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Fox's Apology 🦊 Learn Colors & Saying Sorry! | Zibu and Friends",
+   "description": "Felix the Fox accidentally knocks over Lila's bucket! 🦊 Zibu helps Felix learn how to say sorry and make up with his friends. Plus, learn the colors red, blue, yellow, and green! 🎨 Perfect for toddlers and preschoolers aged 2-6.\n\n#ZibuAndFriends #LearnColors #KidsCartoon #SocialSkills",
+   "tags": [
+    "zibu",
+    "zibu and friends",
+    "saying sorry",
+    "learn colors",
+    "colors for kids",
+    "fox cartoon",
+    "toddler videos",
+    "preschool learning",
+    "social emotional learning",
+    "kindness for kids",
+    "cartoon for toddlers",
+    "educational video"
+   ]
+  },
+  "es": {
+   "title": "Zibu y la disculpa del zorro 🦊 Aprende colores y a pedir perdón | Zibu y sus amigos",
+   "description": "¡Félix el zorro tira la cubeta de Lila por accidente! 🦊 Zibu ayuda a Félix a pedir perdón y hacer las paces. ¡Además, aprendemos los colores rojo, azul, amarillo y verde! 🎨 Ideal para niños de 2 a 6 años.\n\n#ZibuYSusAmigos #AprenderColores #DibujosAnimados #EducacionInfantil",
+   "tags": [
+    "zibu",
+    "zibu y sus amigos",
+    "pedir perdon",
+    "aprender colores",
+    "colores para niños",
+    "zorro animado",
+    "videos para niños",
+    "educacion preescolar",
+    "valores para niños",
+    "caricaturas infantiles",
+    "videos educativos"
+   ]
+  }
+ },
+ "object": "bucket",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Felix knocked over the bucket!",
+     "es": "¡Félix tiró la cubeta!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help us fix it?",
+     "es": "¡Ayúdanos a arreglarla!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go!",
+     "es": "¡Vamos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.45,
+     "y": 0.75,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Fox's Apology!",
+     "es": "¡Zibu y la disculpa del zorro!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "fast-accidental-spill",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 1.2
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.45,
+     "y": 0.75,
+     "at": 0,
+     "color": "yellow"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a sunny day at the beach!",
+     "es": "¡Era un día soleado en la playa!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! The beach is so nice today!",
+     "es": "¡Mira, Lila! ¡La playa está muy linda hoy!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! I'm filling my yellow bucket with sand!",
+     "es": "¡Sí! ¡Estoy llenando mi cubeta amarilla con arena!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila was playing happily with her lovely yellow bucket.",
+     "es": "Lila jugaba felizmente con su linda cubeta amarilla."
+    },
+    {
+     "who": "guest",
+     "en": "Wheee! I love running!",
+     "es": "¡Yuuupi! ¡Me encanta correr!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly... Felix the Fox came running past very fast!",
+     "es": "De repente... ¡Félix el Zorro vino corriendo muy rápido!"
+    },
+    {
+     "who": "guest",
+     "en": "Oops! Oh no!",
+     "es": "¡Uy! ¡Oh, no!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Crash! Felix bumped right into Lila's yellow bucket!",
+     "es": "¡Pum! ¡Félix se tropezó con la cubeta amarilla de Lila!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh! My bucket!",
+     "es": "¡Oh! ¡Mi cubeta!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Whoa! The sand spilled everywhere!",
+     "es": "¡Uy! ¡La arena se desparramó por todas partes!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "All the sand spilled out onto the beach!",
+     "es": "¡Toda la arena se salió a la playa!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh dear... look at the sand...",
+     "es": "Ay, Dios mío... mira la arena...",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Oh... oh my...",
+     "es": "Oh... uy...",
+     "mood": "scared",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone was so surprised!",
+     "es": "¡Todos estaban muy sorprendidos!"
+    }
+   ]
+  },
+  {
+   "id": "felix-feels-shy",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.45,
+     "y": 0.75,
+     "at": 0,
+     "color": "yellow"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Felix looked down at the spilled bucket.",
+     "es": "Félix miró la cubeta derramada."
+    },
+    {
+     "who": "guest",
+     "en": "I... I didn't mean to do that...",
+     "es": "Yo... yo no quise hacer eso...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Felix? Are you okay?",
+     "es": "Félix, ¿estás bien?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Felix felt very nervous about his big mistake.",
+     "es": "Félix se sintió muy nervioso por su gran error."
+    },
+    {
+     "who": "guest",
+     "en": "Oh no... I'm so nervous...",
+     "es": "Oh, no... estoy muy nervioso...",
+     "mood": "scared",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Instead of saying sorry, Felix quickly ran away!",
+     "es": "En vez de pedir disculpas, ¡Félix salió corriendo rápidamente!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 1.3
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Wait, Felix! Where are you going?",
+     "es": "¡Espera, Félix! ¿A dónde vas?",
+     "mood": "surprised",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "He ran away...",
+     "es": "Se fue corriendo...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Felix was gone, running towards the big green hill.",
+     "es": "Félix se fue, corriendo hacia la gran colina verde."
+    },
+    {
+     "who": "lila",
+     "en": "My yellow bucket was full of sand... now it's empty.",
+     "es": "Mi cubeta amarilla estaba llena de arena... ahora está vacía.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "It's okay, Lila. We can find Felix.",
+     "es": "No pasa nada, Lila. Podemos buscar a Félix.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Why didn't he say anything?",
+     "es": "¿Por qué no dijo nada?",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Maybe he feels shy because he made a mistake.",
+     "es": "Tal vez le da vergüenza porque cometió un error."
+    },
+    {
+     "who": "narrator",
+     "en": "Lila was sad, and Felix was feeling very shy.",
+     "es": "Lila estaba triste, y Félix sentía mucha vergüenza."
+    },
+    {
+     "who": "zibu",
+     "en": "Come on, Lila. Let me help you! Let me find Felix!",
+     "es": "¡Vamos, Lila. ¡Yo te ayudo! ¡Vamos a buscar a Félix!",
+     "mood": "happy",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 1.1
+      },
+      {
+       "who": "lila",
+       "to": 1.1
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila went to look for their friend Felix.",
+     "es": "Zibu y Lila fueron a buscar a su amigo Félix."
+    }
+   ]
+  },
+  {
+   "id": "looking-for-felix",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Up on the green hill, Felix was sitting all by himself.",
+     "es": "Arriba en la colina verde, Félix estaba sentado solito."
+    },
+    {
+     "who": "guest",
+     "en": "Oh dear... I knocked over Lila's bucket...",
+     "es": "Ay... tiré el balde de Lila...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Look! Here come Zibu and Lila!",
+     "es": "¡Miren! ¡Ahí vienen Zibu y Lila!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.25
+      },
+      {
+       "who": "lila",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, Felix! We found you!",
+     "es": "¡Hola, Félix! ¡Te encontramos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Hi, Felix! Are you okay?",
+     "es": "¡Hola, Félix! ¿Estás bien?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Oh... hi, Zibu. Hi, Lila...",
+     "es": "Oh... hola, Zibu. Hola, Lila...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Felix looked down at his feet. He felt very shy.",
+     "es": "Félix miró hacia abajo. Sentía mucha vergüenza."
+    },
+    {
+     "who": "zibu",
+     "en": "Why did you run away, Felix?",
+     "es": "¿Por qué saliste corriendo, Félix?",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "I... I spilled Lila's sand by accident.",
+     "es": "Yo... tiré la arena de Lila por accidente.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Oh! It was an accident?",
+     "es": "¡Oh! ¿Fue un accidente?",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Yes... I was scared you would be mad.",
+     "es": "Sí... tenía miedo de que se enojaran.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "It's okay to feel shy, Felix!",
+     "es": "¡Está bien sentir vergüenza, Félix!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "We are not mad at you!",
+     "es": "¡No estamos enojados contigo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu had a wonderful idea to make everyone happy again!",
+     "es": "¡Zibu tuvo una idea maravillosa para que todos estén felices de nuevo!"
+    }
+   ]
+  },
+  {
+   "id": "learning-bucket-colors",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "color": "red",
+     "x": 0.25,
+     "y": 0.7,
+     "at": 3
+    },
+    {
+     "what": "bucket",
+     "color": "blue",
+     "x": 0.35,
+     "y": 0.7,
+     "at": 5
+    },
+    {
+     "what": "bucket",
+     "color": "yellow",
+     "x": 0.45,
+     "y": 0.7,
+     "at": 7
+    },
+    {
+     "what": "bucket",
+     "color": "green",
+     "x": 0.55,
+     "y": 0.7,
+     "at": 9
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu brought his friends to the forest to play.",
+     "es": "Zibu llevó a sus amigos al bosque para jugar.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.15
+      },
+      {
+       "who": "lila",
+       "to": 0.7
+      },
+      {
+       "who": "guest",
+       "to": 0.85
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Look what I brought! Colorful buckets!",
+     "es": "¡Miren lo que traje! ¡Baldes de colores!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Buckets for everyone!",
+     "es": "¡Sí! ¡Baldes para todos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! This one is RED!",
+     "es": "¡Miren! ¡Este es ROJO!",
+     "show": {
+      "en": "RED",
+      "es": "ROJO",
+      "color": "#FF0000"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "A bright red bucket!",
+     "es": "¡Un balde rojo brillante!"
+    },
+    {
+     "who": "zibu",
+     "en": "And this one is BLUE!",
+     "es": "¡Y este es AZUL!",
+     "show": {
+      "en": "BLUE",
+      "es": "AZUL",
+      "color": "#0000FF"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Ooh! A blue bucket!",
+     "es": "¡Oh! ¡Un balde azul!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Now look... this bucket is YELLOW!",
+     "es": "Ahora miren... ¡este balde es AMARILLO!",
+     "show": {
+      "en": "YELLOW",
+      "es": "AMARILLO",
+      "color": "#FFFF00"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Yellow! Just like my bucket at the beach!",
+     "es": "¡Amarillo! ¡Como mi balde en la playa!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "And the last one is GREEN!",
+     "es": "¡Y el último es VERDE!",
+     "show": {
+      "en": "GREEN",
+      "es": "VERDE",
+      "color": "#00FF00"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Red, blue, yellow, and green!",
+     "es": "¡Rojo, azul, amarillo y verde!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Four pretty buckets to play together!",
+     "es": "¡Cuatro baldes bonitos para jugar juntos!"
+    },
+    {
+     "who": "zibu",
+     "en": "Felix... the yellow bucket is for you!",
+     "es": "Félix... ¡el balde amarillo es para ti!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "For me? Really?",
+     "es": "¿Para mí? ¿De verdad?",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "id": "felix-says-sorry",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.75,
+     "y": 0.7,
+     "at": 0,
+     "color": "#FFFF00"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Felix looked at the yellow bucket. He took a big, deep breath.",
+     "es": "Félix miró el balde amarillo. Respiró muy, muy hondo."
+    },
+    {
+     "who": "guest",
+     "en": "Lila... I am very sorry for knocking over your bucket.",
+     "es": "Lila... lo siento mucho por tirar tu balde.",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Felix was honest and brave.",
+     "es": "Félix fue sincero y valiente."
+    },
+    {
+     "who": "lila",
+     "en": "It is okay, Felix! Thank you for saying sorry!",
+     "es": "¡Está bien, Félix! ¡Gracias por pedir disculpas!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Saying sorry makes everything better!",
+     "es": "¡Siii! ¡Pedir disculpas hace que todo sea mejor!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "I was scared you would be mad at me...",
+     "es": "Tenía miedo de que estuvieran enojados conmigo...",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Friends get sad sometimes, but we forgive each other!",
+     "es": "¡Los amigos se ponen tristes a veces, pero nos perdonamos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Now we can all play together!",
+     "es": "¡Sí! ¡Ahora todos podemos jugar juntos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Can I help rebuild your sand castle?",
+     "es": "¿Puedo ayudarte a volver a construir tu castillo de arena?",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "I would love that, Felix!",
+     "es": "¡Me encantaría, Félix!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Felix smiled big. Saying sorry made his heart feel light!",
+     "es": "¡Félix sonrió mucho! ¡Pedir disculpas hizo feliz a su corazón!"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go to the garden with all our buckets!",
+     "es": "¡Vamos al jardín con todos nuestros baldes!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.1
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Come on, Felix!",
+     "es": "¡Vamos, Félix!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.3
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Yay! Let's go!",
+     "es": "¡Siii! ¡Vamos!",
+     "mood": "happy",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "building-together",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0,
+     "color": "#0000FF"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun was setting over the garden. It was time to build!",
+     "es": "El sol se ponía en el jardín. ¡Era hora de construir!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look at our four buckets! Red, blue, yellow, and green!",
+     "es": "¡Miren nuestros cuatro baldes! ¡Rojo, azul, amarillo y verde!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "I will use the blue bucket for the castle tower!",
+     "es": "¡Yo usaré el balde azul para la torre del castillo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I have the yellow bucket! Here comes more sand!",
+     "es": "¡Yo tengo el balde amarillo! ¡Aquí viene más arena!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "And I will use the red bucket and the green bucket!",
+     "es": "¡Y yo usaré el balde rojo y el balde verde!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Pat, pat, pat! They filled the buckets with soft sand.",
+     "es": "¡Tap, tap, tap! Llenaron los baldes con arena suave."
+    },
+    {
+     "who": "lila",
+     "en": "One... two... three... flip!",
+     "es": "Uno... dos... tres... ¡vuelta!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Wow! Look at our big sand castle!",
+     "es": "¡Guao! ¡Miren nuestro gran castillo de arena!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "It has four colorful towers! It is amazing!",
+     "es": "¡Tiene cuatro torres de colores! ¡Es increíble!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Building together was so much fun!",
+     "es": "¡Construir juntos era muy divertido!"
+    },
+    {
+     "who": "lila",
+     "en": "I am so happy we are all friends, Felix.",
+     "es": "Estoy muy feliz de que todos seamos amigos, Félix.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Me too! Thank you, Lila! Thank you, Zibu!",
+     "es": "¡Yo también! ¡Gracias, Lila! ¡Gracias, Zibu!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "Friends play best when they care for each other!",
+     "es": "¡Los amigos juegan mejor cuando se cuidan unos a otros!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "What a wonderful day in the garden!",
+     "es": "¡Qué día tan maravilloso en el jardín!"
+    }
+   ]
+  },
+  {
+   "id": "happy-lesson",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.38,
+     "y": 0.78,
+     "at": 0,
+     "color": "#FFD700"
+    },
+    {
+     "what": "bucket",
+     "x": 0.62,
+     "y": 0.78,
+     "at": 0,
+     "color": "#FF0000"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun was setting, painting the garden with warm colors.",
+     "es": "El sol se estaba ocultando, pintando el jardín de colores cálidos."
+    },
+    {
+     "who": "lila",
+     "en": "Look at our beautiful castles!",
+     "es": "¡Miren nuestros hermosos castillos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "They look amazing!",
+     "es": "¡Se ven increíbles!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "I am so happy we built them together!",
+     "es": "¡Estoy muy feliz de que los construimos juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Felix learned an important lesson today.",
+     "es": "Félix aprendió una lección muy importante hoy."
+    },
+    {
+     "who": "guest",
+     "en": "When you make a mistake, saying sorry helps!",
+     "es": "¡Cuando te equivocas, pedir disculpas ayuda!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Saying sorry makes friends happy again!",
+     "es": "¡Pedir disculpas hace feliz a tus amigos otra vez!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Good friends forgive each other!",
+     "es": "¡Sí! ¡Los buenos amigos se perdonan!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "That's right! A warm apology brings big smiles back.",
+     "es": "¡Así es! Una disculpa sincera trae de vuelta las grandes sonrisas."
+    },
+    {
+     "who": "guest",
+     "en": "Yay for playing together!",
+     "es": "¡Que viva jugar juntos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Goodbye, friends!",
+     "es": "¡Sí! ¡Adiós, amigos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time!",
+     "es": "¡Nos vemos la próxima vez!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Bye-bye, everyone!",
+     "es": "¡Chao, chao a todos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "See you soon for more fun with Zibu and Friends!",
+     "es": "¡Nos vemos pronto para más diversión con Zibu y sus amigos!"
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.5,
+     "y": 0.85,
+     "at": 0,
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Saying sorry helps us grow!",
+     "es": "Pedir perdón te hace bien,"
+    },
+    {
+     "who": "narrator",
+     "en": "When you make a mistake, let it show!",
+     "es": "di \"lo siento\" a ti también."
+    },
+    {
+     "who": "narrator",
+     "en": "A warm apology brings a smile,",
+     "es": "Una disculpa da alegría,"
+    },
+    {
+     "who": "narrator",
+     "en": "Making friends happy all the while!",
+     "es": "¡y vuelve el sol en este día!"
+    },
+    {
+     "who": "zibu",
+     "en": "If sand spills on the ground,",
+     "es": "Si la arena se cayó,",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And sad faces are around,",
+     "es": "y a tu amigo le dolió,"
+    },
+    {
+     "who": "zibu",
+     "en": "Be brave and say sorry today,",
+     "es": "sé valiente y pide perdón,",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "And we can all go out and play!",
+     "es": "¡con cariño en el corazón!"
+    },
+    {
+     "who": "narrator",
+     "en": "Saying sorry helps us grow!",
+     "es": "Pedir perdón te hace bien,"
+    },
+    {
+     "who": "narrator",
+     "en": "When you make a mistake, let it show!",
+     "es": "di \"lo siento\" a ti también."
+    },
+    {
+     "who": "narrator",
+     "en": "A warm apology brings a smile,",
+     "es": "Una disculpa da alegría,"
+    },
+    {
+     "who": "narrator",
+     "en": "Making friends happy all the while!",
+     "es": "¡y vuelve el sol en este día!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "bigjump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Saying sorry helps us grow!",
+     "es": "Pedir perdón te hace bien,"
+    },
+    {
+     "who": "narrator",
+     "en": "When you make a mistake, let it show!",
+     "es": "di \"lo siento\" a ti también."
+    },
+    {
+     "who": "narrator",
+     "en": "A warm apology brings a smile,",
+     "es": "Una disculpa da alegría,"
+    },
+    {
+     "who": "narrator",
+     "en": "Making friends happy all the while!",
+     "es": "¡y vuelve el sol en este día!"
+    },
+    {
+     "who": "zibu",
+     "en": "If sand spills on the ground,",
+     "es": "Si la arena se cayó,",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And sad faces are around,",
+     "es": "y a tu amigo le dolió,"
+    },
+    {
+     "who": "zibu",
+     "en": "Be brave and say sorry today,",
+     "es": "sé valiente y pide perdón,",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "And we can all go out and play!",
+     "es": "¡con cariño en el corazón!"
+    },
+    {
+     "who": "narrator",
+     "en": "Saying sorry helps us grow!",
+     "es": "Pedir perdón te hace bien,"
+    },
+    {
+     "who": "narrator",
+     "en": "When you make a mistake, let it show!",
+     "es": "di \"lo siento\" a ti también."
+    },
+    {
+     "who": "narrator",
+     "en": "A warm apology brings a smile,",
+     "es": "Una disculpa da alegría,"
+    },
+    {
+     "who": "narrator",
+     "en": "Making friends happy all the while!",
+     "es": "¡y vuelve el sol en este día!"
+    },
+    {
+     "who": "guest",
+     "en": "Saying sorry made me feel so happy!",
+     "es": "¡Pedir perdón me hizo sentir muy feliz!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Te gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who ran very fast and knocked over Lila's sand?",
+     "es": "¿Quién corrió muy rápido y tiró la arena de Lila?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Felix the Fox!",
+     "es": "¡Félix el zorro!",
+     "show": {
+      "en": "Felix",
+      "es": "Félix"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What color was Lila's sand bucket at the beach?",
+     "es": "¿De qué color era el balde de Lila en la playa?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Yellow!",
+     "es": "¡Amarillo!",
+     "show": {
+      "en": "YELLOW",
+      "es": "AMARILLO",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many buckets did Zibu bring to play?",
+     "es": "¿Cuántos baldes trajo Zibu para jugar?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Four buckets!",
+     "es": "¡Cuatro baldes!",
+     "show": {
+      "en": "4",
+      "es": "4"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did Felix say when he was brave?",
+     "es": "¿Qué dijo Félix cuando fue valiente?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "He said I am sorry!",
+     "es": "¡Dijo lo siento!",
+     "show": {
+      "en": "SORRY",
+      "es": "LO SIENTO"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What happened when Felix said sorry?",
+     "es": "¿Qué pasó cuando Félix pidió perdón?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone was happy again!",
+     "es": "¡Todos volvieron a estar felices!"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you jump three times with us?",
+     "es": "¿Puedes saltar tres veces con nosotros?",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "One... jump!",
+     "es": "¡Uno... a saltar!",
+     "action": "jump",
+     "show": {
+      "en": "1",
+      "es": "1"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Two... jump!",
+     "es": "¡Dos... a saltar!",
+     "action": "jump",
+     "show": {
+      "en": "2",
+      "es": "2"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Three... jump!",
+     "es": "¡Tres... a saltar!",
+     "action": "bigjump",
+     "show": {
+      "en": "3",
+      "es": "3"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Great jumping, friends!",
+     "es": "¡Súper! ¡Qué grandes saltos, amigos!",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember: Saying sorry when you make a mistake makes friends happy again.",
+     "es": "Recuerda: Pedir disculpas cuando te equivocas hace feliz a tus amigos."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "bucket",
+     "x": 0.5,
+     "y": 0.85,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "action": "spin",
+     "mood": "happy",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Look at my funny fox dance!",
+     "es": "¡Miren mi divertido baile de zorro!",
+     "action": "bigjump",
+     "mood": "happy",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep056-zibu-and-foxs-apology"
+}
