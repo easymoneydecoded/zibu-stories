@@ -1,0 +1,1505 @@
+{
+ "slug": "zibu-unicorn-nature-balloon",
+ "title": {
+  "en": "Zibu and the Unicorn's Balloon",
+  "es": "Zibu y el globo de la unicornio"
+ },
+ "lesson": {
+  "en": "Taking care of nature by keeping trash and balloons out of animal habitats",
+  "es": "Cuidar la naturaleza evitando dejar globos o basura en el hábitat de los animales"
+ },
+ "guest": {
+  "species": "unicorn",
+  "name": {
+   "en": "Una",
+   "es": "Una"
+  }
+ },
+ "thumb": {
+  "en": [
+   "SAVE THE",
+   "FLYING BALLOON!"
+  ],
+  "es": [
+   "¡ATRAPA EL",
+   "GLOBO VOLADOR!"
+  ],
+  "scene": 5
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu & the Unicorn's Flying Balloon! 🎈 Learn Animal Sounds & Nature Care | Ages 2-6",
+   "description": "Una the Unicorn visits Zibu and Lila with a bright green balloon! 🎈 But when the wind blows it into the wild, they must catch it to keep nature safe and clean for their animal friends. Watch and learn fun animal sounds like Tweet, Ribbit, and Woof along the way! 🌿✨\n\nPerfect for toddlers and preschoolers aged 2 to 6.\n\n#ZibuAndFriends #LearnAnimalSounds #ProtectNature #PreschoolLearning #KidsAnimation",
+   "tags": [
+    "zibu and friends",
+    "unicorn cartoon",
+    "learn animal sounds",
+    "nature care for kids",
+    "toddler learning video",
+    "preschool animated series",
+    "balloon story for kids",
+    "taking care of nature",
+    "animal sounds for toddlers",
+    "educational kids show",
+    "zibu unicorn episode",
+    "clean nature episode"
+   ]
+  },
+  "es": {
+   "title": "¡Zibu y el globo de la unicornio! 🎈 Aprende sonidos de animales y cuidar la naturaleza",
+   "description": "¡Una la unicornio visita a Zibu y Lila con un globo verde! 🎈 Pero cuando el viento se lo lleva hacia el bosque, deben atraparlo para proteger la naturaleza y a los animales. ¡Aprende divertidos sonidos de animales como Pío, Croac y Guau en el camino! 🌿✨\n\nIdeal para niños de 2 a 6 años.\n\n#ZibuYSusAmigos #SonidosDeAnimales #CuidarLaNaturaleza #VideosParaNiños #CaricaturasEducativas",
+   "tags": [
+    "zibu y sus amigos",
+    "unicornio dibujo animado",
+    "aprender sonidos de animales",
+    "cuidar la naturaleza niños",
+    "videos para preescolar",
+    "serie animada infantil",
+    "cuento del globo",
+    "cuidado del medio ambiente",
+    "sonidos de animales preescolar",
+    "caricaturas educativas en español",
+    "zibu episodio unicornio",
+    "naturaleza limpia para niños"
+   ]
+  }
+ },
+ "object": "balloon",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Una's balloon is flying away!",
+     "es": "¡El globo de Una se vuela!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help us catch it?",
+     "es": "¿Nos ayudas a atraparlo?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's save nature together!",
+     "es": "¡Cuidemos la naturaleza juntos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.8,
+     "y": 0.45,
+     "anim": "bounce",
+     "color": "#32CD32"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Unicorn's Balloon!",
+     "es": "¡Zibu y el globo de la unicornio!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "flying-balloon-start",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.8,
+     "y": 0.45,
+     "at": 3,
+     "until": 13,
+     "anim": "bounce",
+     "color": "#32CD32"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a sunny day in the garden, full of beautiful flowers.",
+     "es": "Era un día soleado en el jardín, lleno de hermosas flores."
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! Here comes Una the Unicorn!",
+     "es": "¡Mira, Lila! ¡Ahí viene la unicornio Una!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Hello, Una! What a pretty green balloon!",
+     "es": "¡Hola, Una! ¡Qué bonito globo verde!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Hello, friends! I love my shiny green balloon!",
+     "es": "¡Hola, amigos! ¡Me encanta mi globo verde brillante!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "It bounces so high! Wheee!",
+     "es": "¡Rebota muy alto! ¡Wiii!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Be careful, Una! Hold the string tight!",
+     "es": "¡Ten cuidado, Una! ¡Sujeta bien el hilo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Don't worry, I am holding it... oops!",
+     "es": "No se preocupen, lo estoy sujetando... ¡ups!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "But suddenly... WHOOSH! A strong gust of wind blew!",
+     "es": "Pero de repente... ¡FIIUUU! ¡Sopló una ráfaga de viento fuerte!"
+    },
+    {
+     "who": "guest",
+     "en": "Oh no! My balloon!",
+     "es": "¡Oh, no! ¡Mi globo!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "The green balloon flew up, up, up into the bright sky!",
+     "es": "¡El globo verde voló alto, alto, alto en el cielo brillante!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! It's floating toward the big forest!",
+     "es": "¡Miren! ¡Está flotando hacia el gran bosque!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "We must get it back before it gets lost!",
+     "es": "¡Debemos recuperarlo antes de que se pierda!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Will you help me find it, friends?",
+     "es": "¿Me ayudan a encontrarlo, amigos?",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Let's go to the forest together!",
+     "es": "¡Sí! ¡Vamos juntos al bosque!",
+     "mood": "happy",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 1.1
+      },
+      {
+       "who": "lila",
+       "to": 1.1
+      },
+      {
+       "who": "guest",
+       "to": 1.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forest-sound-search",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.85,
+     "y": 0.2,
+     "at": 0,
+     "until": 13,
+     "anim": "float",
+     "color": "#32CD32"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The three friends walked into the tall, green forest.",
+     "es": "Los tres amigos caminaron por el gran bosque verde.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.5
+      },
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Where is the balloon? I don't see it yet!",
+     "es": "¿Dónde está el globo? ¡Aún no lo veo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Listen! The forest animals are calling!",
+     "es": "¡Escuchen! ¡Los animales del bosque están cantando!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "High in the trees, a friendly bird sang happily!",
+     "es": "¡En lo alto de los árboles, un pajarito cantaba feliz!",
+     "show": {
+      "en": "TWEET!",
+      "es": "¡TUIT!",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Hello, little bird! Have you seen my balloon?",
+     "es": "¡Hola, pajarito! ¿Has visto mi globo?",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Down near the pond, a happy frog hopped on a leaf!",
+     "es": "¡Cerca del estanque, una ranita feliz saltaba en una hoja!",
+     "show": {
+      "en": "RIBBIT!",
+      "es": "¡CROAC!",
+      "color": "#32CD32"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Ribbit! Ribbit! Look at the green frog!",
+     "es": "¡Croac! ¡Croac! ¡Miren a la ranita verde!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Is the balloon in the bushes? Let's check!",
+     "es": "¿Está el globo en los arbustos? ¡Vamos a ver!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "A little puppy ran out from behind a big tree!",
+     "es": "¡Un perrito salió corriendo de detrás de un gran árbol!",
+     "show": {
+      "en": "WOOF!",
+      "es": "¡GUAU!",
+      "color": "#FF8C00"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Look! The puppy is pointing up high!",
+     "es": "¡Miren! ¡El perrito está mirando hacia arriba!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "There it is! The green balloon is floating higher!",
+     "es": "¡Ahí está! ¡El globo verde está flotando más alto!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "It's moving out of the forest toward the hill!",
+     "es": "¡Se está moviendo fuera del bosque hacia la colina!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Come on, friends! Let's chase it up the hill!",
+     "es": "¡Vamos, amigos! ¡Sigámoslo hacia la colina!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Together, they ran out of the forest to follow the balloon.",
+     "es": "Juntos, salieron corriendo del bosque para seguir el globo.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 1.1
+      },
+      {
+       "who": "lila",
+       "to": 1.1
+      },
+      {
+       "who": "guest",
+       "to": 1.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hill-wind-chase",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0,
+     "anim": "float",
+     "color": "#00FF7F"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Up, up, up the hill they ran!",
+     "es": "¡Arriba, arriba, arriba de la colina corrieron!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      },
+      {
+       "who": "lila",
+       "to": 0.4
+      },
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Look! The green balloon is right up here!",
+     "es": "¡Miren! ¡El globo verde está justo aquí arriba!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "We're so high up now! Can you reach it, Una?",
+     "es": "¡Estamos muy alto ahora! ¿Puedes alcanzarlo, Una?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I can try! Jump... jump!",
+     "es": "¡Puedo intentarlo! ¡Salto... salto!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Una reached out her shiny horn... but whoosh! The wind blew again!",
+     "es": "Una extendió su cuerno brillante... ¡pero fiuuu! ¡El viento sopló otra vez!"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh! It floated right over my antenna!",
+     "es": "¡Oh! ¡Flotó justo sobre mi antena!",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "Whoa, look out! It's going higher and higher!",
+     "es": "¡Guau, miren! ¡Va cada vez más y más alto!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Oh no! My balloon! Don't fly away!",
+     "es": "¡Oh, no! ¡Mi globo! ¡No te me vayas!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "The wind blew the balloon across the hilltop... and down the other side!",
+     "es": "¡El viento sopló el globo por la cima de la colina... y bajó por el otro lado!"
+    },
+    {
+     "who": "zibu",
+     "en": "Where is it going now?",
+     "es": "¿A dónde va ahora?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Oh look! It's floating down toward the blue river!",
+     "es": "¡Oh, miren! ¡Está flotando hacia el río azul!",
+     "mood": "scared"
+    },
+    {
+     "who": "guest",
+     "en": "We have to hurry! We can't let it touch the water!",
+     "es": "¡Tenemos que apurarnos! ¡No podemos dejar que toque el agua!",
+     "mood": "scared",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Follow me, friends! Let's go!",
+     "es": "¡Síganme, amigos! ¡Vamos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "And down the hill they ran, right toward the river!",
+     "es": "¡Y bajaron corriendo la colina, directo hacia el río!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 1.2
+      },
+      {
+       "who": "lila",
+       "to": 1.2
+      },
+      {
+       "who": "guest",
+       "to": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "river-near-water",
+   "bg": "river",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.2
+    },
+    {
+     "who": "guest",
+     "x": -0.2
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.65,
+     "y": 0.35,
+     "at": 0,
+     "anim": "float",
+     "color": "#00FF7F"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The friends arrived at the quiet river bank.",
+     "es": "Los amigos llegaron a la tranquila orilla del río.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      },
+      {
+       "who": "lila",
+       "to": 0.4
+      },
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Whew! We made it to the river!",
+     "es": "¡Uf! ¡Llegamos al río!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Be careful near the water, everyone! Stay on the grass!",
+     "es": "¡Tengan cuidado cerca del agua, todos! ¡Quédense en el pasto!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Look... the green balloon is coming down!",
+     "es": "Miren... ¡el globo verde está bajando!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh dear! The wind stopped, and the balloon fell close to the water!",
+     "es": "¡Oh, vaya! ¡El viento paró y el globo cayó cerca del agua!"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh no! If the balloon falls into the river, it becomes trash!",
+     "es": "¡Oh, no! ¡Si el globo cae al río, se vuelve basura!",
+     "mood": "scared"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Trash in the water is bad for nature!",
+     "es": "¡Sí! ¡La basura en el agua es mala para la naturaleza!",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "And it can hurt the little fish swimming in the river!",
+     "es": "¡Y puede lastimar a los pececitos que nadan en el río!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "We must always keep rivers clean for nature!",
+     "es": "¡Siempre debemos mantener los ríos limpios para la naturaleza!",
+     "show": {
+      "en": "CLEAN RIVER",
+      "es": "RÍO LIMPIO",
+      "color": "#00BFFF"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "That's right! We need to protect the fish!",
+     "es": "¡Así es! ¡Tenemos que proteger a los peces!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Can you reach the string before it touches the water, Una?",
+     "es": "¿Puedes alcanzar el hilo antes de que toque el agua, Una?",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "I will try my best! I can stretch up high!",
+     "es": "¡Haré mi mejor esfuerzo! ¡Puedo estirarme muy alto!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "zibu",
+     "en": "You can do it, Una! Be very careful!",
+     "es": "¡Tú puedes, Una! ¡Con mucho cuidado!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Una stepped closer to the edge... very, very carefully.",
+     "es": "Una se acercó a la orilla... muy, muy despacito.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.72
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "happy-balloon-catch",
+   "bg": "river",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.72
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.72,
+     "y": 0.4,
+     "at": 0,
+     "until": 14,
+     "anim": "bounce",
+     "color": "#4CAF50"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Una stretched her shiny horn as high as she could...",
+     "es": "Una estiró su cuerno brillante lo más alto que pudo..."
+    },
+    {
+     "who": "guest",
+     "en": "Almost... almost got it!",
+     "es": "¡Casi... casi lo tengo!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "narrator",
+     "en": "Snag! The balloon string caught safely right on Una's magic horn!",
+     "es": "¡Atrapado! ¡El hilo del globo se enganchó seguro en el cuerno mágico de Una!"
+    },
+    {
+     "who": "guest",
+     "en": "I caught it! I caught the green balloon!",
+     "es": "¡Lo atrapé! ¡Atrapé el globo verde!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Hooray for Una!",
+     "es": "¡Bien! ¡Viva Una!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Wow! You saved the balloon and the river!",
+     "es": "¡Guao! ¡Salvaste el globo y el río!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "The balloon did not touch the water. The river stayed clean!",
+     "es": "El globo no tocó el agua. ¡El río se mantuvo limpio!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look at the little fishies! They are swimming happily!",
+     "es": "¡Miren a los pececitos! ¡Están nadando felices!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Whew! That was close, but the fish are safe now!",
+     "es": "¡Uff! Estuvo cerca, ¡pero los peces están a salvo!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Now let's hold the string very tight so it doesn't fly away again.",
+     "es": "Ahora sostengamos el hilo muy fuerte para que no se vuele otra vez.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Good idea, Lila! I am holding it tightly!",
+     "es": "¡Buena idea, Lila! ¡Lo estoy sujetando muy bien!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "narrator",
+     "en": "With the balloon safe and sound, the three friends began walking back.",
+     "es": "Con el globo sano y salvo, los tres amigos comenzaron a caminar de regreso.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.15
+      },
+      {
+       "who": "lila",
+       "to": 0.35
+      },
+      {
+       "who": "guest",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go back to our cozy garden!",
+     "es": "¡Vamos de regreso a nuestro lindo jardín!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! Walking together is so much fun!",
+     "es": "¡Sí! ¡Caminar juntos es muy divertido!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "What a wonderful rescue by the river!",
+     "es": "¡Qué rescate tan maravilloso junto al río!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "nature-lesson-sunset",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.75,
+     "y": 0.45,
+     "at": 0,
+     "until": 14,
+     "color": "#4CAF50"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "As the sun set, Zibu, Lila, and Una made it back to the garden.",
+     "es": "Al caer el sol, Zibu, Lila y Una regresaron al jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! The sky is so pretty and orange!",
+     "es": "¡Miren! ¡El cielo está tan lindo y anaranjado!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "We learned something very important today, friends!",
+     "es": "¡Aprendimos algo muy importante hoy, amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "We did! Balloons are super fun, but...",
+     "es": "¡Sí! Los globos son superdivertidos, pero...",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "But we must never leave trash or balloons in nature!",
+     "es": "¡Pero nunca debemos dejar basura o globos en la naturaleza!",
+     "mood": "surprised",
+     "action": "shake",
+     "show": {
+      "en": "CLEAN",
+      "es": "LIMPIO",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "If balloons drop into trees or water, animals could get hurt.",
+     "es": "Si los globos caen en los árboles o el agua, los animales se pueden lastimar.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "That's right! We have to keep nature safe for everyone!",
+     "es": "¡Así es! ¡Tenemos que cuidar la naturaleza para todos!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "narrator",
+     "en": "Taking care of nature keeps all our animal friends safe and happy.",
+     "es": "Cuidar la naturaleza mantiene a todos los animales seguros y felices."
+    },
+    {
+     "who": "zibu",
+     "en": "Birds in the trees!",
+     "es": "¡Los pájaros en los árboles!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Fish in the water!",
+     "es": "¡Los peces en el agua!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "And unicorns in the garden!",
+     "es": "¡Y las unicornios en el jardín!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "zibu",
+     "en": "Always hold onto your balloon strings!",
+     "es": "¡Siempre sostengan bien el hilo de sus globos!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Thank you for helping us keep nature clean, Una!",
+     "es": "¡Gracias por ayudarnos a mantener la naturaleza limpia, Una!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "You're welcome! I love our beautiful world!",
+     "es": "¡De nada! ¡Me encanta nuestro mundo hermoso!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "narrator",
+     "en": "What a wonderful lesson for Zibu and his caring friends!",
+     "es": "¡Qué lección tan maravillosa para Zibu y sus amigos!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "bedtime-goodnight-song",
+   "bg": "garden",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.72,
+     "y": 0.4,
+     "at": 0,
+     "until": 13,
+     "anim": "float",
+     "color": "#4CAF50"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Night came to the garden. Stars twinkled brightly in the dark sky.",
+     "es": "Llegó la noche al jardín. Las estrellas brillaban en el cielo oscuro."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at all the pretty stars! Wow!",
+     "es": "¡Miren todas las estrellas tan bonitas! ¡Guao!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "The moon is shining softly tonight...",
+     "es": "La luna brilla suavemente esta noche...",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "And our little green balloon is safe with us!",
+     "es": "¡Y nuestro globito verde está a salvo con nosotros!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "zibu",
+     "en": "Nature is so beautiful when we take care of it!",
+     "es": "¡La naturaleza es tan hermosa cuando la cuidamos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "The friends stood close together to sing a sweet goodnight song.",
+     "es": "Los amigos se acercaron para cantar una dulce canción de buenas noches.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.48
+      },
+      {
+       "who": "guest",
+       "to": 0.66
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "We love the trees! We love the clean river!",
+     "es": "¡Amamos los árboles! ¡Amamos el río limpio!",
+     "mood": "happy",
+     "show": {
+      "en": "LOVE NATURE!",
+      "es": "¡CUIDA LA NATURALEZA!",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "We keep the world safe for all our animal friends!",
+     "es": "¡Mantenemos el mundo seguro para nuestros amigos animales!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Goodnight little birds! Goodnight sweet fish!",
+     "es": "¡Buenas noches pajaritos! ¡Buenas noches pececitos!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "zibu",
+     "en": "Goodnight green balloon!",
+     "es": "¡Buenas noches, globo verde!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Time to sleep and dream... yawwwn!",
+     "es": "Hora de dormir y soñar... ¡Aaaaah!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Sweet dreams, everyone...",
+     "es": "Dulces sueños a todos...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu waved goodnight to all his caring friends.",
+     "es": "Zibu se despidió de todos sus amigos en casa."
+    },
+    {
+     "who": "zibu",
+     "en": "Goodnight, friends! See you next time!",
+     "es": "¡Buenas noches, amigos! ¡Hasta la próxima!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.77,
+     "y": 0.35,
+     "at": 0,
+     "anim": "float",
+     "color": "#2ecc71"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Keep nature clean and green!",
+     "es": "¡Cuidemos la naturaleza sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "The prettiest sight you've seen!",
+     "es": "¡El mundo entero hay que amar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Hold your balloon so tight!",
+     "es": "¡Sujeta bien tu globo hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "Keep animals safe and bright!",
+     "es": "¡Feliz y cuidando siempre voy!"
+    },
+    {
+     "who": "zibu",
+     "en": "Protect the river and the trees!",
+     "es": "¡Cuidemos los ríos y las flores!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Help the fish and busy bees!",
+     "es": "¡Y a los peces de colores!",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Keep all trash far away!",
+     "es": "¡No dejes basura al caminar!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "So animals can run and play!",
+     "es": "¡Los animales quieren jugar!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Keep nature clean and green!",
+     "es": "¡Cuidemos la naturaleza sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "The prettiest sight you've seen!",
+     "es": "¡El mundo entero hay que amar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Hold your balloon so tight!",
+     "es": "¡Sujeta bien tu globo hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "Keep animals safe and bright!",
+     "es": "¡Feliz y cuidando siempre voy!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "bigjump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Keep nature clean and green!",
+     "es": "¡Cuidemos la naturaleza sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "The prettiest sight you've seen!",
+     "es": "¡El mundo entero hay que amar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Hold your balloon so tight!",
+     "es": "¡Sujeta bien tu globo hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "Keep animals safe and bright!",
+     "es": "¡Feliz y cuidando siempre voy!"
+    },
+    {
+     "who": "zibu",
+     "en": "Protect the river and the trees!",
+     "es": "¡Cuidemos los ríos y las flores!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Help the fish and busy bees!",
+     "es": "¡Y a los peces de colores!",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Keep all trash far away!",
+     "es": "¡No dejes basura al caminar!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "So animals can run and play!",
+     "es": "¡Los animales quieren jugar!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Keep nature clean and green!",
+     "es": "¡Cuidemos la naturaleza sin parar!"
+    },
+    {
+     "who": "narrator",
+     "en": "The prettiest sight you've seen!",
+     "es": "¡El mundo entero hay que amar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Hold your balloon so tight!",
+     "es": "¡Sujeta bien tu globo hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "Keep animals safe and bright!",
+     "es": "¡Feliz y cuidando siempre voy!"
+    },
+    {
+     "who": "guest",
+     "en": "Yay! Nature is safe and beautiful!",
+     "es": "¡Sí! ¡La naturaleza es hermosa y feliz!",
+     "action": "glow",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "What color was Una's balloon?",
+     "es": "¿De qué color era el globo de Una?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Green!",
+     "es": "¡Verde!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "Green",
+      "es": "Verde",
+      "color": "#2ecc71"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did the balloon fly first?",
+     "es": "¿A dónde voló el globo primero?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "To the big forest!",
+     "es": "¡Al gran bosque!",
+     "mood": "happy",
+     "show": {
+      "en": "Forest",
+      "es": "Bosque",
+      "color": "#27ae60"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did the friends chase it next?",
+     "es": "¿A dónde lo persiguieron después?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Up the high hill!",
+     "es": "¡A la colina alta!",
+     "mood": "surprised",
+     "show": {
+      "en": "Hill",
+      "es": "Colina",
+      "color": "#f39c12"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What place did the balloon drop near?",
+     "es": "¿Cerca de qué lugar cayó el globo?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "The blue river!",
+     "es": "¡El río azul!",
+     "mood": "happy",
+     "show": {
+      "en": "River",
+      "es": "Río",
+      "color": "#3498db"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Who saved the balloon with her horn?",
+     "es": "¿Quién salvó el globo con su cuerno?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Una the Unicorn!",
+     "es": "¡Una la unicornio!",
+     "mood": "happy",
+     "action": "bigjump",
+     "show": {
+      "en": "Una",
+      "es": "Una",
+      "color": "#9b59b6"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Now let's hold our imaginary balloons tight!",
+     "es": "¡Ahora sostengamos nuestros globos imaginarios bien fuerte!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Hold on tight and jump three times with us!",
+     "es": "¡Sosténganlo fuerte y salten tres veces con nosotros!"
+    },
+    {
+     "who": "zibu",
+     "en": "One... two... three! Jump!",
+     "es": "¡Uno... dos... tres! ¡A saltar!",
+     "action": "jump",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#e74c3c"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Yay! Good job keeping nature safe!",
+     "es": "¡Sí! ¡Buen trabajo cuidando la naturaleza!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember, taking care of nature keeps all animals safe and happy!",
+     "es": "¡Recuerden, cuidar la naturaleza mantiene a todos los animales seguros y felices!"
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "x": 0.77,
+     "y": 0.35,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#2ecc71"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "lila",
+     "en": "Keep on dancing and spinning!",
+     "es": "¡Sigan bailando y girando!",
+     "action": "jump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep057-zibu-unicorn-nature-balloon"
+}
