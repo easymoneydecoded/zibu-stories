@@ -43,6 +43,22 @@ def analytics(lang: str) -> dict:
             res[name] = [dict(zip(cols, x)) for x in r.get("rows", [])]
         except Exception as e:  # sin permiso de Analytics: el resto del informe sigue
             return {"error": str(e)[:200]}
+    # Extra (2026-12-27): fuentes de trafico e impresiones dia a dia desde el 1-dic (cada una por separado: si una
+    # metrica no existe para este canal, el resto del informe sigue)
+    extra = {"daily_traffic": dict(dimensions="day,insightTrafficSourceType", metrics="views", sort="day",
+                                   startDate="2026-12-01"),
+             "impressions": dict(dimensions="day", metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate",
+                                 sort="day", startDate="2026-12-01"),
+             "recent_videos": dict(dimensions="video", metrics="views,averageViewDuration,averageViewPercentage",
+                                   sort="-views", maxResults=40, startDate="2026-12-15")}
+    for name, kw in extra.items():
+        q = {**rng, **kw}
+        try:
+            r = ya.reports().query(ids="channel==MINE", **q).execute()
+            cols = [h["name"] for h in r.get("columnHeaders", [])]
+            res[name] = [dict(zip(cols, x)) for x in r.get("rows", [])]
+        except Exception as e:
+            res[name] = str(e)[:300]
     # Curva de retencion de cada episodio: que fraccion sigue viendo en cada punto del video
     res["retention"] = {}
     for v in res.get("videos", [])[:6]:
