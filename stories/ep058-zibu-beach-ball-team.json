@@ -1,0 +1,1394 @@
+{
+ "slug": "zibu-beach-ball-team",
+ "title": {
+  "en": "Zibu and the Beach Ball Team",
+  "es": "Zibu y el equipo de la pelota"
+ },
+ "lesson": {
+  "en": "Working together as a team makes big tasks easy and fun!",
+  "es": "¡Trabajar juntos en equipo hace que las tareas difíciles sean fáciles y divertidas!"
+ },
+ "guest": {
+  "species": "monkey",
+  "name": {
+   "en": "Milo the Monkey",
+   "es": "Milo el Mono"
+  }
+ },
+ "thumb": {
+  "en": [
+   "MILO NEEDS",
+   "YOUR HELP!"
+  ],
+  "es": [
+   "¡MILO NECESITA",
+   "TU AYUDA!"
+  ],
+  "scene": 3
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu & Milo's Beach Ball Teamwork! 🔴 Learn Shapes for Kids",
+   "description": "Milo the Monkey needs help moving a big beach ball! 🐒\nZibu, Lila, and Milo try alone, but it's too big!\nTogether as a team, they push it up the hill! 🔴🔺🟦\nLearn shapes like Circle, Square, and Triangle with Zibu and friends!\nDiscover why teamwork makes every task fun and easy!\n\n#ZibuAndFriends #TeamworkForKids #LearnShapes #PreschoolLearning #CartoonsForKids",
+   "tags": [
+    "zibu and friends",
+    "teamwork for kids",
+    "learn shapes",
+    "circle square triangle",
+    "toddler cartoons",
+    "preschool videos",
+    "educational animation",
+    "milo the monkey",
+    "beach ball story",
+    "kids learning video",
+    "shapes for toddlers",
+    "values for children"
+   ]
+  },
+  "es": {
+   "title": "Zibu y el Equipo de la Pelota 🔴 Aprende las Formas para Niños",
+   "description": "¡Milo el Mono necesita ayuda para mover una gran pelota de playa! 🐒\nZibu, Lila y Milo intentan solos, ¡pero es muy pesada!\n¡Trabajando en equipo, logran llevarla arriba! 🔴🔺🟦\n¡Aprende las formas: Círculo, Cuadrado y Triángulo con Zibu!\nDescubre por qué el trabajo en equipo hace todo más fácil.\n\n#ZibuYSusAmigos #TrabajoEnEquipo #AprendeLasFormas #VideosParaNiños #CaricaturasEducativas",
+   "tags": [
+    "zibu y sus amigos",
+    "trabajo en equipo niños",
+    "aprende las formas",
+    "circulo cuadrado triangulo",
+    "caricaturas para niños",
+    "videos infantiles",
+    "animacion educativa",
+    "milo el mono",
+    "pelota de playa",
+    "valores para niños",
+    "preescolar",
+    "formas geometricas"
+   ]
+  }
+ },
+ "object": "ball",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Milo's beach ball is rolling away!",
+     "es": "¡La pelota de Milo se está cayendo!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help us push it together?",
+     "es": "¿Nos ayudan a empujarla juntos?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go!",
+     "es": "¡Vamos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.85,
+     "y": 0.6
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Beach Ball Team!",
+     "es": "¡Zibu y el equipo de la pelota!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "milo-needs-help",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.1
+    },
+    {
+     "who": "lila",
+     "x": 0.25
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.85,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a beautiful, sunny day on the grassy hill.",
+     "es": "Era un hermoso día soleado en la colina verde."
+    },
+    {
+     "who": "narrator",
+     "en": "Look! Someone was trying to push a giant beach ball.",
+     "es": "¡Miren! Alguien intentaba empujar una gran pelota de playa."
+    },
+    {
+     "who": "guest",
+     "en": "Oof... push! Push! It's so heavy!",
+     "es": "Uff... ¡empuja! ¡Empuja! ¡Está muy pesada!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "It was Milo the Monkey!",
+     "es": "¡Era Milo el Mono!"
+    },
+    {
+     "who": "guest",
+     "en": "Huff... huff... I can't reach the top!",
+     "es": "Uf... uf... ¡no puedo llegar arriba!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila saw Milo struggling from far away.",
+     "es": "Zibu y Lila vieron a Milo batallando desde lejos.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      },
+      {
+       "who": "lila",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Look, Lila! A new friend needs help!",
+     "es": "¡Mira, Lila! ¡Un nuevo amigo necesita ayuda!",
+     "mood": "surprised",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Oh! That beach ball is huge!",
+     "es": "¡Oh! ¡Esa pelota de playa es enorme!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's run over and help him!",
+     "es": "¡Vamos a correr a ayudarlo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila ran quickly up the hill to meet Milo.",
+     "es": "Zibu y Lila corrieron rápidamente por la colina hacia Milo.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.5
+      },
+      {
+       "who": "lila",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Hello! I am Zibu, and this is Lila!",
+     "es": "¡Hola! ¡Yo soy Zibu, y ella es Lila!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Hi! Are you okay, little monkey?",
+     "es": "¡Hola! ¿Estás bien, primito mono?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Hello! I'm Milo. This giant ball won't go up!",
+     "es": "¡Hola! Soy Milo. ¡Esta pelota gigante no sube!",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't worry, Milo! We are here now!",
+     "es": "¡No te preocupes, Milo! ¡Ya estamos aquí!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "trying-alone",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    },
+    {
+     "who": "lila",
+     "x": 0.6
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.85,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Milo wanted to try one more time all by himself.",
+     "es": "Milo quería intentarlo una vez más él solito."
+    },
+    {
+     "who": "guest",
+     "en": "Watch me! One, two, three... push!",
+     "es": "¡Mírenme! Uno, dos, tres... ¡empujo!",
+     "mood": "happy",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Milo pushed with all his strength...",
+     "es": "Milo empujó con todas sus fuerzas..."
+    },
+    {
+     "who": "guest",
+     "en": "Whew... almost... almost...",
+     "es": "Uff... casi... casi...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "But the giant ball was too heavy! Whoosh!",
+     "es": "¡Pero la pelota gigante era muy pesada! ¡Fiuuu!"
+    },
+    {
+     "who": "guest",
+     "en": "Whoa! It's rolling back down!",
+     "es": "¡Uy! ¡Está rodando hacia abajo!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Be careful, Milo!",
+     "es": "¡Ten cuidado, Milo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Now it's my turn! I am super strong!",
+     "es": "¡Ahora es mi turno! ¡Soy súper fuerte!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu stepped up to push the big beach ball alone.",
+     "es": "Zibu se acercó para empujar la gran pelota de playa solo.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.78
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Hmph! Push... push... up the hill!",
+     "es": "¡Mmmf! ¡Empuja... empuja... hacia arriba!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "But Zibu slipped on the soft grass!",
+     "es": "¡Pero Zibu se resbaló en la hierba suave!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Whoopsie daisy! Down I go!",
+     "es": "¡Uy, uy, uy! ¡Ahí voy para abajo!",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "Oh dear! Pushing alone is very tricky.",
+     "es": "¡Oh, vaya! Empujar solo es muy difícil.",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Pushing alone doesn't work at all!",
+     "es": "¡Empujar solo no funciona para nada!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Pushing a huge ball alone was much too hard!",
+     "es": "¡Empujar una pelota enorme solo era demasiado difícil!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "lilas-turn",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.35
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.5,
+     "y": 0.65,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Boing! The giant beach ball bounced right into the garden!",
+     "es": "¡Boing! ¡La pelota gigante rebotó en el jardín!"
+    },
+    {
+     "who": "lila",
+     "en": "My turn! Let me try pushing it!",
+     "es": "¡Mi turno! ¡Déjenme intentar empujarla!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila ran up to the huge ball.",
+     "es": "Lila corrió hacia la pelota enorme.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.43
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Push... push... oh! It is very heavy!",
+     "es": "Empujo... empujo... ¡oh! ¡Es muy pesada!",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "You can do it, Lila!",
+     "es": "¡Tú puedes, Lila!",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Go, Lila, go!",
+     "es": "¡Vamos, Lila, vamos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila pushed with all her bunny strength!",
+     "es": "¡Lila empujó con toda su fuerza de conejita!"
+    },
+    {
+     "who": "lila",
+     "en": "Oof! It is not moving at all...",
+     "es": "¡Uf! No se mueve para nada...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "The big ball stayed right where it was.",
+     "es": "La pelota grande se quedó justo donde estaba."
+    },
+    {
+     "who": "lila",
+     "en": "Oh dear! The ball is too big for one little bunny.",
+     "es": "¡Oh, vaya! La pelota es muy grande para una sola conejita.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "It is too big for one monster and one monkey too!",
+     "es": "¡También es muy grande para un solo monstruo y un solo mono!",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Look! The ball is rolling away again!",
+     "es": "¡Miren! ¡La pelota está rodando otra vez!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Whoosh! Off went the beach ball, straight to the beach!",
+     "es": "¡Fiuuu! ¡Allá fue la pelota, directo a la playa!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-shapes",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.55,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The beach ball stopped softly on the sandy beach.",
+     "es": "La pelota de playa se detuvo suavemente en la playa."
+    },
+    {
+     "who": "zibu",
+     "en": "Whew! Pushing alone is very hard work!",
+     "es": "¡Uff! ¡Empujar solo es un trabajo muy difícil!",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Let's sit down and rest a little bit.",
+     "es": "Vamos a sentarnos a descansar un poquito.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "As they rested, Lila looked closely at the ball.",
+     "es": "Mientras descansaban, Lila miró de cerca la pelota.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.48
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Look, friends! The ball has colorful patterns on it!",
+     "es": "¡Miren, amigos! ¡La pelota tiene patrones de colores!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Oooh! Look at this round shape!",
+     "es": "¡Ohhh! ¡Miren esta forma redonda!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "It's a circle! A big round circle!",
+     "es": "¡Es un círculo! ¡Un gran círculo redondo!",
+     "show": {
+      "en": "CIRCLE",
+      "es": "CÍRCULO",
+      "color": "#FF9800"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "And look here! This shape has three corners!",
+     "es": "¡Y miren aquí! ¡Esta forma tiene tres esquinas!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "That is a triangle!",
+     "es": "¡Eso es un triángulo!",
+     "show": {
+      "en": "TRIANGLE",
+      "es": "TRIÁNGULO",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "I see another one! It has four straight sides!",
+     "es": "¡Yo veo otra! ¡Tiene cuatro lados iguales!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "A square! What a pretty square!",
+     "es": "¡Un cuadrado! ¡Qué bonito cuadrado!",
+     "show": {
+      "en": "SQUARE",
+      "es": "CUADRADO",
+      "color": "#2196F3"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "A circle... a triangle... and a square!",
+     "es": "¡Un círculo... un triángulo... y un cuadrado!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Wait! There are three shapes... and three of us!",
+     "es": "¡Esperen! ¡Hay tres formas... y tres de nosotros!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "What if we each push on one shape at the same time?",
+     "es": "¿Y si cada uno empuja una forma al mismo tiempo?",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "What a clever idea! Could pushing together be the answer?",
+     "es": "¡Qué idea tan inteligente! ¿Será empujar juntos la solución?",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "pushing-together",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.6,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu had a fantastic idea!",
+     "es": "¡A Zibu se le ocurrió una idea fantástica!"
+    },
+    {
+     "who": "zibu",
+     "en": "Milo, stand by the circle shape!",
+     "es": "¡Milo, ponte junto al círculo!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Ooh-ooh! I am at the circle!",
+     "es": "¡Uh-uh! ¡Estoy en el círculo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Lila, stand by the triangle shape!",
+     "es": "¡Lila, ponte junto al triángulo!"
+    },
+    {
+     "who": "lila",
+     "en": "Ready by the triangle!",
+     "es": "¡Lista junto al triángulo!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "And I will stand by the square shape!",
+     "es": "¡Y yo me pondré junto al cuadrado!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone got into position around the big beach ball.",
+     "es": "Todos se pusieron en posición alrededor de la gran pelota de playa."
+    },
+    {
+     "who": "zibu",
+     "en": "Let's count together! One... two... three!",
+     "es": "¡Contemos juntos! ¡Uno... dos... tres!",
+     "show": {
+      "en": "1, 2, 3!",
+      "es": "¡1, 2, 3!"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "PUSH!",
+     "es": "¡EMPUJEN!",
+     "mood": "surprised",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Push together!",
+     "es": "¡Empujen juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Look at that! They all pushed at the very same time!",
+     "es": "¡Miren eso! ¡Todos empujaron al mismo tiempo!"
+    },
+    {
+     "who": "zibu",
+     "en": "Wheee! It's moving so easily now!",
+     "es": "¡Wiii! ¡Ahora se mueve muy fácil!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "We are doing it! We are a team!",
+     "es": "¡Lo estamos logrando! ¡Somos un equipo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Working together made the heavy ball feel super light!",
+     "es": "¡Trabajar juntos hizo que la pelota pesada se sintiera súper ligera!"
+    }
+   ]
+  },
+  {
+   "id": "reaching-the-top",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.5,
+     "y": 0.5,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun began to set, painting the sky in warm colors.",
+     "es": "El sol empezó a ponerse, pintando el cielo de colores cálidos."
+    },
+    {
+     "who": "lila",
+     "en": "Keep pushing, team! We are almost at the top!",
+     "es": "¡Sigan empujando, equipo! ¡Casi llegamos a la cima!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "One more big push... ooh-ooh-aah!",
+     "es": "Un gran empujón más... ¡uh-uh-ah!",
+     "mood": "surprised",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "Together now... roll, ball, roll!",
+     "es": "¡Juntos ahora... rueda, pelota, rueda!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "With one final push, the giant beach ball rolled right into the garden!",
+     "es": "¡Con un último empujón, la pelota gigante rodó directo al jardín!"
+    },
+    {
+     "who": "guest",
+     "en": "Hooray! We made it to the garden!",
+     "es": "¡Viva! ¡Llegamos al jardín!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Look how pretty it is here!",
+     "es": "¡Miren qué bonito está aquí!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We did it together!",
+     "es": "¡Lo hicimos juntos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "All three friends cheered happily at the top of the garden.",
+     "es": "Los tres amigos festejaron felices en lo alto del jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Alone, the ball was too big... but together, it was easy!",
+     "es": "Solo, la pelota era muy grande... ¡pero juntos fue fácil!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "And so much fun, too!",
+     "es": "¡Y también muy divertido!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay for teamwork!",
+     "es": "¡Que viva el trabajo en equipo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "What a wonderful team Zibu, Lila, and Milo made.",
+     "es": "Qué equipo tan maravilloso formaron Zibu, Lila y Milo.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "teamwork-lesson",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.5,
+     "y": 0.6,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#FF5722"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Inside the cozy room, the three friends bounced the big ball together.",
+     "es": "Dentro de la acogedora habitación, los tres amigos rebotaban la pelota grande juntos."
+    },
+    {
+     "who": "zibu",
+     "en": "Boing! Here it comes, Milo!",
+     "es": "¡Boing! ¡Aquí va, Milo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Ooh-ooh! I caught it! Catch it, Lila!",
+     "es": "¡U-uh! ¡La atrapé! ¡Atrápala, Lila!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Wheee! Playing together is so much fun!",
+     "es": "¡Giiiy! ¡Jugar juntos es tan divertido!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember when the big ball rolled down the hill?",
+     "es": "¿Recuerdan cuando la pelota grande se cayó por la colina?"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Pushing alone was very, very hard!",
+     "es": "¡Sí! ¡Empujar solo era muy, muy difícil!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "I tried alone... and Zibu tried alone...",
+     "es": "Yo intenté solo... y Zibu intentó solo...",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "And I tried alone, too! But the ball was too big!",
+     "es": "¡Y yo también intenté sola! ¡Pero la pelota era muy grande!",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Then we pushed at the exact same time... together!",
+     "es": "¡Luego empujamos al mismo tiempo... juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "That is teamwork! When you work together, big jobs become easy!",
+     "es": "¡Eso es trabajo en equipo! ¡Cuando trabajan juntos, las tareas difíciles se vuelven fáciles!",
+     "show": {
+      "en": "TEAMWORK",
+      "es": "EQUIPO",
+      "color": "#FF9800"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Teamwork makes everything so fun!",
+     "es": "¡El trabajo en equipo hace que todo sea divertido!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "We make a wonderful team!",
+     "es": "¡Hacemos un equipo maravilloso!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay for teamwork! Yay for friends!",
+     "es": "¡Que viva el trabajo en equipo! ¡Que vivan los amigos!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Goodbye, friends! See you next time for more fun!",
+     "es": "¡Adiós, amigos! ¡Nos vemos la próxima vez para más diversión!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Push together, big and small!",
+     "es": "¡Empujemos en equipo hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "We can move the giant ball!",
+     "es": "¡Moveremos la pelota hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "Side by side, we play all day!",
+     "es": "¡Todos juntos a jugar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Teamwork is the best way!",
+     "es": "¡El equipo va a ganar!"
+    },
+    {
+     "who": "zibu",
+     "en": "I will push with all my might!",
+     "es": "¡Yo empujo con emoción!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "I will push with all my light!",
+     "es": "¡Yo empujo con el corazón!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Up the hill it starts to go!",
+     "es": "¡Hacia arriba va a rodar!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Watch us work and watch us grow!",
+     "es": "¡Nadie nos va a parar!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Push together, big and small!",
+     "es": "¡Empujemos en equipo hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "We can move the giant ball!",
+     "es": "¡Moveremos la pelota hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "Side by side, we play all day!",
+     "es": "¡Todos juntos a jugar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Teamwork is the best way!",
+     "es": "¡El equipo va a ganar!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "bigjump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Push together, big and small!",
+     "es": "¡Empujemos en equipo hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "We can move the giant ball!",
+     "es": "¡Moveremos la pelota hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "Side by side, we play all day!",
+     "es": "¡Todos juntos a jugar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Teamwork is the best way!",
+     "es": "¡El equipo va a ganar!"
+    },
+    {
+     "who": "zibu",
+     "en": "I will push with all my might!",
+     "es": "¡Yo empujo con emoción!",
+     "action": "shake",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "I will push with all my light!",
+     "es": "¡Yo empujo con el corazón!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Up the hill it starts to go!",
+     "es": "¡Hacia arriba va a rodar!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Watch us work and watch us grow!",
+     "es": "¡Nadie nos va a parar!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Push together, big and small!",
+     "es": "¡Empujemos en equipo hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "We can move the giant ball!",
+     "es": "¡Moveremos la pelota hoy!"
+    },
+    {
+     "who": "narrator",
+     "en": "Side by side, we play all day!",
+     "es": "¡Todos juntos a jugar!"
+    },
+    {
+     "who": "narrator",
+     "en": "Teamwork is the best way!",
+     "es": "¡El equipo va a ganar!"
+    },
+    {
+     "who": "guest",
+     "en": "Yay! Ooh-ooh! Teamwork is so much fun!",
+     "es": "¡Sí! ¡Ooh-ooh! ¡Trabajar en equipo es divertido!",
+     "action": "bigjump",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who was trying to push the heavy ball first?",
+     "es": "¿Quién intentó empujar la pelota pesada al principio?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Milo the Monkey!",
+     "es": "¡Milo el Mono!",
+     "mood": "happy",
+     "show": {
+      "en": "Milo",
+      "es": "Milo",
+      "color": "#FF9900"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What shapes were on the beach ball?",
+     "es": "¿Qué formas había en la pelota?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Circle, triangle, and square!",
+     "es": "¡Círculo, triángulo y cuadrado!",
+     "mood": "surprised",
+     "show": {
+      "en": "3 Shapes",
+      "es": "3 Formas",
+      "color": "#33CC33"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Could Zibu push the huge ball all by himself?",
+     "es": "¿Pudo Zibu empujar la pelota gigante él solo?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "No! It was too heavy!",
+     "es": "¡No! ¡Era demasiado pesada!",
+     "mood": "sad",
+     "show": {
+      "en": "Too heavy!",
+      "es": "¡Muy pesada!",
+      "color": "#FF3333"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many friends pushed the ball together?",
+     "es": "¿Cuántos amigos empujaron la pelota juntos?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Three friends!",
+     "es": "¡Tres amigos!",
+     "mood": "happy",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#9933FF"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What helped the friends move the giant ball?",
+     "es": "¿Qué ayudó a los amigos a mover la gran pelota?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Teamwork!",
+     "es": "¡El trabajo en equipo!",
+     "mood": "happy",
+     "show": {
+      "en": "Teamwork",
+      "es": "Equipo",
+      "color": "#3399FF"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Let's push together now!",
+     "es": "¡Empujemos todos juntos ahora!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Put your hands out! One... two... three!",
+     "es": "¡Pongan sus manos al frente! ¡Uno... dos... tres!",
+     "action": "shake",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "PUSH!",
+     "es": "¡EMPUJEN!",
+     "action": "bigjump",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Great job, friends!",
+     "es": "¡Bien! ¡Buen trabajo, amigos!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Working together as a team makes big tasks easy and fun!",
+     "es": "¡Trabajar juntos en equipo hace que las tareas difíciles sean fáciles y divertidas!"
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "ball",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "action": "bigjump",
+     "mood": "happy",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Ooh-ooh-aah! Look at us bounce!",
+     "es": "¡Ooh-ooh-aah! ¡Miren cómo rebotamos!",
+     "action": "spin",
+     "mood": "happy",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "action": "wave",
+     "mood": "happy",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep058-zibu-beach-ball-team"
+}
