@@ -1,0 +1,1545 @@
+{
+ "slug": "zibu-star-promise",
+ "title": {
+  "en": "Zibu and the Star Promise",
+  "es": "Zibu y la promesa de la estrella"
+ },
+ "lesson": {
+  "en": "Keeping your promises shows your friends that they can trust you.",
+  "es": "Cumplir tus promesas les demuestra a tus amigos que pueden confiar en ti."
+ },
+ "guest": {
+  "species": "mouse",
+  "name": {
+   "en": "Mimi",
+   "es": "Mimi"
+  }
+ },
+ "thumb": {
+  "en": [
+   "KEEP YOUR",
+   "PROMISE, ZIBU!"
+  ],
+  "es": [
+   "¡CUMPLE TU",
+   "PROMESA, ZIBU!"
+  ],
+  "scene": 6
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Star Promise ⭐ Learn to Count 1 to 5! | Zibu and Friends",
+   "description": "Mimi the mouse shows Zibu a shiny star! 🌟\nZibu promises to meet Mimi at the hill to count 5 shiny stars together. ✨\nWill Zibu remember to keep his promise? 💛\nChildren aged 2 to 6 learn how to count from 1 to 5 while learning about honesty and friendship!\nJoin Zibu and Lila in this fun educational adventure! 🎈\n\n#ZibuAndFriends #ToddlerLearning #CountTo5 #KidsCartoons #LearningForKids",
+   "tags": [
+    "zibu and friends",
+    "counting 1 to 5",
+    "learn numbers for toddlers",
+    "keeping promises for kids",
+    "toddler cartoons",
+    "preschool learning",
+    "educational videos for kids",
+    "mimi the mouse",
+    "zibu show",
+    "social emotional learning",
+    "values for children",
+    "cartoons for ages 2 to 6"
+   ]
+  },
+  "es": {
+   "title": "Zibu y la promesa de la estrella ⭐ ¡Aprende a contar del 1 al 5! | Zibu y sus amigos",
+   "description": "¡Mimi la ratoncita le muestra una estrella brillante a Zibu! 🌟\nZibu le promete encontrarse con Mimi en la colina para contar 5 estrellas brillantes juntos. ✨\n¿Recordará Zibu cumplir su promesa? 💛\n¡Niños de 2 a 6 años aprenderán a contar del 1 al 5 mientras aprenden sobre la honestidad y la amistad!\n¡Acompaña a Zibu y Lila en esta divertida aventura educativa! 🎈\n\n#ZibuYSusAmigos #AprendeAContar #NumerosParaNinos #CaricaturasEducativas #ValoresParaNinos",
+   "tags": [
+    "zibu y sus amigos",
+    "contar del 1 al 5",
+    "numeros para niños",
+    "cumplir promesas niños",
+    "caricaturas preescolares",
+    "videos educativos infantiles",
+    "mimi la ratoncita",
+    "zibu en español",
+    "aprendizaje socioemocional",
+    "valores para preescolar",
+    "animacion para niños"
+   ]
+  }
+ },
+ "object": "star",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Mimi is waiting on the hill!",
+     "es": "¡Mimi espera en la colina!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Will Zibu keep his promise?",
+     "es": "¿Zibu cumplirá su promesa?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, help us count stars!",
+     "es": "¡Amigo, ayúdanos a contar!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.75,
+     "y": 0.65
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Star Promise!",
+     "es": "¡Zibu y la promesa de la estrella!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "mimi-shows-star",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 1.2
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.75,
+     "y": 0.55,
+     "at": 3,
+     "anim": "float",
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was a beautiful sunny day in the garden.",
+     "es": "Era un hermoso día soleado en el jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "I love sunny days, Lila!",
+     "es": "¡Me encantan los días soleados, Lila!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Me too, Zibu! Look, who is coming?",
+     "es": "¡A mí también, Zibu! Mira, ¿quién viene ahí?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Mimi the mouse came running with something shiny!",
+     "es": "¡La ratoncita Mimi vino corriendo con algo brillante!",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Hi Zibu! Hi Lila! Look what I found!",
+     "es": "¡Hola, Zibu! ¡Hola, Lila! ¡Miren lo que encontré!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Wow! A shiny star!",
+     "es": "¡Wao! ¡Una estrella brillante!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "It is so pretty, Mimi!",
+     "es": "¡Es muy bonita, Mimi!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I want to find five shiny stars today!",
+     "es": "¡Hoy quiero encontrar cinco estrellas brillantes!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Zibu, will you promise to meet me at the hill later?",
+     "es": "Zibu, ¿me prometes que nos veremos en la colina más tarde?"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! I promise, Mimi! I will be there on time!",
+     "es": "¡Sí! ¡Te lo prometo, Mimi! ¡Estaré allí a tiempo!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "guest",
+     "en": "Yay! Remember, a promise is very important! See you!",
+     "es": "¡Súper! Recuerda, ¡una promesa es muy importante! ¡Nos vemos!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 1.3
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "A promise means doing what you said you would do.",
+     "es": "Una promesa significa hacer lo que dijiste que harías."
+    },
+    {
+     "who": "zibu",
+     "en": "I know! I won't forget my promise!",
+     "es": "¡Lo sé! ¡No olvidaré mi promesa!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu made a promise to his friend Mimi. Will he keep it?",
+     "es": "Zibu le hizo una promesa a su amiga Mimi. ¿La cumplirá?",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "finding-second-star",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.35
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.65,
+     "y": 0.7,
+     "at": 3,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila went for a walk on the hill.",
+     "es": "Zibu y Lila fueron a caminar por la colina."
+    },
+    {
+     "who": "zibu",
+     "en": "La la la! Walking on the hill is so much fun!",
+     "es": "¡La la la! ¡Caminar por la colina es muy divertido!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Look over there, Zibu! Something is glowing!",
+     "es": "¡Mira allá, Zibu! ¡Algo está brillando!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "They discovered a second shiny star!",
+     "es": "¡Descubrieron una segunda estrella brillante!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.5
+      },
+      {
+       "who": "lila",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Wow! Star number two!",
+     "es": "¡Wao! ¡La estrella número dos!",
+     "mood": "surprised",
+     "action": "jump",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "It shines so brightly in the sun!",
+     "es": "¡Brilla mucho bajo el sol!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Oooh... look into the deep forest!",
+     "es": "¡Oooh... mira hacia el bosque!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu got very excited and wanted to look for toys.",
+     "es": "Zibu se emocionó mucho y quiso buscar juguetes."
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go to the forest to find fun toys!",
+     "es": "¡Vamos al bosque a buscar juguetes divertidos!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.8
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "But wait, Zibu! What about Mimi?",
+     "es": "Pero espera, Zibu. ¿Y qué hay de Mimi?",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "I really want to see the toys right now!",
+     "es": "¡De verdad quiero ver los juguetes ahora mismo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh no! Zibu is starting to wander off...",
+     "es": "¡Oh, no! Zibu está empezando a alejarse..."
+    },
+    {
+     "who": "lila",
+     "en": "Zibu, wait! Did you forget your promise?",
+     "es": "¡Zibu, espera! ¿Olvidaste tu promesa?",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.75
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "My... my promise?",
+     "es": "¿Mi... mi promesa?",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu almost forgot his promise to meet Mimi!",
+     "es": "¡Zibu casi olvida su promesa de reunirse con Mimi!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "lila-reminds-zibu",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.45,
+     "y": 0.7,
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila were deep in the green forest.",
+     "es": "Zibu y Lila estaban en lo profundo del bosque verde."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! There is a third shiny star on the grass!",
+     "es": "¡Mira! ¡Hay una tercera estrella brillante en el pasto!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Wow, it glows so bright!",
+     "es": "¡Guau, brilla mucho!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I want to keep looking for more stars over there!",
+     "es": "¡Quiero seguir buscando más estrellas por allá!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "But wait... someone was waiting for Zibu!",
+     "es": "Pero espera... ¡alguien estaba esperando a Zibu!"
+    },
+    {
+     "who": "lila",
+     "en": "Zibu... remember Mimi? She is waiting at the hill.",
+     "es": "Zibu... ¿recuerdas a Mimi? Nos está esperando en la colina.",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Oh! Mimi...",
+     "es": "¡Oh! Mimi...",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "lila",
+     "en": "You promised Mimi to gather five stars together!",
+     "es": "¡Le prometiste a Mimi reunir cinco estrellas juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Keeping a promise shows your friends that they can trust you.",
+     "es": "Cumplir una promesa les demuestra a tus amigos que pueden confiar en ti."
+    },
+    {
+     "who": "zibu",
+     "en": "You are right, Lila! A promise is a promise!",
+     "es": "¡Tienes razón, Lila! ¡Una promesa es una promesa!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Mimi will be so happy if we return right now!",
+     "es": "¡Mimi estará muy feliz si regresamos ahora mismo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's pick up the star and run back to the hill!",
+     "es": "¡Recojamos la estrella y corramos de regreso a la colina!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu picked up the shiny star carefully.",
+     "es": "Zibu recogió la estrella brillante con cuidado."
+    },
+    {
+     "who": "zibu",
+     "en": "Off to the hill!",
+     "es": "¡Hacia la colina!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 1.2
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Wait for me, Zibu!",
+     "es": "¡Espérame, Zibu!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "returning-to-mimi",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "guest",
+     "x": 0.75
+    },
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.3
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.75,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Mimi was waiting at the hill with her shiny star.",
+     "es": "Mimi estaba esperando en la colina con su estrella brillante."
+    },
+    {
+     "who": "guest",
+     "en": "Oh... I hope Zibu remembers his promise...",
+     "es": "Oh... espero que Zibu recuerde su promesa...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, two friendly voices came running up!",
+     "es": "¡De repente, dos voces amigas vinieron corriendo!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.5
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Mimi! We are here!",
+     "es": "¡Mimi! ¡Aquí estamos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Zibu! Lila! You came back!",
+     "es": "¡Zibu! ¡Lila! ¡Volvieron!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "I promised I would meet you here on time!",
+     "es": "¡Te prometí que me reuniría contigo aquí a tiempo!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Zibu kept his promise!",
+     "es": "¡Zibu cumplió su promesa!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Zibu! You are a great friend!",
+     "es": "¡Gracias, Zibu! ¡Eres un gran amigo!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Mimi was so happy that Zibu kept his word.",
+     "es": "Mimi estaba muy feliz de que Zibu cumpliera su palabra."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! We found two more shiny stars!",
+     "es": "¡Mira! ¡Encontramos dos estrellas brillantes más!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Hooray! Now we can count all five!",
+     "es": "¡Viva! ¡Ahora podemos contar las cinco!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Let's put all the stars together!",
+     "es": "¡Pongamos todas las estrellas juntas!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Let's count them all!",
+     "es": "¡Sí! ¡Vamos a contarlas todas!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Mimi gathered their stars on the hill.",
+     "es": "Zibu, Lila y Mimi reunieron sus estrellas en la colina.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "counting-the-stars",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.35,
+     "y": 0.75,
+     "at": 2,
+     "anim": "bounce"
+    },
+    {
+     "what": "star",
+     "x": 0.42,
+     "y": 0.73,
+     "at": 4,
+     "anim": "bounce"
+    },
+    {
+     "what": "star",
+     "x": 0.49,
+     "y": 0.75,
+     "at": 6,
+     "anim": "bounce"
+    },
+    {
+     "what": "star",
+     "x": 0.56,
+     "y": 0.73,
+     "at": 8,
+     "anim": "bounce"
+    },
+    {
+     "what": "star",
+     "x": 0.63,
+     "y": 0.75,
+     "at": 10,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "On the hill, everyone placed their shiny stars on the soft grass.",
+     "es": "En la colina, todos pusieron sus brillantes estrellas sobre el pasto suave."
+    },
+    {
+     "who": "guest",
+     "en": "Look how pretty they are! Let's count them together!",
+     "es": "¡Miren qué bonitas son! ¡Vamos a contarlas juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Here is the first one... One!",
+     "es": "Aquí está la primera... ¡Uno!",
+     "mood": "happy",
+     "show": {
+      "en": "1",
+      "es": "1",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "And here comes another... Two!",
+     "es": "Y aquí viene otra... ¡Dos!",
+     "mood": "happy",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "I brought this shiny one... Three!",
+     "es": "Yo traje esta tan brillante... ¡Tres!",
+     "mood": "happy",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Look, another one sparkles... Four!",
+     "es": "¡Miren, otra que brilla... ¡Cuatro!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "4",
+      "es": "4",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "And the very last star... Five!",
+     "es": "¡Y la última estrella... ¡Cinco!",
+     "mood": "happy",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Five shiny stars! Yay!",
+     "es": "¡Cinco estrellas brillantes! ¡Hurra!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "One, two, three, four, five! We did it!",
+     "es": "¡Uno, dos, tres, cuatro, cinco! ¡Lo logramos!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "They are so bright and magical!",
+     "es": "¡Son tan brillantes y mágicas!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "We gathered all five, just like we promised!",
+     "es": "¡Juntamos las cinco, justo como prometimos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Now let's carry them back to the garden!",
+     "es": "¡Sí! ¡Ahora llevémoslas de vuelta al jardín!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.85
+      },
+      {
+       "who": "lila",
+       "to": 0.9
+      },
+      {
+       "who": "guest",
+       "to": 0.95
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "With five shiny stars, the friends headed home happily.",
+     "es": "Con cinco estrellas brillantes, los amigos regresaron felices a casa.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "garden-celebration",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "guest",
+     "x": 0.3
+    },
+    {
+     "who": "zibu",
+     "x": 0.5
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.35,
+     "y": 0.8,
+     "at": 0,
+     "anim": "float"
+    },
+    {
+     "what": "star",
+     "x": 0.42,
+     "y": 0.77,
+     "at": 0,
+     "anim": "float"
+    },
+    {
+     "what": "star",
+     "x": 0.5,
+     "y": 0.8,
+     "at": 0,
+     "anim": "float"
+    },
+    {
+     "what": "star",
+     "x": 0.58,
+     "y": 0.77,
+     "at": 0,
+     "anim": "float"
+    },
+    {
+     "what": "star",
+     "x": 0.65,
+     "y": 0.8,
+     "at": 0,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The warm sun was setting as they reached the garden.",
+     "es": "El sol cálido se ponía cuando llegaron al jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Zibu... thank you for coming back to the hill.",
+     "es": "Zibu... gracias por volver a la colina.",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.42
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "I almost forgot, but Lila helped me remember!",
+     "es": "¡Casi lo olvido, pero Lila me ayudó a recordar!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Promises are very special between friends.",
+     "es": "Las promesas son muy especiales entre amigos.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "A big hug for my wonderful friend Zibu!",
+     "es": "¡Un gran abrazo para mi maravilloso amigo Zibu!",
+     "mood": "happy",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.47
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Aww, thank you, Mimi! I feel so happy!",
+     "es": "¡Aww, gracias, Mimi! ¡Me siento muy feliz!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Mimi gave Zibu the biggest, warmest hug.",
+     "es": "Mimi le dio a Zibu el abrazo más grande y cariñoso."
+    },
+    {
+     "who": "guest",
+     "en": "I know I can always trust you, Zibu.",
+     "es": "Sé que siempre puedo confiar en ti, Zibu.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Always, Mimi! Friends keep their promises!",
+     "es": "¡Siempre, Mimi! ¡Los amigos cumplen sus promesas!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "And keeping promises makes our friendship strong!",
+     "es": "¡Y cumplir las promesas hace fuerte nuestra amistad!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "When you keep your word, your friends know they can trust you.",
+     "es": "Cuando cumples tu palabra, tus amigos saben que pueden confiar en ti."
+    },
+    {
+     "who": "guest",
+     "en": "Look! The stars are beginning to glow in the garden!",
+     "es": "¡Miren! ¡Las estrellas están empezando a brillar en el jardín!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "They are so warm and lovely!",
+     "es": "¡Son tan cálidas y hermosas!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "narrator",
+     "en": "As twilight turned into night, something magical was about to happen.",
+     "es": "Mientras el atardecer se volvía noche, algo mágico estaba por suceder.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "night-star-glow",
+   "bg": "garden",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.72
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.22,
+     "y": 0.75,
+     "at": 0,
+     "anim": "float",
+     "color": "#FFF59D"
+    },
+    {
+     "what": "star",
+     "x": 0.36,
+     "y": 0.78,
+     "at": 0,
+     "anim": "float",
+     "color": "#FFF59D"
+    },
+    {
+     "what": "star",
+     "x": 0.51,
+     "y": 0.74,
+     "at": 0,
+     "anim": "float",
+     "color": "#FFF59D"
+    },
+    {
+     "what": "star",
+     "x": 0.65,
+     "y": 0.77,
+     "at": 0,
+     "anim": "float",
+     "color": "#FFF59D"
+    },
+    {
+     "what": "star",
+     "x": 0.79,
+     "y": 0.75,
+     "at": 0,
+     "anim": "float",
+     "color": "#FFF59D"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Night fell over the garden, but the darkness was soft and sweet.",
+     "es": "La noche cayó sobre el jardín, pero la oscuridad era suave y dulce."
+    },
+    {
+     "who": "guest",
+     "en": "Look at all five stars! They shine so brightly!",
+     "es": "¡Miren las cinco estrellas! ¡Brillan tanto!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Wow... they light up the whole garden like little suns!",
+     "es": "Guau... ¡iluminan todo el jardín como pequeños soles!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "They are so warm! And we gathered them together!",
+     "es": "¡Son tan cálidas! ¡Y las juntamos todas!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for keeping your promise, Zibu.",
+     "es": "Gracias por cumplir tu promesa, Zibu.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "You can always trust me, Mimi! A promise is a promise!",
+     "es": "¡Siempre puedes confiar en mí, Mimi! ¡Una promesa es una promesa!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "When we keep our promises, our friendships grow stronger every day!",
+     "es": "¡Cuando cumplimos nuestras promesas, nuestras amistades crecen cada día más!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "That is true, Lila. Keeping your word shows everyone how much you care.",
+     "es": "Así es, Lila. Cumplir tu palabra le demuestra a todos cuánto te importan."
+    },
+    {
+     "who": "guest",
+     "en": "I am so happy we are all best friends!",
+     "es": "¡Estoy tan feliz de que seamos mejores amigos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Me too, Mimi! Best friends forever!",
+     "es": "¡Yo también, Mimi! ¡Mejores amigos por siempre!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "The five stars glowed softly, making the night feel peaceful and bright.",
+     "es": "Las cinco estrellas brillaban suavemente, haciendo que la noche fuera pacífica y luminosa."
+    },
+    {
+     "who": "lila",
+     "en": "Time to rest under the starry light.",
+     "es": "Hora de descansar bajo la luz de las estrellas.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Goodnight, shiny stars!",
+     "es": "¡Buenas noches, estrellitas brillantes!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Goodnight, Zibu! Goodnight, Lila!",
+     "es": "¡Buenas noches, Zibu! ¡Buenas noches, Lila!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Sweet dreams, little friends. See you on the next adventure!",
+     "es": "Dulces sueños, pequeños amigos. ¡Nos vemos en la próxima aventura!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "x": 0.5,
+     "y": 0.35,
+     "at": 0,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "A promise is a shining star,",
+     "es": "Una promesa es una estrella,"
+    },
+    {
+     "who": "narrator",
+     "en": "It shows how wonderful you are!",
+     "es": "¡tan brillante, pura y bella!"
+    },
+    {
+     "who": "narrator",
+     "en": "Always do the things you say,",
+     "es": "Haz lo que prometes hoy,"
+    },
+    {
+     "who": "narrator",
+     "en": "And brighten up your friend's sweet day!",
+     "es": "¡y feliz contigo estoy!"
+    },
+    {
+     "who": "zibu",
+     "en": "I picked a star up from the ground,",
+     "es": "Hallé una estrella en el jardín,",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "The prettiest one we ever found!",
+     "es": "¡con un brillo que no tiene fin!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I ran right back to keep my word,",
+     "es": "A mi amiga fui a buscar,",
+     "action": "jump",
+     "mood": "laugh"
+    },
+    {
+     "who": "lila",
+     "en": "The happiest song you ever heard!",
+     "es": "¡para juntos festejar!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "A promise is a shining star,",
+     "es": "Una promesa es una estrella,"
+    },
+    {
+     "who": "narrator",
+     "en": "It shows how wonderful you are!",
+     "es": "¡tan brillante, pura y bella!"
+    },
+    {
+     "who": "narrator",
+     "en": "Always do the things you say,",
+     "es": "Haz lo que prometes hoy,"
+    },
+    {
+     "who": "narrator",
+     "en": "And brighten up your friend's sweet day!",
+     "es": "¡y feliz contigo estoy!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Otra vez! ¡Canten con nosotros!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "A promise is a shining star,",
+     "es": "Una promesa es una estrella,"
+    },
+    {
+     "who": "narrator",
+     "en": "It shows how wonderful you are!",
+     "es": "¡tan brillante, pura y bella!"
+    },
+    {
+     "who": "narrator",
+     "en": "Always do the things you say,",
+     "es": "Haz lo que prometes hoy,"
+    },
+    {
+     "who": "narrator",
+     "en": "And brighten up your friend's sweet day!",
+     "es": "¡y feliz contigo estoy!"
+    },
+    {
+     "who": "zibu",
+     "en": "I picked a star up from the ground,",
+     "es": "Hallé una estrella en el jardín,",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "The prettiest one we ever found!",
+     "es": "¡con un brillo que no tiene fin!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I ran right back to keep my word,",
+     "es": "A mi amiga fui a buscar,",
+     "action": "jump",
+     "mood": "laugh"
+    },
+    {
+     "who": "lila",
+     "en": "The happiest song you ever heard!",
+     "es": "¡para juntos festejar!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "A promise is a shining star,",
+     "es": "Una promesa es una estrella,"
+    },
+    {
+     "who": "narrator",
+     "en": "It shows how wonderful you are!",
+     "es": "¡tan brillante, pura y bella!"
+    },
+    {
+     "who": "narrator",
+     "en": "Always do the things you say,",
+     "es": "Haz lo que prometes hoy,"
+    },
+    {
+     "who": "narrator",
+     "en": "And brighten up your friend's sweet day!",
+     "es": "¡y feliz contigo estoy!"
+    },
+    {
+     "who": "guest",
+     "en": "You kept your promise, Zibu! Yay!",
+     "es": "¡Cumpliste tu promesa, Zibu! ¡Sí!",
+     "action": "bigjump",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who did Zibu and Lila meet in the garden?",
+     "es": "¿A quién conocieron Zibu y Lila en el jardín?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Mimi the mouse!",
+     "es": "¡A la ratoncita Mimi!",
+     "show": {
+      "en": "Mimi",
+      "es": "Mimi",
+      "color": "#FF69B4"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What did Mimi want to find today?",
+     "es": "¿Qué quería encontrar Mimi hoy?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Shiny stars!",
+     "es": "¡Estrellas brillantes!",
+     "show": {
+      "en": "Stars",
+      "es": "Estrellas",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Where did Zibu promise to meet Mimi?",
+     "es": "¿Dónde prometió Zibu encontrarse con Mimi?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "At the hill!",
+     "es": "¡En la colina!",
+     "show": {
+      "en": "The Hill",
+      "es": "La colina",
+      "color": "#32CD32"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's count how many stars we gathered!",
+     "es": "¡Vamos a contar cuántas estrellas juntamos!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Count to five on your fingers with us!",
+     "es": "¡Cuenten hasta cinco con sus dedos!"
+    },
+    {
+     "who": "zibu",
+     "en": "One, two, three, four, five!",
+     "es": "¡Uno, dos, tres, cuatro, cinco!",
+     "action": "jump",
+     "show": {
+      "en": "1, 2, 3, 4, 5",
+      "es": "1, 2, 3, 4, 5",
+      "color": "#FFA500"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Great counting, friends!",
+     "es": "¡Qué bien cuentan, amigos!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "What did Zibu almost look for in the forest?",
+     "es": "¿Qué casi busca Zibu en el bosque?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Fun toys!",
+     "es": "¡Juguetes divertidos!",
+     "show": {
+      "en": "Toys",
+      "es": "Juguetes",
+      "color": "#1E90FF"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Did Zibu remember his promise to Mimi?",
+     "es": "¿Zibu recordó su promesa a Mimi?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Yes! He kept his promise!",
+     "es": "¡Sí! ¡Él cumplió su promesa!",
+     "show": {
+      "en": "Yes!",
+      "es": "¡Sí!",
+      "color": "#32CD32"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Keeping your promises shows your friends that they can trust you.",
+     "es": "Cumplir tus promesas les demuestra a tus amigos que pueden confiar en ti."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "action": "jump",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Twirl like a little mouse!",
+     "es": "¡Giren como un ratoncito!",
+     "action": "spin",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós!",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep059-zibu-star-promise"
+}
