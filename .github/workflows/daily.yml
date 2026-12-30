@@ -102,7 +102,7 @@ jobs:
         run: |
           git pull -q || true
           pip install pillow
-          python scripts/ai_thumb.py "stories/$EP.json" || true
+          ZIBU_LANGS=es python scripts/ai_thumb.py "stories/$EP.json" || true
       - uses: actions/upload-artifact@v4
         if: steps.pick.outputs.episode != ''
         with:
@@ -122,7 +122,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        lang: [en, es, pt]
+        # 2026-12-30: solo espanol. EN y PT ya casi no recibian impresiones (~120 por video) y se pararon a
+        # peticion del usuario; los canales y sus videos siguen como estan. Para volver: [en, es, pt]
+        lang: [es]
     env:
       EP: ${{ needs.story.outputs.episode }}
     steps:

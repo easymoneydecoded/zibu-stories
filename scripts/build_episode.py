@@ -77,6 +77,9 @@ LANGS = ("en", "es", "pt")
 # ZIBU_INTRO=full vuelve a la sintonia completa.
 FULL_INTRO = os.getenv("ZIBU_INTRO", "").lower() == "full"
 TITLE_SECS = 3.2
+# 2026-12-30: SIN cartel de titulo por defecto. La mitad del publico se iba hacia el segundo 30; del gancho se pasa
+# directamente a la historia, sin corte. ZIBU_TITULO=1 lo recupera (los recopilatorios lo usan para separar cuentos).
+CON_TITULO = os.getenv("ZIBU_TITULO", "") == "1" or FULL_INTRO
 MIN_TOTAL = 8 * 60 + 5   # YouTube permite anuncios a mitad del video desde 8 min
 MAX_PAD = 75             # lo que se puede alargar la fiesta final para llegar al minimo
 
@@ -276,6 +279,8 @@ def main(story_path: str, lang: str, motor: str = "kokoro", short: bool = False)
     if SUSCRIBIR and not short:   # justo antes de la fiesta final (que ya acaba con "Bye-bye!"); si no hay fiesta, al final
         i = next((j for j, x in enumerate(escenas) if x.get("type") == "dance"), len(escenas))
         escenas.insert(i, suscribir(escenas[min(i, len(escenas) - 1)]))
+    if not CON_TITULO and not short:
+        escenas = [x for x in escenas if x.get("type") != "title"]
     for si, sc in enumerate(escenas):
         start = t
         if sc.get("type") == "song" and amigos:
@@ -288,7 +293,8 @@ def main(story_path: str, lang: str, motor: str = "kokoro", short: bool = False)
                  "pt": "Vamos cantar a nossa música da amizade! Cante com a gente!"}]}
         song = sc.get("type") == "song"
         # el gancho y el titulo entran rapido: los primeros segundos deciden si el nino se queda
-        t += 2 * BAR if song else (0.3 if si == 0 or sc.get("type") == "title" else lead)
+        rapido = si == 0 or sc.get("type") == "title" or (si == 1 and escenas[0].get("type") == "hook")
+        t += 2 * BAR if song else (0.3 if rapido else lead)
         lines = []
         tema = None  # cancion fija que suena en esta escena
         intro, baile = cancion("intro", lang), cancion("dance", lang)

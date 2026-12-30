@@ -400,7 +400,7 @@ def generate(story_path: str) -> Path | None:
     ref = ref_v2(story) if story.get("style") == "v2" else BASE / "public" / "ref" / f"cast-{guest}.png"
     if ref.exists() and (hecho := openai(story, ref)):
         if os.getenv("AI_THUMB_TEXT", "1") == "1":
-            texted(story, hecho)
+            texted(story, hecho, langs=tuple(os.getenv("ZIBU_LANGS", "es,pt,en").split(",")))
         return hecho
     k = key()
     if not k:

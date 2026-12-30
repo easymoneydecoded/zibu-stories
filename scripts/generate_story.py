@@ -219,6 +219,19 @@ def validar(s: dict) -> list[str]:
                     e.append(f"{lw}: move no valido")
             if "show" in ln and not (isinstance(ln["show"], dict) and ln["show"].get("en") and ln["show"].get("es")):
                 e.append(f"{lw}: show debe tener en y es")
+    # 2026-12-30: el primer minuto decide si YouTube sigue ensenando el video. Tras el gancho se entra directamente
+    # en la historia (ya no hay cartel de titulo): la primera escena no puede empezar describiendo el dia.
+    primera = next((x for x in sc if x.get("type", "story") == "story"), None)
+    if primera and primera.get("lines"):
+        ini = primera["lines"][:3]
+        lento = re.compile(r"\b(once upon|one (sunny|bright|beautiful|lovely|fine) (day|morning)|it was a|beautiful (day|morning)|"
+                           r"sunny (day|morning)|lovely (day|morning)|era un|habia una vez|había una vez|un dia|un día)\b", re.I)
+        if lento.search(ini[0].get("en", "") + " " + ini[0].get("es", "")):
+            e.append(f"escena {sc.index(primera)} ({primera.get('id')}): la primera frase describe el dia o la escena; "
+                     "tiene que empezar EN MEDIO DE LA ACCION (algo pasa ya o alguien grita/pregunta algo)")
+        if all(ln.get("who") == "narrator" for ln in ini):
+            e.append(f"escena {sc.index(primera)} ({primera.get('id')}): en las 3 primeras frases tiene que hablar un "
+                     "personaje (zibu, lila o el invitado), no solo la narradora")
     if total < 115:
         e.append(f"demasiado corto: {total} frases (minimo 115) para llegar a 8 minutos")
     return e[:25]
@@ -297,6 +310,13 @@ Return ONLY JSON:
 Use at least 3 different bg values."""
 
 
+PRIMERA = """IMPORTANT for story scene 1: the video goes straight from the short hook into this scene (there is no
+title card), and most children leave in the first 30 seconds. So scene 1 starts IN THE MIDDLE OF THE ACTION: the
+first line is something happening right now or a character shouting/asking something (never "It was a beautiful
+day...", "Once upon a time" or a description of the place), and a character (not the narrator) speaks within the
+first 2 lines. Keep the narrator's lines in this scene very short."""
+
+
 def prompt_escenas(plan: dict, idx: list[int], previas: list[dict], ejemplo: str) -> str:
     resumen = [{"n": i + 1, **{k: s[k] for k in ("id", "bg", "time", "cast", "summary")}} for i, s in enumerate(plan["story"])]
     final = previas[-1]["lines"][-3:] if previas else []
@@ -307,6 +327,7 @@ STORY SCENES: {json.dumps(resumen, ensure_ascii=False)}
 The previous scene ended with: {json.dumps(final, ensure_ascii=False)}
 
 Write story scenes number {", ".join(str(i + 1) for i in idx)} in full, 12 to 16 lines each.
+{PRIMERA if 0 in idx else ""}
 {formato(plan["object"])}
 
 EXAMPLE scene from a previous episode: {ejemplo}

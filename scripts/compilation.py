@@ -52,6 +52,17 @@ def apuntar(entry: dict) -> None:
 TITULO_IA = {"es": ["¡1 HORA", "DE CUENTOS!"], "pt": ["1 HORA DE", "HISTÓRIAS!"], "en": ["1 HOUR OF", "STORIES!"]}
 
 
+def horas(minutes: int) -> int:
+    """Horas enteras que se pueden prometer en el titulo (1 h 55 min ya cuenta como 2)."""
+    return (minutes + 5) // 60
+
+
+def a_horas(texto: str, h: int) -> str:
+    for a, b in (("1 Hora", f"{h} Horas"), ("1 HORA", f"{h} HORAS"), ("1 Hour", f"{h} Hours"), ("1 HOUR", f"{h} HOURS")):
+        texto = texto.replace(a, b)
+    return texto
+
+
 def ai_thumbnail(lang: str, eps: list[str], minutes: int, dest: Path) -> bool:
     """Miniatura con IA: Zibu, Lila y los invitados de los cuentos juntos de fiesta + '1 HORA DE CUENTOS' dibujado por
     la IA y comprobado por Gemini (como las miniaturas de los episodios). False si no se pudo."""
@@ -88,6 +99,8 @@ def ai_thumbnail(lang: str, eps: list[str], minutes: int, dest: Path) -> bool:
     th = round(w * 9 / 16)
     base = img.crop((0, (h - th) // 2, w, (h - th) // 2 + th)).resize((1280, 720), Image.LANCZOS)
     lines = TITULO_IA[lang] if minutes >= 55 else [f"{minutes} MIN", TITULO_IA[lang][1]]
+    if horas(minutes) >= 2:
+        lines = [a_horas(lines[0], horas(minutes)), lines[1]]
     for _ in range(3):
         t = A.openai_title(lines)
         if not t:
@@ -198,6 +211,8 @@ def thumbnail(lang: str, pngs: list[Path], minutes: int, dest: Path) -> None:
 
     t = TXT[lang]
     badge = t["badge"] if minutes >= 55 else f"{minutes} MIN"
+    if horas(minutes) >= 2:
+        badge = a_horas(badge, horas(minutes))
     cx, cy, r = W // 2, H // 2, 205
     d.ellipse((cx - r, cy - r, cx + r, cy + r), fill="#ff5d8f", outline="white", width=14)
     for text, size, dy in ((badge, 112, -48), (t["line"], 46, 62)):
@@ -237,6 +252,8 @@ def join(lang: str) -> None:
     title = tx["title"].format(n=n)
     if minutes < 55:   # el titulo promete una hora: si no llega, se dice cuanto dura
         title = title.replace("1 Hora", f"{minutes} Minutos").replace("1 Hour", f"{minutes} Minutes")
+    elif horas(minutes) >= 2:   # el del domingo (12 cuentos): "2 Horas de Zibu..."
+        title = a_horas(title, horas(minutes))
     if len(title) > 100:
         title = title[:99].rsplit(" ", 1)[0] + "…"
     desc = "\n".join([tx["intro"].format(n=n), *caps, "", tx["end"]])
