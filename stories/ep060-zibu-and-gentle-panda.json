@@ -1,0 +1,1304 @@
+{
+ "slug": "zibu-and-gentle-panda",
+ "title": {
+  "en": "Zibu and the Gentle Panda",
+  "es": "Zibu y el Panda Amable"
+ },
+ "lesson": {
+  "en": "Be quiet and gentle around animals so they feel safe and happy.",
+  "es": "Sé tranquilo y amable con los animales para que se sientan seguros y felices."
+ },
+ "guest": {
+  "species": "panda",
+  "name": {
+   "en": "Bao",
+   "es": "Bao"
+  }
+ },
+ "thumb": {
+  "en": [
+   "BAO THE PANDA",
+   "IS SO SURPRISED!"
+  ],
+  "es": [
+   "¡EL PANDA BAO",
+   "ESTÁ ASUSTADO!"
+  ],
+  "scene": 2
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Gentle Panda 🐼 Be Gentle with Animals | Zibu and Friends",
+   "description": "Zibu meets Bao the panda, who has a tasty yellow banana! 🍌\nWhen Zibu runs up loudly, Bao gets scared and surprised.\nCan Zibu learn how to move softly and speak gently to make his new friend feel happy?\nWatch Zibu learn about emotions and how to be kind to animals!\nPerfect for toddlers and preschoolers aged 2 to 6. ❤️\n\n#ZibuAndFriends #BeGentle #LearningEmotions #PreschoolLearning #ToddlerCartoons",
+   "tags": [
+    "zibu and friends",
+    "gentle with animals",
+    "panda cartoon",
+    "learning emotions",
+    "happy sad surprised",
+    "toddler cartoon",
+    "preschool learning",
+    "kids animation",
+    "kindness for kids",
+    "banana story",
+    "cartoons for toddlers",
+    "social emotional learning"
+   ]
+  },
+  "es": {
+   "title": "Zibu y el Panda Amable 🐼 Sé Amable con los Animales | Zibu y sus Amigos",
+   "description": "¡Zibu conoce a Bao el panda, quien tiene una rica banana amarilla! 🍌\nCuando Zibu corre ruidosamente, Bao se asusta y se sorprende.\n¿Podrá Zibu aprender a caminar despacio y hablar suavemente para que su amigo se sienta feliz?\n¡Acompaña a Zibu a aprender sobre las emociones y ser amable con los animales!\nIdeal para niños de 2 a 6 años. ❤️\n\n#ZibuYSusAmigos #SerAmable #AprenderEmociones #EducacionPreescolar #CaricaturasParaNiños",
+   "tags": [
+    "zibu y sus amigos",
+    "ser amable con los animales",
+    "caricatura de panda",
+    "aprender emociones",
+    "feliz triste sorprendido",
+    "videos para niños",
+    "educacion preescolar",
+    "animacion infantil",
+    "valores para niños",
+    "historia de banana",
+    "caricaturas infantiles",
+    "aprendizaje socioemocional"
+   ]
+  }
+ },
+ "object": "banana",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Bao the panda is so surprised!",
+     "es": "¡El panda Bao se asustó mucho!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help Zibu be gentle?",
+     "es": "¿Nos ayudas a ser amables?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's help our panda friend!",
+     "es": "¡Ayudemos a nuestro amigo panda!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.82,
+     "y": 0.6
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Gentle Panda!",
+     "es": "¡Zibu y el Panda Amable!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "panda-appears",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.82,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "One sunny day in the green forest, someone new came to visit!",
+     "es": "¡Un día soleado en el bosque verde, alguien nuevo vino de visita!"
+    },
+    {
+     "who": "narrator",
+     "en": "Look! It's Bao the panda, holding a yummy yellow banana!",
+     "es": "¡Miren! ¡Es Bao el panda, sosteniendo un delicioso plátano amarillo!"
+    },
+    {
+     "who": "guest",
+     "en": "Mmm... yum, yum! What a sweet banana!",
+     "es": "Mmm... ¡qué rico! ¡Qué plátano tan dulce!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh! Look, look, look!",
+     "es": "¡Oh! ¡Miren, miren, miren!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu saw the cute panda and was so excited!",
+     "es": "¡Zibu vio al lindo panda y se emocionó mucho!"
+    },
+    {
+     "who": "zibu",
+     "en": "HELLO PANDA! I'M ZIBU!",
+     "es": "¡HOLA PANDA! ¡SOY ZIBU!",
+     "mood": "happy",
+     "action": "bigjump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu ran very fast and shouted super loudly!",
+     "es": "¡Zibu corrió muy rápido y gritó súper fuerte!"
+    },
+    {
+     "who": "guest",
+     "en": "Oh! Eek!",
+     "es": "¡Oh! ¡Uy!",
+     "mood": "scared",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh dear! The loud voice scared little Bao!",
+     "es": "¡Oh, vaya! ¡La voz fuerte asustó al pequeño Bao!"
+    },
+    {
+     "who": "guest",
+     "en": "Oh... scared...",
+     "es": "Oh... qué susto...",
+     "mood": "scared",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.85
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Bao hid right behind his banana.",
+     "es": "Bao se escondió detrás de su plátano."
+    },
+    {
+     "who": "zibu",
+     "en": "Huh? Where are you going, Panda?",
+     "es": "¡Eh! ¿A dónde vas, Panda?",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Squeak...",
+     "es": "Chirip...",
+     "mood": "scared"
+    }
+   ]
+  },
+  {
+   "id": "loud-try",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.6
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.87,
+     "y": 0.6,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu still wanted to make friends with Bao.",
+     "es": "Zibu todavía quería hacerse amigo de Bao."
+    },
+    {
+     "who": "zibu",
+     "en": "Hey! Look at me! Let's play!",
+     "es": "¡Oye! ¡Mírame! ¡Vamos a jugar!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu waved his arms loudly and jumped up and down.",
+     "es": "Zibu agitó sus brazos con fuerza y saltó arriba y abajo."
+    },
+    {
+     "who": "zibu",
+     "en": "HELLO! BANANA!",
+     "es": "¡HOLA! ¡PLÁTANO!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "guest",
+     "en": "Oh... no, no...",
+     "es": "Oh... no, no...",
+     "mood": "sad",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.95
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Bao looked very sad and stepped further away.",
+     "es": "Bao se veía muy triste y se alejó aún más."
+    },
+    {
+     "who": "zibu",
+     "en": "Oh... why are you hiding, Bao?",
+     "es": "Oh... ¿por qué te escondes, Bao?",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Too loud... too fast...",
+     "es": "Muy fuerte... muy rápido...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Bao was feeling uncomfortable with all the noise.",
+     "es": "Bao se sentía incómodo con tanto ruido."
+    },
+    {
+     "who": "zibu",
+     "en": "Oh dear... My big shouts made Bao sad.",
+     "es": "Oh, vaya... Mis gritos fuertes pusieron triste a Bao.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu stopped waving and sat down quietly.",
+     "es": "Zibu dejó de agitar los brazos y se sentó en silencio."
+    },
+    {
+     "who": "zibu",
+     "en": "I am sorry, Bao... I just wanted to play.",
+     "es": "Lo siento, Bao... Solo quería jugar.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "How can Zibu show Bao that he wants to be gentle?",
+     "es": "¿Cómo puede Zibu mostrarle a Bao que quiere ser amable?"
+    }
+   ]
+  },
+  {
+   "id": "learning-soft-steps",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.6,
+     "y": 0.5,
+     "at": 5,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu went to the garden to ask Lila for help.",
+     "es": "Zibu fue al jardín para pedirle ayuda a Lila."
+    },
+    {
+     "who": "zibu",
+     "en": "Lila! Bao ran away... I was too loud!",
+     "es": "¡Lila! Bao huyó... ¡Fui muy ruidoso!",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Oh, Zibu... Little pandas need soft sounds and gentle movements.",
+     "es": "Oh, Zibu... Los osos panda necesitan sonidos suaves y movimientos lentos.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Soft sounds? Like a whisper?",
+     "es": "¿Sonidos suaves? ¿Como un susurro?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! And slow, quiet steps.",
+     "es": "¡Sí! Y pasos lentos y silenciosos."
+    },
+    {
+     "who": "narrator",
+     "en": "Lila picked up a sweet yellow banana to show Zibu.",
+     "es": "Lila tomó un dulce plátano amarillo para mostrárselo a Zibu."
+    },
+    {
+     "who": "lila",
+     "en": "Hold the banana gently... like this!",
+     "es": "¡Sostén el plátano con cuidado... así!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu took the banana softly and tried to practice.",
+     "es": "Zibu tomó el plátano suavemente e intentó practicar.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Tip... toe... tip... toe...",
+     "es": "Pasito... a... pasito... pasito... a... pasito...",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.48
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Great job, Zibu! You are so soft and calm now!",
+     "es": "¡Buen trabajo, Zibu! ¡Ahora eres muy suave y tranquilo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Shh... quiet steps for Bao!",
+     "es": "Shh... ¡pasos silenciosos para Bao!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu was learning how to be very gentle!",
+     "es": "¡Zibu estaba aprendiendo a ser muy amable!"
+    },
+    {
+     "who": "lila",
+     "en": "Now let's think about how Bao feels inside.",
+     "es": "Ahora pensemos en cómo se siente Bao por dentro.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "emotions-on-screen",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.4
+    },
+    {
+     "who": "lila",
+     "x": 0.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lila showed Zibu big colorful words on screen.",
+     "es": "Lila le mostró a Zibu grandes palabras de colores en la pantalla."
+    },
+    {
+     "who": "lila",
+     "en": "Look, Zibu! When you shouted, Bao felt like this!",
+     "es": "¡Mira, Zibu! Cuando gritaste, ¡Bao se sintió así!"
+    },
+    {
+     "who": "narrator",
+     "en": "The first big word appeared bright and blue!",
+     "es": "¡La primera gran palabra apareció brillante y azul!",
+     "show": {
+      "en": "SURPRISED",
+      "es": "SORPRENDIDO",
+      "color": "#0099FF"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "SURPRISED! Yes... Bao jumped when I yelled hello!",
+     "es": "¡SORPRENDIDO! Sí... ¡Bao saltó cuando le grité hola!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "And then... how did Bao feel when he hid?",
+     "es": "Y después... ¿cómo se sintió Bao cuando se escondió?"
+    },
+    {
+     "who": "narrator",
+     "en": "Another word shined softly on screen.",
+     "es": "Otra palabra brilló suavemente en la pantalla.",
+     "show": {
+      "en": "SAD",
+      "es": "TRISTE",
+      "color": "#9933FF"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "SAD... Oh, poor Bao felt sad because I was too fast.",
+     "es": "TRISTE... Oh, el pobre Bao se sintió triste porque fui muy rápido.",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "But we can make him feel a new feeling now!",
+     "es": "¡Pero ahora podemos hacer que sienta un nuevo sentimiento!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "A big, warm yellow word appeared!",
+     "es": "¡Apareció una gran palabra de color amarillo cálido!",
+     "show": {
+      "en": "HAPPY",
+      "es": "FELIZ",
+      "color": "#FFCC00"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "HAPPY! Yes! I want Bao to feel happy!",
+     "es": "¡FELIZ! ¡Sí! ¡Quiero que Bao se sienta feliz!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Soft steps and sweet words will bring a smile to Bao!",
+     "es": "¡Pasos suaves y palabras dulces le sacarán una sonrisa a Bao!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I am ready! I will be very, very gentle!",
+     "es": "¡Estoy listo! ¡Seré muy, muy amable!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Off went Zibu and Lila to find Bao on the hill!",
+     "es": "¡Zibu y Lila fueron a buscar a Bao a la colina!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 1.2
+      },
+      {
+       "who": "lila",
+       "to": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gentle-approach",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": -0.2
+    },
+    {
+     "who": "lila",
+     "x": -0.1
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.48,
+     "y": 0.7,
+     "at": 5,
+     "until": 12
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Up on the green hill, Bao was sitting quietly.",
+     "es": "En la verde colina, Bao estaba sentado en silencio."
+    },
+    {
+     "who": "guest",
+     "en": "Shhh... quiet hill...",
+     "es": "Shhh... colina tranquila...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila arrived, walking very, very softly.",
+     "es": "Zibu y Lila llegaron, caminando muy, muy suavemente.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.25
+      },
+      {
+       "who": "lila",
+       "to": 0.1
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "There he is! Remember, Zibu... gentle movements.",
+     "es": "¡Ahí está! Recuerda, Zibu... movimientos suaves.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Gentle and calm... soft steps...",
+     "es": "Tranquilo y suave... pasos blanditos...",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu held out a sweet yellow banana.",
+     "es": "Zibu mostró un dulce plátano amarillo."
+    },
+    {
+     "who": "zibu",
+     "en": "Hello, Bao... look what I brought for you.",
+     "es": "Hola, Bao... mira lo que traje para ti.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Oh? A banana? You are... so quiet today.",
+     "es": "¿Oh? ¿Un plátano? Estás... muy tranquilo hoy.",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu placed the banana gently on the grass.",
+     "es": "Zibu puso el plátano suavemente en el pasto."
+    },
+    {
+     "who": "zibu",
+     "en": "Here it is, soft and sweet... just for you.",
+     "es": "Aquí está, suave y dulce... solo para ti.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "See? Soft steps make animals feel safe!",
+     "es": "¡¿Ves?! ¡Los pasos suaves hacen que los animales se sientan seguros!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you... you are very kind.",
+     "es": "Gracias... eres muy amable.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Bao smiled a warm smile! He felt safe.",
+     "es": "¡Bao sonrió con calidez! Se sentía seguro."
+    }
+   ]
+  },
+  {
+   "id": "happy-panda",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.45
+    },
+    {
+     "who": "lila",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.6,
+     "y": 0.75,
+     "at": 0,
+     "until": 13
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Bao took a quiet step forward.",
+     "es": "Bao dio un paso silencioso hacia adelante.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.62
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Mmm! The sweet banana smells so good!",
+     "es": "¡Mmm! ¡El dulce plátano huele tan bien!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Bao picked up the banana and looked at Zibu.",
+     "es": "Bao tomó el plátano y miró a Zibu."
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Bao is happy!",
+     "es": "¡Súper! ¡Bao está feliz!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Shhh... gentle happy dance, Zibu!",
+     "es": "Shhh... ¡un baile feliz y suave, Zibu!",
+     "mood": "laugh"
+    },
+    {
+     "who": "zibu",
+     "en": "Oops! Tee-hee... a soft little jump!",
+     "es": "¡Ups! Je, je... ¡un saltito suave!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Would you like to share this banana with me?",
+     "es": "¿Quieren compartir este plátano conmigo?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Really? Thank you, Bao!",
+     "es": "¿De verdad? ¡Gracias, Bao!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Sharing makes snacks taste even better!",
+     "es": "¡Compartir hace que los bocadillos sepan aún mejor!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Bao shared the sweet banana with his friends.",
+     "es": "Bao compartió el dulce plátano con sus amigos."
+    },
+    {
+     "who": "guest",
+     "en": "One piece for Zibu... one for Lila... and one for me!",
+     "es": "¡Un pedazo para Zibu... uno para Lila... y uno para mí!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Mmm! Yum, yum! Delicious!",
+     "es": "¡Mmm! ¡Ñam, ñam! ¡Delicioso!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Thank you for sharing, friend Bao!",
+     "es": "¡Gracias por compartir, amigo Bao!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Everyone enjoyed a quiet, happy snack on the hill.",
+     "es": "Todos disfrutaron de un bocadillo tranquilo y feliz en la colina."
+    }
+   ]
+  },
+  {
+   "id": "sweet-lesson",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "lila",
+     "x": 0.2
+    },
+    {
+     "who": "zibu",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.7
+    }
+   ],
+   "props": [
+    {
+     "what": "banana",
+     "x": 0.72,
+     "y": 0.65,
+     "at": 1,
+     "until": 10
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun began to set over the garden. It was a lovely, quiet evening.",
+     "es": "El sol comenzó a ponerse sobre el jardín. Era una tarde hermosa y tranquila."
+    },
+    {
+     "who": "zibu",
+     "en": "Look at the pretty sky! Everything is so calm.",
+     "es": "¡Miren el cielo tan bonito! Todo está muy tranquilo.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Friend Bao looks very happy now too!",
+     "es": "¡El amigo Bao también se ve muy feliz ahora!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Soft steps... soft sounds... safe!",
+     "es": "¡Pasitos suaves... sonidos suaves... seguro!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu learned a very sweet lesson today.",
+     "es": "Zibu aprendió una lección muy dulce hoy."
+    },
+    {
+     "who": "zibu",
+     "en": "When we are quiet and gentle with animals...",
+     "es": "Cuando somos tranquilos y amables con los animales...",
+     "mood": "happy",
+     "show": {
+      "en": "GENTLE",
+      "es": "AMABLE",
+      "color": "#FFB74D"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "...they feel safe and happy with us!",
+     "es": "...¡se sienten seguros y felices con nosotros!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "That is right! Quiet sounds make animals feel safe.",
+     "es": "¡Así es! Los sonidos tranquilos hacen que los animales se sientan seguros."
+    },
+    {
+     "who": "guest",
+     "en": "Bao feels very safe with Zibu and Lila!",
+     "es": "¡Bao se siente muy seguro con Zibu y Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Bao stepped forward very softly to give Zibu a hug.",
+     "es": "Bao se acercó muy despacito para darle un abrazo a Zibu.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.52
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Aww... thank you for the soft panda hug, Bao!",
+     "es": "¡Aaw... gracias por el abrazo suave de panda, Bao!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "We love you, gentle panda!",
+     "es": "¡Te queremos, panda amable!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Love you too, sweet friends!",
+     "es": "¡También los quiero, dulces amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember to be gentle and quiet with your animal friends. Bye-bye!",
+     "es": "Recuerden ser amables y tranquilos con sus amigos animales. ¡Adiós!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Soft steps, quiet sound,",
+     "es": "Pasos suaves, sin hablar,"
+    },
+    {
+     "who": "narrator",
+     "en": "When our friends are all around!",
+     "es": "para juntos disfrutar."
+    },
+    {
+     "who": "narrator",
+     "en": "Gentle hands, soft and kind,",
+     "es": "Mucho amor, tranquilidad,"
+    },
+    {
+     "who": "narrator",
+     "en": "Happy feelings we will find!",
+     "es": "y una gran amistad."
+    },
+    {
+     "who": "zibu",
+     "en": "I will walk on quiet toes,",
+     "es": "Caminaré sin hacer ruido,",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Where the gentle panda goes.",
+     "es": "donde esté mi buen amigo.",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Softly sharing yummy food,",
+     "es": "Compartiendo la banana,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Putting Panda in a good mood!",
+     "es": "con cariño en la mañana.",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Soft steps, quiet sound,",
+     "es": "Pasos suaves, sin hablar,"
+    },
+    {
+     "who": "narrator",
+     "en": "When our friends are all around!",
+     "es": "para juntos disfrutar."
+    },
+    {
+     "who": "narrator",
+     "en": "Gentle hands, soft and kind,",
+     "es": "Mucho amor, tranquilidad,"
+    },
+    {
+     "who": "narrator",
+     "en": "Happy feelings we will find!",
+     "es": "y una gran amistad."
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "bigjump",
+     "mood": "laugh"
+    },
+    {
+     "who": "narrator",
+     "en": "Soft steps, quiet sound,",
+     "es": "Pasos suaves, sin hablar,"
+    },
+    {
+     "who": "narrator",
+     "en": "When our friends are all around!",
+     "es": "para juntos disfrutar."
+    },
+    {
+     "who": "narrator",
+     "en": "Gentle hands, soft and kind,",
+     "es": "Mucho amor, tranquilidad,"
+    },
+    {
+     "who": "narrator",
+     "en": "Happy feelings we will find!",
+     "es": "y una gran amistad."
+    },
+    {
+     "who": "zibu",
+     "en": "I will walk on quiet toes,",
+     "es": "Caminaré sin hacer ruido,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Where the gentle panda goes.",
+     "es": "donde esté mi buen amigo.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Softly sharing yummy food,",
+     "es": "Compartiendo la banana,",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Putting Panda in a good mood!",
+     "es": "con cariño en la mañana.",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Soft steps, quiet sound,",
+     "es": "Pasos suaves, sin hablar,"
+    },
+    {
+     "who": "narrator",
+     "en": "When our friends are all around!",
+     "es": "para juntos disfrutar."
+    },
+    {
+     "who": "narrator",
+     "en": "Gentle hands, soft and kind,",
+     "es": "Mucho amor, tranquilidad,"
+    },
+    {
+     "who": "narrator",
+     "en": "Happy feelings we will find!",
+     "es": "y una gran amistad."
+    },
+    {
+     "who": "guest",
+     "en": "Mmm! Gentle friends make me happy!",
+     "es": "¡Mmm! ¡Los amigos suaves me hacen feliz!",
+     "action": "jump",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who came to visit the forest today?",
+     "es": "¿Quién vino a visitar el bosque hoy?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Bao the panda!",
+     "es": "¡Bao el panda!",
+     "show": {
+      "en": "BAO THE PANDA",
+      "es": "BAO EL PANDA",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How did Bao feel when Zibu was too loud?",
+     "es": "¿Cómo se sintió Bao cuando Zibu habló muy fuerte?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "He felt scared and sad!",
+     "es": "¡Se sintió asustado y triste!",
+     "show": {
+      "en": "SAD",
+      "es": "TRISTE",
+      "color": "#9013FE"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What sweet fruit did Zibu give to Bao?",
+     "es": "¿Qué fruta dulce le dio Zibu a Bao?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "A sweet banana!",
+     "es": "¡Una dulce banana!",
+     "show": {
+      "en": "BANANA",
+      "es": "BANANA",
+      "color": "#F5A623"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How did Zibu walk so Bao felt safe?",
+     "es": "¿Cómo caminó Zibu para que Bao se sintiera seguro?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "With gentle, quiet steps!",
+     "es": "¡Con pasos suaves y tranquilos!",
+     "show": {
+      "en": "GENTLE STEPS",
+      "es": "PASOS SUAVES",
+      "color": "#7ED321"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How did Bao feel at the end?",
+     "es": "¿Cómo se sintió Bao al final?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Very happy!",
+     "es": "¡Muy feliz!",
+     "show": {
+      "en": "HAPPY",
+      "es": "FELIZ",
+      "color": "#F8E71C"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's practice soft steps together!",
+     "es": "¡Practiquemos pasos suaves juntos!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Tip-toe, tip-toe... so gentle!",
+     "es": "De puntitas, de puntitas... ¡muy suave!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Quiet like a little mouse... shhh!",
+     "es": "Calladitos como un ratoncito... ¡shhh!",
+     "mood": "laugh"
+    },
+    {
+     "who": "lila",
+     "en": "Great job, friends!",
+     "es": "¡Buen trabajo, amigos!",
+     "action": "bigjump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember: Be quiet and gentle around animals so they feel safe and happy.",
+     "es": "Recuerden: Sé tranquilo y amable con los animales para que se sientan seguros y felices."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "action": "spin",
+     "mood": "happy",
+     "pause": 14
+    },
+    {
+     "who": "lila",
+     "en": "Soft and gentle dance steps for everyone!",
+     "es": "¡Pasos de baile suaves y tranquilos para todos!",
+     "action": "jump",
+     "mood": "happy",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "action": "wave",
+     "mood": "happy",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep060-zibu-and-gentle-panda"
+}
