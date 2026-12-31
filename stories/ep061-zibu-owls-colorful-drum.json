@@ -1,0 +1,1448 @@
+{
+ "slug": "zibu-owls-colorful-drum",
+ "title": {
+  "en": "Zibu and the Owl's Fun Drum",
+  "es": "Zibu y el tambor divertido del búho"
+ },
+ "lesson": {
+  "en": "Games are much more fun when everyone gets to play together!",
+  "es": "¡Los juegos son más divertidos cuando todos juegan juntos!"
+ },
+ "guest": {
+  "species": "owl",
+  "name": {
+   "en": "Ollie Owl",
+   "es": "El búho Ollie"
+  }
+ },
+ "thumb": {
+  "en": [
+   "OLLIE WANTS TO",
+   "PLAY TOO!"
+  ],
+  "es": [
+   "¡OLLIE TAMBIÉN",
+   "QUIERE JUGAR!"
+  ],
+  "scene": 5
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Owl's Fun Drum 🥁 Learn Colors Red, Blue, Yellow, Green!",
+   "description": "Zibu and Lila find a colorful toy drum in the garden! 🥁 Ollie Owl wants to join the fun, but he feels left out. Zibu and Lila learn how to share the drum so everyone can play together! 🌟 Toddlers learn colors (Red, Blue, Yellow, Green) and the importance of including every friend. Perfect for toddlers aged 2-6! ❤️💙💛💚\n\n#ZibuAndFriends #LearnColors #KidsCartoons #SocialSkillsForKids #PreschoolLearning",
+   "tags": [
+    "zibu and friends",
+    "learn colors for kids",
+    "red blue yellow green",
+    "sharing for toddlers",
+    "including others",
+    "toy drum cartoon",
+    "preschool colors song",
+    "animated stories for toddlers",
+    "owl cartoon for kids",
+    "early childhood education"
+   ]
+  },
+  "es": {
+   "title": "Zibu y el tambor del búho 🥁 ¡Aprende los colores rojo, azul, amarillo y verde!",
+   "description": "¡Zibu y Lila encuentran un tambor de juguete en el jardín! 🥁 El búho Ollie quiere jugar, pero se siente solo. ¡Zibu y Lila aprenden a compartir el tambor para que todos jueguen juntos! 🌟 Los niños aprenden los colores (Rojo, Azul, Amarillo, Verde) y la importancia de incluir a todos los amigos. ¡Ideal para niños de 2 a 6 años! ❤️💙💛💚\n\n#ZibuYSusAmigos #AprendeLosColores #DibujosAnimados #ValoresParaNiños #EducaciónPreescolar",
+   "tags": [
+    "zibu y sus amigos",
+    "aprender colores niños",
+    "rojo azul amarillo verde",
+    "enseñar a compartir",
+    "incluir a todos",
+    "tambor de juguete",
+    "video educativo infantil",
+    "dibujos para niños 2 a 6 años",
+    "buho animado para niños",
+    "valores preescolar"
+   ]
+  }
+ },
+ "object": "drum",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Ollie Owl is sitting all alone!",
+     "es": "¡El búho Ollie está muy solo!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help us play together?",
+     "es": "¿Nos ayudas a jugar juntos?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's tap the drum!",
+     "es": "¡Vamos a tocar el tambor!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.72
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Owl's Fun Drum!",
+     "es": "¡Zibu y el tambor divertido del búho!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "owl-finds-drum",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "guest",
+     "x": 0.5,
+     "y": 0.2
+    },
+    {
+     "who": "zibu",
+     "x": -0.15
+    },
+    {
+     "who": "lila",
+     "x": -0.25
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.72,
+     "at": 0,
+     "color": "#FF5722"
+    }
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "en": "Hoo-hoo! Look down there! What is that?",
+     "es": "¡Uhu-uhu! ¡Miren abajo! ¿Qué es eso?",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.58,
+       "toY": 0.65
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Ollie Owl landed right next to a bright toy drum!",
+     "es": "¡El búho Ollie aterrizó junto a un brillante tambor de juguete!"
+    },
+    {
+     "who": "zibu",
+     "en": "Lila, hurry! Ollie found something amazing!",
+     "es": "¡Lila, rápido! ¡Ollie encontró algo genial!",
+     "mood": "happy",
+     "action": "bigjump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.32
+      },
+      {
+       "who": "lila",
+       "to": 0.18
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "I'm coming, Zibu! Wait for me!",
+     "es": "¡Ya voy, Zibu! ¡Espérame!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.22
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Hoo-hoo! It's round and very shiny!",
+     "es": "¡Uhu-uhu! ¡Es redondo y muy brillante!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Wow! It is a toy drum!",
+     "es": "¡Guau! ¡Es un tambor de juguete!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "It has so many pretty colors!",
+     "es": "¡Tiene tantos colores bonitos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu gently tapped the drum with his little fingers.",
+     "es": "Zibu tocó el tambor suavemente con sus deditos."
+    },
+    {
+     "who": "zibu",
+     "en": "Boom, boom, boom! Listen to that!",
+     "es": "¡Bum, bum, bum! ¡Escuchen eso!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Hoo! It makes happy sounds!",
+     "es": "¡Uhu! ¡Hace sonidos alegres!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Let's bring it into the forest to play!",
+     "es": "¡Llevémoslo al bosque para jugar!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Follow me, friends!",
+     "es": "¡Sí! ¡Síganme, amigos!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.85
+      },
+      {
+       "who": "lila",
+       "to": 0.72
+      },
+      {
+       "who": "guest",
+       "to": 0.95,
+       "toY": 0.65
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Off they went, eager to make music together!",
+     "es": "¡Y se fueron, ansiosos por hacer música juntos!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "playing-without-ollie",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.38
+    },
+    {
+     "who": "lila",
+     "x": 0.6
+    },
+    {
+     "who": "guest",
+     "x": 0.85,
+     "y": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.49,
+     "y": 0.72,
+     "at": 0,
+     "anim": "bounce",
+     "color": "#FF5722"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Tap, tap, tap! I love this drum!",
+     "es": "¡Tap, tap, tap! ¡Me encanta este tambor!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu tapped a bouncy rhythm in the quiet forest.",
+     "es": "Zibu tocó un ritmo alegre en el bosque tranquilo."
+    },
+    {
+     "who": "lila",
+     "en": "My turn, my turn! Pat, pat, pat!",
+     "es": "¡Mi turno, mi turno! ¡Pat, pat, pat!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Now boom, boom, boom again!",
+     "es": "¡Sí! ¡Ahora bum, bum, bum otra vez!",
+     "mood": "laugh"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila were having so much fun tapping together.",
+     "es": "Zibu y Lila se divertían mucho tocando juntos."
+    },
+    {
+     "who": "guest",
+     "en": "Hoo... that looks like so much fun...",
+     "es": "Uhu... eso se ve muy divertido...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Ollie Owl watched quietly from the side.",
+     "es": "El búho Ollie miraba en silencio a un ladito.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.82,
+       "toY": 0.65
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Listen, Zibu! I can tap super softly! Tip, tap...",
+     "es": "¡Escucha, Zibu! ¡Puedo tocar súper suave! Tip, tap...",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "And I can tap loud! BOOM, BOOM!",
+     "es": "¡Y yo puedo tocar fuerte! ¡BUM, BUM!",
+     "mood": "laugh",
+     "action": "bigjump"
+    },
+    {
+     "who": "guest",
+     "en": "Can I... maybe try tapping too?",
+     "es": "¿Puedo... tal vez intentar tocar yo también?",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "The friends were making so much noise, they did not hear Ollie.",
+     "es": "Los amigos hacían tanto ruido que no escucharon a Ollie."
+    },
+    {
+     "who": "zibu",
+     "en": "Wheee! This is the best game ever, Lila!",
+     "es": "¡Yujuuu! ¡Este es el mejor juego, Lila!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Oh... they forgot about me...",
+     "es": "Ay... se olvidaron de mí...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Poor Ollie hopped back, feeling all alone.",
+     "es": "El pobre Ollie dio un saltito hacia atrás, sintiéndose muy solo.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.9,
+       "toY": 0.65
+      }
+     ],
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "ollie-feels-left-out",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.52
+    },
+    {
+     "who": "guest",
+     "x": 0.85,
+     "y": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.44,
+     "y": 0.75,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "In the forest, Zibu tapped the drum faster and faster.",
+     "es": "En el bosque, Zibu tocaba el tambor cada vez más rápido."
+    },
+    {
+     "who": "zibu",
+     "en": "Boom-boom-boom! Listen to this, Lila!",
+     "es": "¡Bum-bum-bum! ¡Escucha esto, Lila!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Giggle! You are playing so fast, Zibu!",
+     "es": "¡Je, je! ¡Tocas muy rápido, Zibu!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Ollie Owl sat alone, watching from the side.",
+     "es": "El búho Ollie estaba solito, mirando desde un lado.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.88,
+       "toY": 0.7
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Hoo... I wish I could tap too...",
+     "es": "Hoo... ojalá pudiera tocar yo también...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Tap-tap-tap! Dance with the music, Lila!",
+     "es": "¡Tap-tap-tap! ¡Baila con la música, Lila!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Ollie lowered his head quietly.",
+     "es": "Ollie agachó su cabecita en silencio."
+    },
+    {
+     "who": "guest",
+     "en": "Nobody wants to play with me...",
+     "es": "Nadie quiere jugar conmigo...",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Suddenly, Lila stopped dancing.",
+     "es": "De repente, Lila dejó de bailar."
+    },
+    {
+     "who": "lila",
+     "en": "Wait, Zibu! Stop drumming for a second!",
+     "es": "¡Espera, Zibu! ¡Para de tocar un segundo!",
+     "mood": "surprised",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Huh? Why, Lila? Isn't it fun?",
+     "es": "¿Eh? ¿Por qué, Lila? ¿No es divertido?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Look over there... at Ollie.",
+     "es": "Mira hacia allá... a Ollie.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.62
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Ollie looks so sad. He isn't playing with us.",
+     "es": "Ollie se ve muy triste. No está jugando con nosotros.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh no! You're right! We forgot our friend!",
+     "es": "¡Oh, no! ¡Tienes razón! ¡Olvidamos a nuestro amigo!",
+     "mood": "surprised",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu looked at Ollie, feeling very sorry.",
+     "es": "Zibu miró a Ollie, sintiéndose muy apenado.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "discovering-drum-colors",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.8,
+     "y": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.72,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Together, they brought the drum up the sunny hill.",
+     "es": "Juntos llevaron el tambor a la colina soleada."
+    },
+    {
+     "who": "lila",
+     "en": "Come over, Ollie! Look closely at the drum!",
+     "es": "¡Ven, Ollie! ¡Mira de cerca el tambor!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Ollie hopped forward to see.",
+     "es": "Ollie dio unos saltitos para ver.",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.7,
+       "toY": 0.68
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Hoo? What is on the drum?",
+     "es": "¿Hoo? ¿Qué tiene el tambor?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Look! The drum has four bright colors!",
+     "es": "¡Mira! ¡El tambor tiene cuatro colores brillantes!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Look here! This side is red!",
+     "es": "¡Miren aquí! ¡Este lado es rojo!",
+     "show": {
+      "en": "RED",
+      "es": "ROJO",
+      "color": "#FF3333"
+     },
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "And this part is blue, like Zibu!",
+     "es": "¡Y esta parte es azul, como Zibu!",
+     "show": {
+      "en": "BLUE",
+      "es": "AZUL",
+      "color": "#3388FF"
+     },
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Ooh! And this side is bright yellow!",
+     "es": "¡Oh! ¡Y este lado es amarillo brillante!",
+     "show": {
+      "en": "YELLOW",
+      "es": "AMARILLO",
+      "color": "#FFD700"
+     },
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "And here is green, like pretty leaves!",
+     "es": "¡Y aquí está el verde, como hojitas lindas!",
+     "show": {
+      "en": "GREEN",
+      "es": "VERDE",
+      "color": "#33CC33"
+     },
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Four lovely colors on one big drum!",
+     "es": "¡Cuatro hermosos colores en un gran tambor!"
+    },
+    {
+     "who": "lila",
+     "en": "Red, blue, yellow, and green!",
+     "es": "¡Rojo, azul, amarillo y verde!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Hoo-hoo! It is so, so pretty!",
+     "es": "¡Hoo-hoo! ¡Es tan, tan bonito!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Wait! That means there's a part for each of us!",
+     "es": "¡Esperen! ¡Eso significa que hay una parte para cada uno!",
+     "mood": "surprised",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "A wonderful idea was ready to begin!",
+     "es": "¡Una idea maravillosa estaba a punto de comenzar!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "inviting-ollie-to-play",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "guest",
+     "x": 0.75,
+     "y": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.7,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu smiled big and waved to Ollie Owl.",
+     "es": "Zibu sonrió mucho y le saludó al búho Ollie.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.28
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Ollie! Come play! Tap the red part!",
+     "es": "¡Ollie! ¡Ven a jugar! ¡Toca la parte roja!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Red appeared big and bright!",
+     "es": "¡El color ROJO apareció grande y brillante!",
+     "show": {
+      "en": "RED",
+      "es": "ROJO",
+      "color": "#FF0000"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "For me? The red color? Hoo-hoo!",
+     "es": "¿Para mí? ¿El color rojo? ¡Hoo-hoo!",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.65,
+       "toY": 0.68
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Yes, Ollie! And I will tap the yellow part!",
+     "es": "¡Sí, Ollie! ¡Y yo tocaré la parte amarilla!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Yellow shone warm like the sun!",
+     "es": "¡El AMARILLO brilló cálido como el sol!",
+     "show": {
+      "en": "YELLOW",
+      "es": "AMARILLO",
+      "color": "#FFFF00"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "And I will tap the blue part! Tap, tap!",
+     "es": "¡Y yo tocaré la parte azul! ¡Tap, tap!",
+     "mood": "laugh",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Blue sparkled like the clear sky!",
+     "es": "¡El AZUL brilló como el cielo claro!",
+     "show": {
+      "en": "BLUE",
+      "es": "AZUL",
+      "color": "#0000FF"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Hoo-hoo! Look at me tap!",
+     "es": "¡Hoo-hoo! ¡Mírenme tocar!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Everyone has a color! We are playing together!",
+     "es": "¡Todos tienen un color! ¡Estamos jugando juntos!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Listen to our fun drum rhythm!",
+     "es": "¡Sí! ¡Escuchen el ritmo de nuestro tambor divertido!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Ollie brightened up with a giant smile.",
+     "es": "Ollie se alegró con una sonrisa gigante."
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, friends! Hoo-hoo!",
+     "es": "¡Gracias, amigos! ¡Hoo-hoo!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "drumming-together-at-sunset",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.45
+    },
+    {
+     "who": "guest",
+     "x": 0.7,
+     "y": 0.65
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.75,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "At sunset, the friends played together in the garden.",
+     "es": "Al atardecer, los amigos jugaban juntos en el jardín."
+    },
+    {
+     "who": "zibu",
+     "en": "Ready, everyone? One... two... three... tap!",
+     "es": "¿Listos, todos? Uno... dos... tres... ¡tap!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Tap, tap! Yellow!",
+     "es": "¡Tap, tap! ¡Amarillo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Tap, tap! Red! Hoo-hoo!",
+     "es": "¡Tap, tap! ¡Rojo! ¡Hoo-hoo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Tap, tap! Blue! Boom, boom!",
+     "es": "¡Tap, tap! ¡Azul! ¡Bum, bum!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Together, they made a happy rhythm!",
+     "es": "¡Juntos, hicieron un ritmo muy feliz!"
+    },
+    {
+     "who": "lila",
+     "en": "Look! The colors glow when we play together!",
+     "es": "¡Miren! ¡Los colores brillan cuando jugamos juntos!",
+     "mood": "happy",
+     "action": "glow"
+    },
+    {
+     "who": "guest",
+     "en": "I love playing with you, Zibu and Lila!",
+     "es": "¡Me encanta jugar con ustedes, Zibu y Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We love playing with you too, Ollie!",
+     "es": "¡A nosotros también nos encanta jugar contigo, Ollie!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "The drum sounded happier than ever!",
+     "es": "¡El tambor sonaba más feliz que nunca!"
+    },
+    {
+     "who": "lila",
+     "en": "Yay for drum games! Yay for friends!",
+     "es": "¡Viva los juegos con tambor! ¡Viva los amigos!",
+     "mood": "laugh",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Hoo-hoo! Tap, tap, hooray!",
+     "es": "¡Hoo-hoo! ¡Tap, tap, hurra!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Playing together is the best!",
+     "es": "¡Jugar juntos es lo mejor!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "What a beautiful rhythm under the warm sunset sky!",
+     "es": "¡Qué ritmo tan hermoso bajo el cálido cielo del atardecer!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "bedtime-rhythm-and-lesson",
+   "bg": "garden",
+   "time": "night",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.42
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.65,
+     "y": 0.78,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Night came softly over the garden. The stars twinkled brightly.",
+     "es": "La noche llegó suavemente al jardín. Las estrellas brillaban mucho."
+    },
+    {
+     "who": "guest",
+     "en": "Yawn... hoo-hoo... I am so sleepy.",
+     "es": "Bostezo... hu-hu... tengo mucho sueño.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Shh... Ollie is ready for bed.",
+     "es": "Shh... Ollie está listo para dormir.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.48
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Goodnight, Ollie! You played the drum so well!",
+     "es": "¡Buenas noches, Ollie! ¡Tocaste el tambor muy bien!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you for sharing your game with me...",
+     "es": "Gracias por compartir su juego conmigo...",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "We love playing together with you, Ollie!",
+     "es": "¡Nos encanta jugar juntos contigo, Ollie!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! When everyone joins in, it is way more fun!",
+     "es": "¡Sí! ¡Cuando todos participan, es mucho más divertido!",
+     "action": "jump",
+     "mood": "laugh"
+    },
+    {
+     "who": "narrator",
+     "en": "Ollie curled up happily beside the colorful drum.",
+     "es": "Ollie se acurrucó feliz junto al colorido tambor."
+    },
+    {
+     "who": "guest",
+     "en": "Zzz... tap, tap... zzz...",
+     "es": "Zzz... tap, tap... zzz..."
+    },
+    {
+     "who": "lila",
+     "en": "Sweet dreams, Ollie.",
+     "es": "Dulces sueños, Ollie.",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Sweet dreams, magical drum!",
+     "es": "¡Dulces sueños, tambor mágico!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Games are always so much better when everyone gets to play.",
+     "es": "Los juegos siempre son mucho mejores cuando todos pueden jugar."
+    },
+    {
+     "who": "zibu",
+     "en": "Goodnight, stars!",
+     "es": "¡Buenas noches, estrellitas!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Goodnight, everyone!",
+     "es": "¡Buenas noches a todos!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Goodnight, dear friends. See you next time!",
+     "es": "Buenas noches, queridos amigos. ¡Hasta la próxima!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "guest",
+     "x": 0.5,
+     "y": 0.35
+    },
+    {
+     "who": "lila",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.75,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Tap the drum and hear the beat!",
+     "es": "¡Toca el tambor con emoción!"
+    },
+    {
+     "who": "narrator",
+     "en": "Moving softly with our feet!",
+     "es": "¡Sigue el ritmo y la canción!"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing games with everyone,",
+     "es": "¡Todos juntos a jugar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Making music is so fun!",
+     "es": "mucha música al cantar!"
+    },
+    {
+     "who": "zibu",
+     "en": "Red and blue, hear it sound!",
+     "es": "¡Rojo y azul van a sonar!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yellow, green, all around!",
+     "es": "¡Amarillo y verde a brillar!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Tap it fast or tap it slow!",
+     "es": "¡Rápido o lento al compás!",
+     "mood": "laugh"
+    },
+    {
+     "who": "lila",
+     "en": "Watch the happy colors glow!",
+     "es": "¡Todos juntos tocan más!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Tap the drum and hear the beat!",
+     "es": "¡Toca el tambor con emoción!"
+    },
+    {
+     "who": "narrator",
+     "en": "Moving softly with our feet!",
+     "es": "¡Sigue el ritmo y la canción!"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing games with everyone,",
+     "es": "¡Todos juntos a jugar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Making music is so fun!",
+     "es": "mucha música al cantar!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "bigjump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Tap the drum and hear the beat!",
+     "es": "¡Toca el tambor con emoción!"
+    },
+    {
+     "who": "narrator",
+     "en": "Moving softly with our feet!",
+     "es": "¡Sigue el ritmo y la canción!"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing games with everyone,",
+     "es": "¡Todos juntos a jugar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Making music is so fun!",
+     "es": "mucha música al cantar!"
+    },
+    {
+     "who": "zibu",
+     "en": "Red and blue, hear it sound!",
+     "es": "¡Rojo y azul van a sonar!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Yellow, green, all around!",
+     "es": "¡Amarillo y verde a brillar!",
+     "action": "spin",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Tap it fast or tap it slow!",
+     "es": "¡Rápido o lento al compás!",
+     "mood": "laugh"
+    },
+    {
+     "who": "lila",
+     "en": "Watch the happy colors glow!",
+     "es": "¡Todos juntos tocan más!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Tap the drum and hear the beat!",
+     "es": "¡Toca el tambor con emoción!"
+    },
+    {
+     "who": "narrator",
+     "en": "Moving softly with our feet!",
+     "es": "¡Sigue el ritmo y la canción!"
+    },
+    {
+     "who": "narrator",
+     "en": "Playing games with everyone,",
+     "es": "¡Todos juntos a jugar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Making music is so fun!",
+     "es": "mucha música al cantar!"
+    },
+    {
+     "who": "guest",
+     "en": "Hoo-hoo! That was so much fun!",
+     "es": "¡Uhu-uhu! ¡Fue muy divertido!",
+     "action": "glow",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Vamos a recordarla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who found the colorful drum first?",
+     "es": "¿Quién encontró primero el colorido tambor?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Ollie Owl found it!",
+     "es": "¡El búho Ollie lo encontró!",
+     "show": {
+      "en": "Ollie Owl",
+      "es": "El búho Ollie",
+      "color": "#FF9900"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many bright colors were on the drum?",
+     "es": "¿Cuántos colores brillantes tenía el tambor?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Four colors!",
+     "es": "¡Cuatro colores!",
+     "show": {
+      "en": "4",
+      "es": "4",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's tap our knees like a drum!",
+     "es": "¡Toquemos nuestras rodillas como un tambor!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Tap with us four times! Ready?",
+     "es": "¡Toquen con nosotros cuatro veces! ¿Listos?",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "One, two, three, four! Tap, tap, tap, tap!",
+     "es": "¡Uno, dos, tres, cuatro! ¡Tap, tap, tap, tap!",
+     "action": "spin",
+     "mood": "laugh"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! You are wonderful drummers!",
+     "es": "¡Sí! ¡Son maravillosos tocando el tambor!",
+     "action": "jump",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Which color did Ollie tap on the drum?",
+     "es": "¿Qué color tocó Ollie en el tambor?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Red!",
+     "es": "¡El rojo!",
+     "show": {
+      "en": "Red",
+      "es": "Rojo",
+      "color": "#FF4444"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How did Ollie feel when he was left out?",
+     "es": "¿Cómo se sintió Ollie cuando no jugaba?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "He felt sad.",
+     "es": "Se sintió triste.",
+     "show": {
+      "en": "Sad",
+      "es": "Triste",
+      "color": "#8888FF"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Did everyone play music together in the end?",
+     "es": "¿Jugaron todos juntos a hacer música al final?",
+     "pause": 2.5
+    },
+    {
+     "who": "narrator",
+     "en": "Yes! Everyone played together!",
+     "es": "¡Sí! ¡Todos jugaron juntos!",
+     "show": {
+      "en": "Together!",
+      "es": "¡Juntos!",
+      "color": "#50E3C2"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Games are much more fun when everyone gets to play together!",
+     "es": "¡Los juegos son más divertidos cuando todos juegan juntos!"
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "guest",
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "who": "lila",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.75,
+     "at": 0,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "action": "jump",
+     "mood": "happy",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Hoo-hoo! Flap your wings and dance!",
+     "es": "¡Uhu-uhu! ¡Muevan las alas y a bailar!",
+     "action": "glow",
+     "mood": "laugh",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "action": "wave",
+     "mood": "happy",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep061-zibu-owls-colorful-drum"
+}
