@@ -1,0 +1,1383 @@
+{
+ "slug": "zibu-and-the-patient-butterfly",
+ "title": {
+  "en": "Zibu and the Patient Butterfly",
+  "es": "Zibu y la mariposa paciente"
+ },
+ "lesson": {
+  "en": "Being patient and waiting for your turn.",
+  "es": "Tener paciencia y esperar tu turno."
+ },
+ "guest": {
+  "species": "elephant",
+  "name": {
+   "en": "Ella",
+   "es": "Ella"
+  }
+ },
+ "thumb": {
+  "en": [
+   "CAN ELLA WAIT",
+   "HER TURN?"
+  ],
+  "es": [
+   "¡ELLA, ESPERA",
+   "TU TURNO!"
+  ],
+  "scene": 6
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu & Ella the Elephant: Learn to Be Patient! 🦋",
+   "description": "🦋 Join Zibu and Ella the Elephant in this fun kids' cartoon episode!\n🐘 Ella wants to play right away, but the beautiful butterfly is still resting.\n⏳ Zibu helps Ella learn how to wait calmly and take turns.\n🌟 Preschoolers will learn the valuable social lesson of patience!\n🎨 Perfect for toddlers and young kids learning good manners and self-control.\n#KidsCartoons #LearnPatience #PreschoolLearning #ToddlerVideos #TakingTurns",
+   "tags": [
+    "kids cartoon",
+    "cartoons for toddlers",
+    "learn patience",
+    "taking turns",
+    "zibu",
+    "ella the elephant",
+    "preschool animation",
+    "social skills for kids",
+    "good manners for kids",
+    "educational cartoon",
+    "patient butterfly",
+    "learning videos for kids"
+   ]
+  },
+  "es": {
+   "title": "¡Zibu y la Elefante Ella: Aprende a Tener Paciencia! 🦋",
+   "description": "🦋 ¡Acompaña a Zibu y a la elefante Ella en esta divertida aventura!\n🐘 Ella quiere jugar de inmediato, pero la mariposa necesita su tiempo.\n⏳ Zibu le enseña a Ella cómo esperar su turno con mucha paciencia.\n🌟 Los niños aprenderán la importancia de esperar y compartir.\n🎨 Un episodio perfecto para desarrollar habilidades sociales en niños de 2 a 6 años.\n#DibujosAnimados #AprenderPaciencia #EducacionPrescolar #CaricaturasParaNiños #EsperarTuTurno",
+   "tags": [
+    "dibujos animados",
+    "caricaturas para niños",
+    "aprender paciencia",
+    "esperar tu turno",
+    "zibu",
+    "la elefante ella",
+    "videos educativos",
+    "preescolar",
+    "habilidades sociales",
+    "buenas costumbres",
+    "mariposa paciente",
+    "videos para niños"
+   ]
+  }
+ },
+ "object": "butterfly",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "The butterfly is flying away fast!",
+     "es": "¡La mariposa vuela muy rápido!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Friend, can you help us wait?",
+     "es": "Amigo, ¿nos ayudas a esperar?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's learn turns together!",
+     "es": "¡Aprendamos a tomar turnos!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.3,
+     "y": 0.35,
+     "anim": "float",
+     "color": "#4A90E2"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Patient Butterfly!",
+     "es": "¡Zibu y la mariposa paciente!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "butterfly-appears",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "guest",
+     "x": -0.2
+    },
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.15,
+     "y": 0.4,
+     "at": 0,
+     "until": 13,
+     "anim": "float",
+     "color": "#4A90E2"
+    }
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "en": "Look! Look! A beautiful butterfly!",
+     "es": "¡Miren! ¡Miren! ¡Una hermosa mariposa!",
+     "mood": "happy",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.25
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Whoa! It's bright blue!",
+     "es": "¡Guau! ¡Es azul brillante!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Ella the elephant trotted into the garden!",
+     "es": "¡Ella la elefanta entró al jardín al trote!"
+    },
+    {
+     "who": "lila",
+     "en": "Wait for us, Ella!",
+     "es": "¡Espéranos, Ella!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.7
+      },
+      {
+       "who": "zibu",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Trumpet! Trumpet! It flutters so fast!",
+     "es": "¡Bip bip! ¡Aletea muy rápido!",
+     "mood": "happy",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Look how it dances in the air!",
+     "es": "¡Mira cómo baila en el aire!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "It's so soft and pretty...",
+     "es": "Es tan suave y bonita...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The glowing butterfly fluttered near the flowers.",
+     "es": "La mariposa brillante aleteaba cerca de las flores."
+    },
+    {
+     "who": "guest",
+     "en": "Can we follow it?",
+     "es": "¿Podemos seguirla?",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Let me see!",
+     "es": "¡Sí! ¡Déjame ver!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Be gentle, friends!",
+     "es": "¡Con cuidado, amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "It's flying towards the sunny hill!",
+     "es": "¡Está volando hacia la colina soleada!",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.8
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Come on! Follow that butterfly!",
+     "es": "¡Vamos! ¡Sigan a esa mariposa!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 1.1
+      },
+      {
+       "who": "lila",
+       "to": 1.1
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "And off they went!",
+     "es": "¡Y allá fueron!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "rushing-the-butterfly",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "guest",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.4
+    },
+    {
+     "who": "zibu",
+     "x": 0.6
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.75,
+     "y": 0.5,
+     "at": 0,
+     "until": 7,
+     "anim": "float",
+     "color": "#4A90E2"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Up on the sunny hill, the blue butterfly landed on a flower.",
+     "es": "En la colina soleada, la mariposa azul se posó en una flor."
+    },
+    {
+     "who": "zibu",
+     "en": "I see it! It stopped moving!",
+     "es": "¡La veo! ¡Se quedó quieta!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Ssh... let's be quiet...",
+     "es": "Shh... vamos a hacer silencio...",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "I want to touch it right now!",
+     "es": "¡Quiero tocarla ahora mismo!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Zibu, wait a little bit!",
+     "es": "Zibu, ¡espera un poco!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "But Zibu rushed forward very fast!",
+     "es": "¡Pero Zibu corrió hacia adelante muy rápido!",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.78
+      }
+     ],
+     "action": "bigjump"
+    },
+    {
+     "who": "zibu",
+     "en": "Gotcha!",
+     "es": "¡Te atrapé!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh no! The butterfly got scared and flew high, high up!",
+     "es": "¡Oh no! ¡La mariposa se asustó y voló muy, muy alto!"
+    },
+    {
+     "who": "lila",
+     "en": "Oh dear! It flew away!",
+     "es": "¡Ay no! ¡Se fue volando!",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Oh no... I didn't get to see it close.",
+     "es": "Oh no... no pude verla de cerca.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Oopsie... I moved too fast!",
+     "es": "Uy... ¡me moví demasiado rápido!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu felt sorry. He didn't mean to scare the butterfly.",
+     "es": "Zibu lo sintió mucho. No quería asustar a la mariposa."
+    },
+    {
+     "who": "guest",
+     "en": "Will it ever come back?",
+     "es": "¿Acaso volverá alguna vez?",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Maybe if we are calm and quiet...",
+     "es": "Tal vez si estamos tranquilos y en silencio...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Let's see what happens next!",
+     "es": "¡Veamos qué pasa después!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-animal-sounds",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Ella sat down quietly in the forest.",
+     "es": "Zibu, Lila y Ella se sentaron en silencio en el bosque."
+    },
+    {
+     "who": "zibu",
+     "en": "Shh... listen closely, everyone!",
+     "es": "¡Shh... escuchen con atención, todos!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "The forest is full of sweet sounds!",
+     "es": "¡El bosque está lleno de sonidos dulces!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Listening quietly helps us learn to wait.",
+     "es": "Escuchar en silencio nos ayuda a aprender a esperar."
+    },
+    {
+     "who": "guest",
+     "en": "Trumpet! I hear a big sound!",
+     "es": "¡Turuuu! ¡Escucho un sonido grande!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "Trumpet!",
+      "es": "¡Turuuu!",
+      "color": "#3399FF"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "That was you, Ella! Ha-ha!",
+     "es": "¡Esa fuiste tú, Ella! ¡Ja, ja!",
+     "mood": "laugh"
+    },
+    {
+     "who": "narrator",
+     "en": "Listen! What was that soft sound?",
+     "es": "¡Escuchen! ¿Qué fue ese sonido suave?"
+    },
+    {
+     "who": "lila",
+     "en": "Tweet! Tweet! A little bird!",
+     "es": "¡Pío! ¡Pío! ¡Un pajarito!",
+     "mood": "surprised",
+     "show": {
+      "en": "Tweet!",
+      "es": "¡Pío!",
+      "color": "#FFCC00"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Ribbit! A green frog down there!",
+     "es": "¡Croac! ¡Una rana verde por allá!",
+     "mood": "happy",
+     "show": {
+      "en": "Ribbit!",
+      "es": "¡Croac!",
+      "color": "#33CC33"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Hearing sounds is so fun while we wait!",
+     "es": "¡Escuchar sonidos es muy divertido mientras esperamos!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Look, the glowing butterfly is still up there!",
+     "es": "¡Miren, la mariposa brillante sigue allá arriba!",
+     "mood": "surprised",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "It is watching us very quietly...",
+     "es": "Nos está mirando muy tranquilamente...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Being quiet and patient helps everyone feel calm.",
+     "es": "Estar en silencio y tener paciencia ayuda a que todos se sientan tranquilos.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "trying-again-patiently",
+   "bg": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.25,
+     "at": 0,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "en": "I want to jump up and reach the butterfly!",
+     "es": "¡Quiero saltar y alcanzar a la mariposa!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Wait, Ella! If we rush, it might get scared again.",
+     "es": "¡Espera, Ella! Si nos apresuramos, se puede asustar otra vez.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Remember, we need to sit still and be patient.",
+     "es": "Recuerda, debemos quedarnos quietos y tener paciencia.",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Oh... sitting still is hard when I'm excited!",
+     "es": "Oh... ¡quedarse quieta es difícil cuando estoy emocionada!",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "We can take turns! One calm turn at a time.",
+     "es": "¡Podemos turnarnos! Un turno tranquilo a la vez.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Taking turns is a wonderful way to wait!",
+     "es": "¡Turnarse es una maravillosa forma de esperar!"
+    },
+    {
+     "who": "lila",
+     "en": "Yes! First me, then Zibu, and then Ella!",
+     "es": "¡Sí! ¡Primero yo, luego Zibu y después Ella!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Yay! Everyone gets a fair turn!",
+     "es": "¡Bien! ¡Todos tienen un turno justo!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "We just hold our hands out... nice and still.",
+     "es": "Solo estiramos las manos... bien quietecitos.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila stepped forward very, very gently.",
+     "es": "Lila dio un paso adelante muy, muy despacito.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Look! The blue butterfly is coming down!",
+     "es": "¡Miren! ¡La mariposa azul está bajando!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Wow... it's fluttering so softly!",
+     "es": "Vaya... ¡está aleteando tan suavemente!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Waiting calmly makes wonderful things happen!",
+     "es": "¡Esperar con calma hace que pasen cosas maravillosas!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "lilas-turn",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "lila",
+     "x": 0.3
+    },
+    {
+     "who": "zibu",
+     "x": 0.55
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.3,
+     "y": 0.35,
+     "at": 2,
+     "until": 11,
+     "anim": "float",
+     "color": "#4A90E2"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "It was Lila's turn first. She stood very, very still.",
+     "es": "Era el turno de Lila primero. Ella se quedó muy, muy quieta."
+    },
+    {
+     "who": "lila",
+     "en": "Look... I am holding out my hand very gently...",
+     "es": "Miren... estoy estirando mi mano muy suavemente...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The blue butterfly flutters down toward Lila!",
+     "es": "¡La mariposa azul baja aleteando hacia Lila!"
+    },
+    {
+     "who": "zibu",
+     "en": "Shh... let's stay quiet for Lila...",
+     "es": "Shh... vamos a quedarnos en silencio para Lila...",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "I am waiting quietly! I am being patient!",
+     "es": "¡Estoy esperando en silencio! ¡Estoy siendo paciente!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The butterfly softly danced right above Lila's ears!",
+     "es": "¡La mariposa bailó suavemente cerca de las orejas de Lila!"
+    },
+    {
+     "who": "lila",
+     "en": "Tee-hee! It tickles my ears!",
+     "es": "¡Je, je! ¡Me hace cosquillas en las orejas!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Being quiet worked!",
+     "es": "¡Siii! ¡Estar en silencio funcionó!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "You stayed so calm, Lila!",
+     "es": "¡Te quedaste tan tranquila, Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Now the butterfly is flying up again!",
+     "es": "¡Ahora la mariposa está volando hacia arriba otra vez!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila smiled happily. Waiting for her turn was wonderful!",
+     "es": "Lila sonrió feliz. ¡Esperar su turno fue maravilloso!"
+    },
+    {
+     "who": "zibu",
+     "en": "My turn next! I am ready to wait!",
+     "es": "¡Mi turno ahora! ¡Estoy listo para esperar!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "And then it will be my turn!",
+     "es": "¡Y luego será mi turno!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Who will the patient butterfly visit next?",
+     "es": "¿A quién visitará la mariposa paciente ahora?",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "zibu-and-ellas-turn",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "guest",
+     "x": 0.55
+    },
+    {
+     "who": "lila",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.55,
+     "y": 0.4,
+     "at": 3,
+     "until": 12,
+     "anim": "float",
+     "color": "#4A90E2"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "As the sun began to set, Zibu took his calm turn.",
+     "es": "Cuando el sol comenzó a ponerse, Zibu tomó su turno con calma."
+    },
+    {
+     "who": "zibu",
+     "en": "I am standing quiet and still...",
+     "es": "Me quedo quieto y en silencio...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "The butterfly landed right on Zibu's antenna, then flew to Ella!",
+     "es": "¡La mariposa se posó en la antena de Zibu y luego voló hacia Ella!"
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! Now it is your turn, Ella!",
+     "es": "¡Siii! ¡Ahora es tu turno, Ella!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "You can do it, Ella! Hold out your trunk!",
+     "es": "¡Tú puedes, Ella! ¡Extiende tu trompa!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Okay... I am sitting still... very, very calm...",
+     "es": "De acuerdo... me quedo quieta... muy, muy tranquila...",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Ella held out her long elephant trunk without rushing.",
+     "es": "Ella extendió su larga trompa de elefante sin apurarse."
+    },
+    {
+     "who": "guest",
+     "en": "Look! The butterfly is coming to me!",
+     "es": "¡Miren! ¡La mariposa viene hacia mí!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "The butterfly gracefully fluttered right near Ella's trunk!",
+     "es": "¡La mariposa aleteó con gracia justo cerca de la trompa de Ella!"
+    },
+    {
+     "who": "guest",
+     "en": "Trumpet! It landed near me because I waited!",
+     "es": "¡Fruuu! ¡Se posó cerca de mí porque esperé!",
+     "mood": "happy",
+     "action": "jump",
+     "show": {
+      "en": "Trumpet!",
+      "es": "¡Fruuu!",
+      "color": "#4A90E2"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "You were so patient, Ella!",
+     "es": "¡Fuiste muy paciente, Ella!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Taking turns is so much fun!",
+     "es": "¡Turnarse es muy divertido!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "guest",
+     "en": "Everyone got a turn! Thank you, friends!",
+     "es": "¡Todos tuvimos un turno! ¡Gracias, amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "When we wait patiently and take turns, everybody happy!",
+     "es": "Cuando esperamos con paciencia y tomamos turnos, ¡todos estamos felices!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "happy-lesson-learned",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0,
+     "until": 2,
+     "anim": "float",
+     "color": "#4A90E2"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun began to set over the garden.",
+     "es": "El sol comenzó a ponerse sobre el jardín."
+    },
+    {
+     "who": "lila",
+     "en": "Look! The little butterfly is flying back home!",
+     "es": "¡Miren! ¡La mariposita voló de vuelta a casa!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Bye-bye, butterfly! Thank you for playing!",
+     "es": "¡Adiós, mariposa! ¡Gracias por jugar!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "I was so patient... and I got my turn!",
+     "es": "Fui muy paciente... ¡y tuve mi turno!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Yes, Ella! Waiting patiently is a wonderful thing.",
+     "es": "¡Sí, Ella! Esperar con paciencia es algo maravilloso."
+    },
+    {
+     "who": "lila",
+     "en": "When we take turns, everyone gets to have fun!",
+     "es": "¡Cuando tomamos turnos, todos nos divertimos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "First Lila, then me... and then Ella!",
+     "es": "¡Primero Lila, luego yo... y después Ella!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Let's remember our special lesson today...",
+     "es": "Recordemos nuestra lección especial de hoy...",
+     "show": {
+      "en": "PATIENCE",
+      "es": "PACIENCIA",
+      "color": "#FFD700"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Patience!",
+     "es": "¡Paciencia!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Taking turns makes everybody happy!",
+     "es": "¡Tomar turnos hace feliz a todos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "I love waiting patiently with my friends!",
+     "es": "¡Me encanta esperar con paciencia con mis amigos!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "guest",
+       "to": 0.68
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "We are all great friends!",
+     "es": "¡Todos somos grandes amigos!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.32
+      }
+     ],
+     "action": "glow"
+    },
+    {
+     "who": "narrator",
+     "en": "What a happy day in the garden. Goodbye, friends!",
+     "es": "Qué día tan feliz en el jardín. ¡Adiós, amigos!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.3,
+     "at": 0,
+     "until": 25,
+     "anim": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Wait your turn, wait your turn, high and low!",
+     "es": "Espera tu turno, ¡con calma y amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Watch the sweet butterfly softly glow!",
+     "es": "¡Mira la mariposa con gran esplendor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Be real quiet, stay right here!",
+     "es": "Quédate en silencio, sin hacer rumor,"
+    },
+    {
+     "who": "narrator",
+     "en": "The blue butterfly will come near!",
+     "es": "¡La mariposa azul vendrá sin temor!"
+    },
+    {
+     "who": "zibu",
+     "en": "First it's Lila's turn to wait!",
+     "es": "¡Le toca a Lila primero esperar!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "I stand quiet, feeling great!",
+     "es": "¡Me quedo muy quieta sin pestañear!",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Now it's my turn, nice and still!",
+     "es": "¡Ahora es mi turno de estar en paz!",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Waiting kindly is a thrill!",
+     "es": "¡Esperar el turno me gusta mucho más!",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Wait your turn, wait your turn, high and low!",
+     "es": "Espera tu turno, ¡con calma y amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Watch the sweet butterfly softly glow!",
+     "es": "¡Mira la mariposa con gran esplendor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Be real quiet, stay right here!",
+     "es": "Quédate en silencio, sin hacer rumor,"
+    },
+    {
+     "who": "narrator",
+     "en": "The blue butterfly will come near!",
+     "es": "¡La mariposa azul vendrá sin temor!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Wait your turn, wait your turn, high and low!",
+     "es": "Espera tu turno, ¡con calma y amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Watch the sweet butterfly softly glow!",
+     "es": "¡Mira la mariposa con gran esplendor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Be real quiet, stay right here!",
+     "es": "Quédate en silencio, sin hacer rumor,"
+    },
+    {
+     "who": "narrator",
+     "en": "The blue butterfly will come near!",
+     "es": "¡La mariposa azul vendrá sin temor!"
+    },
+    {
+     "who": "zibu",
+     "en": "First it's Lila's turn to wait!",
+     "es": "¡Le toca a Lila primero esperar!",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "I stand quiet, feeling great!",
+     "es": "¡Me quedo muy quieta sin pestañear!",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "Now it's my turn, nice and still!",
+     "es": "¡Ahora es mi turno de estar en paz!",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Waiting kindly is a thrill!",
+     "es": "¡Esperar el turno me gusta mucho más!",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Wait your turn, wait your turn, high and low!",
+     "es": "Espera tu turno, ¡con calma y amor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Watch the sweet butterfly softly glow!",
+     "es": "¡Mira la mariposa con gran esplendor!"
+    },
+    {
+     "who": "narrator",
+     "en": "Be real quiet, stay right here!",
+     "es": "Quédate en silencio, sin hacer rumor,"
+    },
+    {
+     "who": "narrator",
+     "en": "The blue butterfly will come near!",
+     "es": "¡La mariposa azul vendrá sin temor!"
+    },
+    {
+     "who": "guest",
+     "en": "Trumpet! Waiting for my turn was so fun!",
+     "es": "¡Trompita! ¡Esperar mi turno fue genial!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Te gustó la historia? ¡Recordémosla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "What color was the patient butterfly?",
+     "es": "¿De qué color era la mariposa paciente?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "It was bright blue!",
+     "es": "¡Era de color azul brillante!",
+     "mood": "happy",
+     "show": {
+      "en": "Blue",
+      "es": "Azul",
+      "color": "#1E90FF"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "Who visited the garden with Zibu and Lila?",
+     "es": "¿Quién visitó el jardín con Zibu y Lila?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Ella the elephant!",
+     "es": "¡Ella la elefanta!",
+     "mood": "happy",
+     "show": {
+      "en": "Ella",
+      "es": "Ella",
+      "color": "#FF69B4"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What happened when Zibu rushed too fast?",
+     "es": "¿Qué pasó cuando Zibu corrió muy rápido?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "The butterfly got scared and flew away!",
+     "es": "¡La mariposa se asustó y voló lejos!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "How did everyone get to see the butterfly?",
+     "es": "¿Cómo lograron todos ver a la mariposa?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "We stayed quiet and took turns!",
+     "es": "¡Nos quedamos quietos y esperamos nuestro turno!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Did everyone get a fair turn?",
+     "es": "¿Todos tuvieron su turno?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Everyone got a turn!",
+     "es": "¡Sí! ¡Todos tuvieron su turno!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Now let's practice waiting together!",
+     "es": "¡Ahora practiquemos a esperar juntos!",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Hold out your hands nice and still...",
+     "es": "Pongan sus manos quietas y suaves...",
+     "action": "glow"
+    },
+    {
+     "who": "lila",
+     "en": "Take a deep breath and stay quiet...",
+     "es": "Respiren profundo y quédense en silencio..."
+    },
+    {
+     "who": "zibu",
+     "en": "Look! We are all being patient!",
+     "es": "¡Miren! ¡Todos estamos siendo pacientes!",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Remember: being patient and taking turns makes everybody happy!",
+     "es": "Recuerden: ¡tener paciencia y esperar tu turno hace feliz a todos!"
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "butterfly",
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0,
+     "until": 3,
+     "anim": "bounce"
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Trumpet! Moving like a happy elephant!",
+     "es": "¡Trompita! ¡Moviéndonos como un elefante feliz!",
+     "mood": "happy",
+     "action": "jump",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep062-zibu-and-the-patient-butterfly"
+}
