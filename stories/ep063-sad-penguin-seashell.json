@@ -1,0 +1,1383 @@
+{
+ "slug": "sad-penguin-seashell",
+ "title": {
+  "en": "Zibu and the Sad Penguin",
+  "es": "Zibu y el pingüino triste"
+ },
+ "lesson": {
+  "en": "Helping a friend who is sad brings joy to everyone.",
+  "es": "Ayudar a un amigo triste trae alegría a todos."
+ },
+ "guest": {
+  "species": "penguin",
+  "name": {
+   "en": "Penny",
+   "es": "Penny"
+  }
+ },
+ "thumb": {
+  "en": [
+   "PENNY IS",
+   "SO SAD!"
+  ],
+  "es": [
+   "¡PENNY ESTÁ",
+   "MUY TRISTE!"
+  ],
+  "scene": 2
+ },
+ "youtube": {
+  "en": {
+   "title": "Zibu and the Sad Penguin 🐧 Count 5 to 1! | Helping Friends",
+   "description": "Penny the penguin is sad because she lost her seashell! 🐚\nZibu and Lila help their friend look for it.\nLearn how to help a sad friend and count down from 5 to 1! 🚀\nA gentle animated story for toddlers and preschoolers aged 2-6.\n#ZibuAndFriends #ToddlerLearning #CountingForKids #Kindness",
+   "tags": [
+    "zibu",
+    "zibu and friends",
+    "sad penguin",
+    "seashell",
+    "counting backwards",
+    "count 5 to 1",
+    "kindness for kids",
+    "helping friends",
+    "toddler cartoon",
+    "preschool learning",
+    "penguin cartoon",
+    "educational video"
+   ]
+  },
+  "es": {
+   "title": "Zibu y el pingüino triste 🐧 ¡Cuenta de 5 a 1! | Ayudar a los amigos",
+   "description": "¡La pingüina Penny está triste porque perdió su caracol! 🐚\nZibu y Lila ayudan a su amiga a buscarlo.\n¡Aprende a ayudar a un amigo triste y cuenta de 5 a 1! 🚀\nUna linda historia animada para niños de 2 a 6 años.\n#ZibuYSusAmigos #VideosParaNiños #ContarAtrás #Amabilidad",
+   "tags": [
+    "zibu",
+    "zibu y sus amigos",
+    "pinguino triste",
+    "caracol de mar",
+    "contar atras",
+    "contar del 5 al 1",
+    "amabilidad para niños",
+    "ayudar a los amigos",
+    "dibujos animados",
+    "preescolar",
+    "pinguino animado",
+    "educativo"
+   ]
+  }
+ },
+ "object": "shell",
+ "style": "v2",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.42
+    },
+    {
+     "who": "lila",
+     "x": 0.66
+    },
+    {
+     "who": "guest",
+     "x": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Penny the penguin is crying!",
+     "es": "¡La pingüina Penny está llorando!",
+     "action": "bigjump",
+     "mood": "surprised"
+    },
+    {
+     "who": "zibu",
+     "en": "Can you help us cheer her up?",
+     "es": "¿Nos ayudas a alegrarla?",
+     "action": "wave",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's go help Penny!",
+     "es": "¡Vamos a ayudar a Penny!",
+     "action": "jump",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu and the Sad Penguin!",
+     "es": "¡Zibu y el pingüino triste!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "crying-penguin",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.1
+    },
+    {
+     "who": "lila",
+     "x": 0.25
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "en": "Sniff... sniff... boo-hoo...",
+     "es": "Snif... snif... buaa...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh! Lila, listen! Someone is crying!",
+     "es": "¡Oh! ¡Lila, escucha! ¡Alguien está llorando!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Let me see! Over there!",
+     "es": "¡Déjame ver! ¡Por allá!",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.4
+      },
+      {
+       "who": "lila",
+       "to": 0.55
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu and Lila ran over to help.",
+     "es": "Zibu y Lila corrieron a ayudar."
+    },
+    {
+     "who": "zibu",
+     "en": "Hello! I'm Zibu! What happened?",
+     "es": "¡Hola! ¡Soy Zibu! ¿Qué pasó?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Sniff... my name is Penny...",
+     "es": "Snif... me llamo Penny...",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "Why are you so sad, Penny?",
+     "es": "¿Por qué estás tan triste, Penny?",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "I lost my special seashell!",
+     "es": "¡Perdí mi caracol de mar especial!",
+     "mood": "sad",
+     "action": "shake"
+    },
+    {
+     "who": "zibu",
+     "en": "Oh no! A lost seashell?",
+     "es": "¡Oh, no! ¿Un caracol perdido?",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Yes... it is my favorite shell.",
+     "es": "Sí... es mi caracol favorito.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Poor Penny was missing her favorite shell.",
+     "es": "La pobre Penny extrañaba su caracol favorito."
+    },
+    {
+     "who": "lila",
+     "en": "Don't cry, Penny! We are here!",
+     "es": "¡No llores, Penny! ¡Aquí estamos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! We can help you!",
+     "es": "¡Sí! ¡Te podemos ayudar!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Really? You will help me?",
+     "es": "¿De verdad? ¿Me van a ayudar?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lila",
+     "en": "Of course! Friends help each other!",
+     "es": "¡Claro que sí! ¡Los amigos se ayudan!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "id": "searching-the-sand",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.4
+    },
+    {
+     "who": "lila",
+     "x": 0.55
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Lila gave Penny a warm, gentle hug.",
+     "es": "Lila le dio a Penny un abrazo muy calientito.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.68
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Everything is going to be okay, Penny!",
+     "es": "¡Todo va a estar bien, Penny!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Lila... I feel better now.",
+     "es": "Gracias, Lila... Ya me siento mejor.",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Now, let's search in the sand!",
+     "es": "¡Ahora, a buscar en la arena!",
+     "mood": "happy",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.2
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu started looking gently in the soft sand.",
+     "es": "Zibu empezó a buscar despacito en la arena suave."
+    },
+    {
+     "who": "zibu",
+     "en": "Dig, dig, dig! Is it here?",
+     "es": "¡A escarbar, escarbar! ¿Está aquí?",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Hmm... no shell here!",
+     "es": "Mmm... ¡aquí no hay ningún caracol!",
+     "mood": "surprised",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.45
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "My shell is shiny and very pretty.",
+     "es": "Mi caracol es brillante y muy bonito.",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "A shiny shell! We will find it!",
+     "es": "¡Un caracol brillante! ¡Lo vamos a encontrar!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Let's check everywhere on the beach!",
+     "es": "¡Vamos a buscar por toda la playa!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "I hope we find it soon...",
+     "es": "Espero que lo encontremos pronto...",
+     "mood": "sad"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't worry, Penny! We won't give up!",
+     "es": "¡No te preocupes, Penny! ¡No nos rendiremos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Together, the three friends kept looking.",
+     "es": "Juntos, los tres amigos siguieron buscando."
+    }
+   ]
+  },
+  {
+   "id": "first-seashell-found",
+   "bg": "hill",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.25,
+     "y": 0.7,
+     "at": 1,
+     "color": "#ff99bb"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu looked up the green hill... and found something shiny!",
+     "es": "Zibu buscó en la colina verde... ¡y encontró algo brillante!"
+    },
+    {
+     "who": "zibu",
+     "en": "Look! A beautiful shell!",
+     "es": "¡Miren! ¡Una concha hermosa!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu ran over to bring it to Penny.",
+     "es": "Zibu corrió a llevársela a Penny.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.65
+      }
+     ]
+    },
+    {
+     "who": "zibu",
+     "en": "Is this your special seashell, Penny?",
+     "es": "¿Es esta tu conchita especial, Penny?",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Oh... let me see...",
+     "es": "Oh... déjame ver...",
+     "mood": "sad"
+    },
+    {
+     "who": "guest",
+     "en": "Hmm... this shell is pink. My shell is blue!",
+     "es": "Mmm... esta concha es rosa. ¡Mi concha es azul!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "en": "Oh no! It was not Penny's seashell.",
+     "es": "¡Oh, no! No era la conchita de Penny."
+    },
+    {
+     "who": "lila",
+     "en": "That's okay! It's still a very nice shell.",
+     "es": "¡No pasa nada! Sigue siendo una concha muy bonita.",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Don't be sad, Penny. We won't give up!",
+     "es": "No estés triste, Penny. ¡No nos rendiremos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Zibu. You are very kind.",
+     "es": "Gracias, Zibu. Eres muy amable.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Let's search back down by the water!",
+     "es": "¡Vamos a buscar abajo, cerca del agua!",
+     "mood": "happy",
+     "action": "wave",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.3
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Yes! The right seashell must be near the beach.",
+     "es": "¡Sí! La conchita correcta debe estar cerca de la playa."
+    },
+    {
+     "who": "zibu",
+     "en": "Come on, friends! Let me lead the way!",
+     "es": "¡Vamos, amigos! ¡Yo los guío!",
+     "mood": "happy",
+     "action": "spin"
+    }
+   ]
+  },
+  {
+   "id": "the-right-seashell",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.65,
+     "y": 0.75,
+     "at": 2,
+     "color": "#3399ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Back on the warm sandy beach, Lila looked carefully near the shore.",
+     "es": "De vuelta en la playa de arena tibia, Lila buscó con cuidado cerca de la orilla."
+    },
+    {
+     "who": "lila",
+     "en": "Hmm... what is that under the soft sand?",
+     "es": "Mmm... ¿qué es eso debajo de la arena suave?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "en": "Lila dug a little bit... and found a shiny blue shell!",
+     "es": "¡Lila escarbó un poquito... y encontró una brillante concha azul!",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.6
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "Look, everyone! Look what I found!",
+     "es": "¡Miren todos! ¡Miren lo que encontré!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Wow! Is that it? Is that the blue shell?",
+     "es": "¡Guau! ¿Es esa? ¿Es la concha azul?",
+     "mood": "happy",
+     "action": "jump",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      }
+     ]
+    },
+    {
+     "who": "narrator",
+     "en": "Lila walked over and gently showed the shell to Penny.",
+     "es": "Lila se acercó y le mostró la concha a Penny suavemente.",
+     "moves": [
+      {
+       "who": "lila",
+       "to": 0.72
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Oh! It's bright blue... and shiny!",
+     "es": "¡Oh! Es azul brillante... ¡y reluciente!",
+     "mood": "surprised"
+    },
+    {
+     "who": "guest",
+     "en": "Yes! This is my special seashell!",
+     "es": "¡Sí! ¡Esta es mi conchita especial!",
+     "mood": "happy",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Penny held her special seashell close and smiled so big.",
+     "es": "Penny abrazó su conchita especial y sonrió con mucha alegría."
+    },
+    {
+     "who": "zibu",
+     "en": "Yay! We found it! We found it!",
+     "es": "¡Siií! ¡La encontramos! ¡La encontramos!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "I am so happy for you, Penny!",
+     "es": "¡Estoy muy feliz por ti, Penny!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Thank you, Zibu! Thank you, Lila!",
+     "es": "¡Gracias, Zibu! ¡Gracias, Lila!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Penny was cheerful once again. Helping a friend feels so wonderful!",
+     "es": "Penny estaba alegre otra vez. ¡Ayudar a un amigo se siente tan maravilloso!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "rocket-countdown-game",
+   "bg": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.82,
+     "y": 0.65,
+     "at": 0,
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Zibu had a fun idea to make Penny even happier!",
+     "es": "¡A Zibu se le ocurrió una idea divertida para alegrar aún más a Penny!"
+    },
+    {
+     "who": "zibu",
+     "en": "Let's play the rocket countdown game!",
+     "es": "¡Juguemos al juego de la cuenta regresiva del cohete!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Oh, yes! We count down and then jump high!",
+     "es": "¡Oh, sí! ¡Contamos hacia atrás y luego saltamos alto!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "guest",
+     "en": "Yay! I love jumping!",
+     "es": "¡Siii! ¡Me encanta saltar!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Get ready... bend down low!",
+     "es": "¡Prepárense... agáchense mucho!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Count with them! Five!",
+     "es": "¡Cuenten con ellos! ¡Cinco!",
+     "show": {
+      "en": "5",
+      "es": "5",
+      "color": "#FF5722"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Four!",
+     "es": "¡Cuatro!",
+     "mood": "happy",
+     "show": {
+      "en": "4",
+      "es": "4",
+      "color": "#FF9800"
+     }
+    },
+    {
+     "who": "guest",
+     "en": "Three!",
+     "es": "¡Tres!",
+     "mood": "happy",
+     "show": {
+      "en": "3",
+      "es": "3",
+      "color": "#FFEB3B"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Two!",
+     "es": "¡Dos!",
+     "mood": "happy",
+     "show": {
+      "en": "2",
+      "es": "2",
+      "color": "#4CAF50"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "One!",
+     "es": "¡Uno!",
+     "mood": "happy",
+     "show": {
+      "en": "1",
+      "es": "1",
+      "color": "#2196F3"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "BLAST OFF!",
+     "es": "¡DESPEGUE!",
+     "show": {
+      "en": "BLAST OFF!",
+      "es": "¡DESPEGUE!",
+      "color": "#9C27B0"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Wheeee!",
+     "es": "¡Wiii!",
+     "mood": "laugh",
+     "action": "bigjump"
+    },
+    {
+     "who": "lila",
+     "en": "Wheeee!",
+     "es": "¡Wiii!",
+     "mood": "laugh",
+     "action": "bigjump"
+    },
+    {
+     "who": "guest",
+     "en": "Wheeee! Look at me go!",
+     "es": "¡Wiii! ¡Mírenme volar!",
+     "mood": "laugh",
+     "action": "bigjump"
+    },
+    {
+     "who": "narrator",
+     "en": "Penny jumped high into the air, laughing all the way!",
+     "es": "¡Penny saltó muy alto por el aire, riendo sin parar!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "happy-sunset",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.25
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.75
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.77,
+     "y": 0.65,
+     "at": 0,
+     "color": "#FFD700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Later, the friends walked to the cozy garden as the sun was setting.",
+     "es": "Más tarde, los amigos caminaron al acogedor jardín mientras se ponía el sol.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.3
+      },
+      {
+       "who": "lila",
+       "to": 0.5
+      },
+      {
+       "who": "guest",
+       "to": 0.7
+      }
+     ]
+    },
+    {
+     "who": "lila",
+     "en": "What a peaceful sunset...",
+     "es": "Qué atardecer tan tranquilo...",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Look! My seashell shines in the golden light!",
+     "es": "¡Miren! ¡Mi conchita brilla con la luz dorada!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "It is super shiny!",
+     "es": "¡Es súper brillante!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "I am so happy you helped me find it.",
+     "es": "Estoy muy feliz de que me ayudaron a encontrarla.",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Helping a friend makes us happy too!",
+     "es": "¡Ayudar a un amigo también nos hace felices a nosotros!",
+     "mood": "happy"
+    },
+    {
+     "who": "guest",
+     "en": "Giggle... giggle! Thank you, sweet friends!",
+     "es": "¡Ji, ji... ji, ji! ¡Gracias, dulces amigos!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "zibu",
+     "en": "We love seeing your big smile, Penny!",
+     "es": "¡Nos encanta ver tu gran sonrisa, Penny!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Penny hugged her special shell close to her heart.",
+     "es": "Penny abrazó su conchita especial muy cerca de su corazón."
+    },
+    {
+     "who": "guest",
+     "en": "I will keep it safe forever!",
+     "es": "¡La guardaré muy bien por siempre!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Today was such a wonderful day!",
+     "es": "¡Hoy fue un día tan maravilloso!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Playing together is the best!",
+     "es": "¡Sí! ¡Jugar juntos es lo mejor!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "The friends rested together, warm and completely happy.",
+     "es": "Los amigos descansaron juntos, calientitos y completamente felices.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "learning-the-lesson",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.28
+    },
+    {
+     "who": "lila",
+     "x": 0.48
+    },
+    {
+     "who": "guest",
+     "x": 0.72
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.72,
+     "y": 0.65,
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "The sun was setting over the cozy garden.",
+     "es": "El sol se ponía sobre el lindo jardín."
+    },
+    {
+     "who": "guest",
+     "en": "Thank you so much, Zibu and Lila!",
+     "es": "¡Muchas gracias, Zibu y Lila!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "You're very welcome, Penny!",
+     "es": "¡De nada, Penny!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "zibu",
+     "en": "Seeing you smile makes us happy too!",
+     "es": "¡Verte sonreír nos hace felices a nosotros también!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "guest",
+     "en": "I love my special shell, but I love my new friends even more!",
+     "es": "¡Me encanta mi conchita especial, pero me encantan aún más mis nuevos amigos!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Whenever you are sad, we will always be here for you!",
+     "es": "¡Siempre que estés triste, siempre estaremos aquí para ti!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Yes! Friends help each other!",
+     "es": "¡Sí! ¡Los amigos se ayudan entre sí!",
+     "mood": "happy",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "When a friend is sad, helping them and sharing fun makes everyone happy.",
+     "es": "Cuando un amigo está triste, ayudarlo y compartir diversión hace feliz a todos."
+    },
+    {
+     "who": "narrator",
+     "en": "Zibu, Lila, and Penny came close together under the warm sunset sky.",
+     "es": "Zibu, Lila y Penny se acercaron mucho bajo el cálido cielo del atardecer.",
+     "moves": [
+      {
+       "who": "zibu",
+       "to": 0.35
+      },
+      {
+       "who": "guest",
+       "to": 0.62
+      }
+     ]
+    },
+    {
+     "who": "guest",
+     "en": "Let's play together again tomorrow!",
+     "es": "¡Juguemos juntos otra vez mañana!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Yay! We love playing together!",
+     "es": "¡Siii! ¡Nos encanta jugar juntos!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "zibu",
+     "en": "Bye-bye, Penny! Bye-bye, friends!",
+     "es": "¡Adiós, Penny! ¡Adiós, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "narrator",
+     "en": "Goodbye, Zibu! Goodbye, Lila! Goodbye, Penny!",
+     "es": "¡Adiós, Zibu! ¡Adiós, Lila! ¡Adiós, Penny!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "id": "song",
+   "type": "song",
+   "bg": "garden",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "props": [
+    {
+     "what": "shell",
+     "x": 0.5,
+     "y": 0.85,
+     "at": 0,
+     "color": "#1e90ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Look around, near and far!",
+     "es": "Busca bien sin parar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Shining bright like a star!",
+     "es": "En la arena junto al mar."
+    },
+    {
+     "who": "narrator",
+     "en": "Count the shells on the shore!",
+     "es": "Caracoles hay aquí,"
+    },
+    {
+     "who": "narrator",
+     "en": "Let us find even more!",
+     "es": "¡Para ti y para mí!"
+    },
+    {
+     "who": "zibu",
+     "en": "Penny lost her special shell!",
+     "es": "Penny triste se quedó,",
+     "mood": "sad"
+    },
+    {
+     "who": "lila",
+     "en": "But we helped her very well!",
+     "es": "¡pero Zibu la ayudó!",
+     "mood": "happy"
+    },
+    {
+     "who": "zibu",
+     "en": "Count to five and take a leap!",
+     "es": "Cuenta cinco y salta ya,",
+     "action": "jump"
+    },
+    {
+     "who": "lila",
+     "en": "Now there is no need to weep!",
+     "es": "¡la alegría volverá!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "en": "Look around, near and far!",
+     "es": "Busca bien sin parar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Shining bright like a star!",
+     "es": "En la arena junto al mar."
+    },
+    {
+     "who": "narrator",
+     "en": "Count the shells on the shore!",
+     "es": "Caracoles hay aquí,"
+    },
+    {
+     "who": "narrator",
+     "en": "Let us find even more!",
+     "es": "¡Para ti y para mí!"
+    },
+    {
+     "who": "zibu",
+     "en": "One more time! Sing with us!",
+     "es": "¡Una vez más! ¡Canten con nosotros!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "en": "Look around, near and far!",
+     "es": "Busca bien sin parar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Shining bright like a star!",
+     "es": "En la arena junto al mar."
+    },
+    {
+     "who": "narrator",
+     "en": "Count the shells on the shore!",
+     "es": "Caracoles hay aquí,"
+    },
+    {
+     "who": "narrator",
+     "en": "Let us find even more!",
+     "es": "¡Para ti y para mí!"
+    },
+    {
+     "who": "zibu",
+     "en": "Penny lost her special shell!",
+     "es": "Penny triste se quedó,"
+    },
+    {
+     "who": "lila",
+     "en": "But we helped her very well!",
+     "es": "¡pero Zibu la ayudó!"
+    },
+    {
+     "who": "zibu",
+     "en": "Count to five and take a leap!",
+     "es": "Cuenta cinco y salta ya,",
+     "action": "spin"
+    },
+    {
+     "who": "lila",
+     "en": "Now there is no need to weep!",
+     "es": "¡la alegría volverá!"
+    },
+    {
+     "who": "narrator",
+     "en": "Look around, near and far!",
+     "es": "Busca bien sin parar,"
+    },
+    {
+     "who": "narrator",
+     "en": "Shining bright like a star!",
+     "es": "En la arena junto al mar."
+    },
+    {
+     "who": "narrator",
+     "en": "Count the shells on the shore!",
+     "es": "Caracoles hay aquí,"
+    },
+    {
+     "who": "narrator",
+     "en": "Let us find even more!",
+     "es": "¡Para ti y para mí!"
+    },
+    {
+     "who": "guest",
+     "en": "I love my shiny blue seashell! Thank you!",
+     "es": "¡Amo mi caracol azul! ¡Muchas gracias!",
+     "mood": "happy",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "type": "recap",
+   "bg": "room",
+   "time": "day",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.3
+    },
+    {
+     "who": "lila",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "en": "Did you like the story? Let's remember it together!",
+     "es": "¿Les gustó la historia? ¡Recordémosla juntos!"
+    },
+    {
+     "who": "narrator",
+     "en": "Who was crying at the beach because she lost her shell?",
+     "es": "¿Quién estaba llorando en la playa porque perdió su caracol?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Penny the penguin!",
+     "es": "¡Penny la pingüina!",
+     "mood": "happy",
+     "show": {
+      "en": "Penny",
+      "es": "Penny"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What color was Penny's special seashell?",
+     "es": "¿De qué color era el caracol especial de Penny?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "It was bright blue!",
+     "es": "¡Era azul brillante!",
+     "mood": "happy",
+     "show": {
+      "en": "Blue",
+      "es": "Azul",
+      "color": "#1e90ff"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "How many friends helped Penny find her shell?",
+     "es": "¿Cuántos amigos ayudaron a Penny a encontrar su caracol?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "Two friends, Zibu and Lila!",
+     "es": "¡Dos amigos, Zibu y Lila!",
+     "mood": "happy",
+     "show": {
+      "en": "2",
+      "es": "2"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What fun game did they play to make Penny happy?",
+     "es": "¿A qué juego divertido jugaron para hacer feliz a Penny?",
+     "pause": 2.5
+    },
+    {
+     "who": "zibu",
+     "en": "The rocket countdown game!",
+     "es": "¡El juego del cohete!",
+     "mood": "happy",
+     "show": {
+      "en": "Blast Off!",
+      "es": "¡Despegue!"
+     }
+    },
+    {
+     "who": "narrator",
+     "en": "What number did they start counting down from?",
+     "es": "¿Desde qué número empezaron a contar hacia atrás?",
+     "pause": 2.5
+    },
+    {
+     "who": "lila",
+     "en": "They started counting from five!",
+     "es": "¡Empezaron a contar desde cinco!",
+     "mood": "happy",
+     "show": {
+      "en": "5",
+      "es": "5"
+     }
+    },
+    {
+     "who": "zibu",
+     "en": "Let's jump like rockets right now!",
+     "es": "¡Saltemos como cohetes ahora mismo!",
+     "mood": "happy"
+    },
+    {
+     "who": "lila",
+     "en": "Count with us! Three, two, one...",
+     "es": "¡Cuenten con nosotros! Tres, dos, uno..."
+    },
+    {
+     "who": "zibu",
+     "en": "BLAST OFF!",
+     "es": "¡DESPEGUE!",
+     "action": "bigjump",
+     "show": {
+      "en": "JUMP!",
+      "es": "¡SALTA!"
+     }
+    },
+    {
+     "who": "lila",
+     "en": "Yay! That was super fun!",
+     "es": "¡Sí! ¡Eso fue superdivertido!",
+     "mood": "laugh",
+     "action": "spin"
+    },
+    {
+     "who": "narrator",
+     "en": "Helping a friend who is sad brings joy to everyone.",
+     "es": "Ayudar a un amigo triste trae alegría a todos."
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "type": "dance",
+   "bg": "garden",
+   "time": "sunset",
+   "cast": [
+    {
+     "who": "zibu",
+     "x": 0.2
+    },
+    {
+     "who": "lila",
+     "x": 0.5
+    },
+    {
+     "who": "guest",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "zibu",
+     "en": "Dance party! Dance with us, friends!",
+     "es": "¡Fiesta de baile! ¡Bailen con nosotros, amigos!",
+     "mood": "happy",
+     "action": "spin",
+     "pause": 14
+    },
+    {
+     "who": "guest",
+     "en": "Look at me wiggle my penguin wings!",
+     "es": "¡Miren cómo muevo mis alas de pingüino!",
+     "mood": "happy",
+     "action": "shake",
+     "pause": 10
+    },
+    {
+     "who": "zibu",
+     "en": "See you next time, friends!",
+     "es": "¡Hasta la próxima, amigos!",
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "lila",
+     "en": "Bye-bye!",
+     "es": "¡Adiós, adiós!",
+     "mood": "happy",
+     "action": "wave",
+     "pause": 3
+    }
+   ]
+  }
+ ],
+ "id": "ep063-sad-penguin-seashell"
+}
